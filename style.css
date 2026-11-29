@@ -1311,3 +1311,25 @@ body {
 }
 
 #mode-mock-2026 .mock-chip-sub { margin-left: 6px; }
+
+/* 過去問ジャンル選択：既存のチップの配色を踏襲し、2列で表示 */
+#genre-options:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+#genre-options .chip {
+  min-width: 0;
+  justify-content: space-between;
+  text-align: left;
+  padding-inline: 12px;
+  gap: 4px;
+}
+#genre-options .genre-label { overflow-wrap: anywhere; }
+#genre-options .chip-count { flex-shrink: 0; margin-left: 0; }
+#genre-options .chip[for="genre-public-theme"] { grid-column: 1 / -1; }
+.genre-actions { display: flex; gap: 6px; margin-left: auto; }
+.genre-actions .btn-ghost { margin-left: 0; }
+#genre-availability { margin-top: 12px; }
+@media (max-width: 350px) {
+  #genre-options:not([hidden]) { grid-template-columns: 1fr; }
+}

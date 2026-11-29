@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=5.0.0">
+  <link rel="stylesheet" href="style.css?v=5.1.0">
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-TKL5WQJBSB"></script>
   <script>
@@ -125,6 +125,49 @@
       </div>
     </section>
 
+    <!-- 過去問の主ジャンル（回次・番号帯とは独立） -->
+    <section class="panel" aria-labelledby="genre-heading">
+      <div class="panel-head">
+        <h2 id="genre-heading" class="panel-title">出題ジャンル</h2>
+        <p class="panel-note">複数選択可</p>
+        <div class="genre-actions">
+          <button type="button" id="genre-select-all" class="btn-ghost btn-small" disabled>全選択</button>
+          <button type="button" id="genre-clear-all" class="btn-ghost btn-small" disabled>全解除</button>
+        </div>
+      </div>
+      <p class="panel-desc">各ジャンルの件数は、回次・問題番号・出題状態・頻出度の条件を反映します。</p>
+      <p id="genre-load-warning" class="alert" role="alert" hidden>ジャンルデータを読み込めませんでした。ジャンルを指定せずに過去問を利用できます。再読み込みすると復旧する場合があります。</p>
+      <div id="genre-options" class="chip-group" role="group" aria-labelledby="genre-heading" hidden>
+        <input type="checkbox" id="genre-history" name="past-genre" value="history" checked>
+        <label class="chip" for="genre-history"><span class="genre-label">歴史・史跡</span><span class="chip-count" id="genre-count-history">0</span></label>
+        <input type="checkbox" id="genre-religion" name="past-genre" value="religion" checked>
+        <label class="chip" for="genre-religion"><span class="genre-label">神社・寺院</span><span class="chip-count" id="genre-count-religion">0</span></label>
+        <input type="checkbox" id="genre-art" name="past-genre" value="art" checked>
+        <label class="chip" for="genre-art"><span class="genre-label">建築・庭園・美術</span><span class="chip-count" id="genre-count-art">0</span></label>
+        <input type="checkbox" id="genre-culture" name="past-genre" value="culture" checked>
+        <label class="chip" for="genre-culture"><span class="genre-label">文化・芸能・文学</span><span class="chip-count" id="genre-count-culture">0</span></label>
+        <input type="checkbox" id="genre-festival" name="past-genre" value="festival" checked>
+        <label class="chip" for="genre-festival"><span class="genre-label">祭礼・行事</span><span class="chip-count" id="genre-count-festival">0</span></label>
+        <input type="checkbox" id="genre-food" name="past-genre" value="food" checked>
+        <label class="chip" for="genre-food"><span class="genre-label">食文化</span><span class="chip-count" id="genre-count-food">0</span></label>
+        <input type="checkbox" id="genre-life" name="past-genre" value="life" checked>
+        <label class="chip" for="genre-life"><span class="genre-label">生活文化・京ことば</span><span class="chip-count" id="genre-count-life">0</span></label>
+        <input type="checkbox" id="genre-legend" name="past-genre" value="legend" checked>
+        <label class="chip" for="genre-legend"><span class="genre-label">伝説・伝承</span><span class="chip-count" id="genre-count-legend">0</span></label>
+        <input type="checkbox" id="genre-geography" name="past-genre" value="geography" checked>
+        <label class="chip" for="genre-geography"><span class="genre-label">地理・観光・交通</span><span class="chip-count" id="genre-count-geography">0</span></label>
+        <input type="checkbox" id="genre-nature" name="past-genre" value="nature" checked>
+        <label class="chip" for="genre-nature"><span class="genre-label">自然・動植物</span><span class="chip-count" id="genre-count-nature">0</span></label>
+        <input type="checkbox" id="genre-society" name="past-genre" value="society" checked>
+        <label class="chip" for="genre-society"><span class="genre-label">産業・社会・科学</span><span class="chip-count" id="genre-count-society">0</span></label>
+        <input type="checkbox" id="genre-sports" name="past-genre" value="sports" checked>
+        <label class="chip" for="genre-sports"><span class="genre-label">スポーツ</span><span class="chip-count" id="genre-count-sports">0</span></label>
+        <input type="checkbox" id="genre-public-theme" name="past-genre" value="public-theme" checked>
+        <label class="chip" for="genre-public-theme"><span class="genre-label">公開テーマ</span><span class="chip-count" id="genre-count-public-theme">0</span></label>
+      </div>
+      <p id="genre-availability" class="panel-note" aria-live="polite">読み込み中…</p>
+    </section>
+
     <!-- 出題範囲 -->
     <section class="panel" aria-labelledby="range-heading">
       <div class="panel-head">
@@ -132,7 +175,7 @@
         <p class="panel-note">複数選択可</p>
         <button type="button" id="range-toggle-btn" class="btn-ghost btn-small">すべて解除</button>
       </div>
-      <p class="panel-desc">問題番号の範囲を選びます。番号帯はそのまま出題ジャンルに対応しています。</p>
+      <p class="panel-desc">問題番号の範囲を選びます。出題ジャンルとは独立して絞り込めます。</p>
 
       <div class="chip-group" role="group" aria-labelledby="range-heading">
         <input type="checkbox" id="range-01-10" name="range" value="1-10" checked>
@@ -252,7 +295,7 @@
 
     <div id="start-error" class="alert" role="alert" hidden></div>
 
-    <button id="start-btn" type="button" class="btn-primary btn-block">開始する</button>
+    <button id="start-btn" type="button" class="btn-primary btn-block" disabled>開始する</button>
 
     </div>
     <!-- ===== /過去問トレーニング モード ===== -->
@@ -321,7 +364,7 @@
   </footer>
 </div>
 
-<script src="app.js?v=5.0.0"></script>
+<script src="app.js?v=5.1.0"></script>
 <script src="mock.js?v=5.0.0"></script>
 <script src="theme.js?v=5.0.0"></script>
 </body>

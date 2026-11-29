@@ -5,6 +5,7 @@ const VALID_EXAMS = [12, 13, 14, 15, 16, 17, 19, 21, 23, 25, 27];
 const CHOICE_MARKERS = ["1", "2", "3", "4"];
 const STORAGE_KEY = "kk2-progress-v1";
 const EXAM_LONG_PRESS_MS = 3000;
+const PAST_GENRE_KEYS = ["history", "religion", "art", "culture", "festival", "food", "life", "legend", "geography", "nature", "society", "sports", "public-theme"];
 
 // 習得段階。streak（連続正解数）から決まる。
 // 未出題 = 記録なし / ミス = 0 / ヒット = 1 / ダブル = 2 / トリプル = 3
@@ -23,6 +24,7 @@ const MAX_STREAK = 3;
 // =======================
 const state = {
   allQuestions: [],
+  pastGenres: null, // 読込成功時のみID→主ジャンルのMapを保持
   questions: [],
   answers: {},
   currentIndex: 0,
@@ -113,6 +115,7 @@ async function init() {
       throw new Error("questions.json の形式が配列ではありません。");
     }
 
+    await loadPastGenres(questions);
     state.allQuestions = questions;
     state.progress = loadProgress();
 
@@ -124,6 +127,8 @@ async function init() {
     document.getElementById("back-to-start-btn").addEventListener("click", backToStart);
     document.getElementById("exam-toggle-btn").addEventListener("click", toggleAllExams);
     document.getElementById("range-toggle-btn").addEventListener("click", toggleAllRanges);
+    document.getElementById("genre-select-all").addEventListener("click", () => setAllPastGenres(true));
+    document.getElementById("genre-clear-all").addEventListener("click", () => setAllPastGenres(false));
     document.getElementById("reset-progress-btn").addEventListener("click", resetProgress);
     installExamLongPressReset();
     document.addEventListener("keydown", handleQuizKeydown);
@@ -133,6 +138,37 @@ async function init() {
     document.getElementById("start-btn").disabled = true;
     console.error(error);
   }
+}
+
+// 分類データは過去問のIDと完全一致する場合だけ利用する。
+// 不整合時はジャンル選択を無効化し、既存の過去問演習にフォールバックする。
+async function loadPastGenres(questions) {
+  try {
+    const response = await fetch("data/past-genres.json?v=1");
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const data = await response.json();
+    const ids = new Set(questions.map(q => q.id));
+    const entries = Object.entries(data.byId || {});
+    if (data.version !== 1 || ids.size !== questions.length || entries.length !== ids.size ||
+        entries.some(([id, key]) => !ids.has(id) || !PAST_GENRE_KEYS.includes(key))) {
+      throw new Error("ジャンルと過去問IDの対応が不正です");
+    }
+    state.pastGenres = new Map(entries);
+  } catch (error) {
+    state.pastGenres = null;
+    console.warn("過去問のジャンルデータを読み込めませんでした", error);
+  }
+  const ready = state.pastGenres !== null;
+  document.getElementById("genre-options").hidden = !ready;
+  document.getElementById("genre-load-warning").hidden = ready;
+  document.getElementById("genre-select-all").disabled = !ready;
+  document.getElementById("genre-clear-all").disabled = !ready;
+}
+
+function setAllPastGenres(checked) {
+  if (!state.pastGenres) return;
+  document.querySelectorAll('input[name="past-genre"]').forEach(input => { input.checked = checked; });
+  updateAvailableCounts();
 }
 
 window.addEventListener("DOMContentLoaded", init);
@@ -351,7 +387,7 @@ document.addEventListener("change", event => {
     updateRangeToggleLabel();
   }
 
-  if (name === "range" || name === "exam" || name === "stage" || name === "freq") {
+  if (name === "range" || name === "exam" || name === "stage" || name === "freq" || name === "past-genre") {
     updateAvailableCounts();
   }
 });
@@ -377,6 +413,11 @@ function startExam() {
 
   if (filters.ranges.length === 0) {
     showStartError("出題範囲を1つ以上選択してください。");
+    return;
+  }
+
+  if (state.pastGenres && filters.genres.length === 0) {
+    showStartError("出題ジャンルを1つ以上選択してください。");
     return;
   }
 
@@ -433,6 +474,9 @@ function readFilters() {
       .filter(exam => VALID_EXAMS.includes(exam)),
     ranges: [...document.querySelectorAll('input[name="range"]:checked')]
       .map(input => parseRange(input.value)),
+    genres: [...document.querySelectorAll('input[name="past-genre"]:checked')]
+      .map(input => input.value)
+      .filter(key => PAST_GENRE_KEYS.includes(key)),
     stages: [...document.querySelectorAll('input[name="stage"]:checked')]
       .map(input => input.value),
     freqs: [...document.querySelectorAll('input[name="freq"]:checked')]
@@ -440,7 +484,7 @@ function readFilters() {
   };
 }
 
-function filterQuestions(allQuestions, filters) {
+function filterQuestions(allQuestions, filters, ignoreGenre = false) {
   return allQuestions.filter(question => {
     const examMatches = filters.exams.includes(Number(question.exam));
 
@@ -452,6 +496,8 @@ function filterQuestions(allQuestions, filters) {
     );
 
     if (!rangeMatches) return false;
+
+    if (!ignoreGenre && state.pastGenres && !filters.genres.includes(state.pastGenres.get(question.id))) return false;
 
     if (!filters.stages.includes(stageOf(question.id))) return false;
 
@@ -477,12 +523,27 @@ function updateAvailableCounts() {
   const ready =
     filters.exams.length > 0 &&
     filters.ranges.length > 0 &&
+    (!state.pastGenres || filters.genres.length > 0) &&
     filters.stages.length > 0 &&
     filters.freqs.length > 0;
 
   const availableCount = ready
     ? filterQuestions(state.allQuestions, filters).length
     : 0;
+
+  // ジャンルごとの件数は、ジャンル以外の条件を適用した母集団から計算する。
+  if (state.pastGenres) {
+    const counts = Object.fromEntries(PAST_GENRE_KEYS.map(key => [key, 0]));
+    for (const q of filterQuestions(state.allQuestions, filters, true)) counts[state.pastGenres.get(q.id)]++;
+    for (const key of PAST_GENRE_KEYS) {
+      document.getElementById(`genre-count-${key}`).textContent = String(counts[key]);
+    }
+    document.getElementById("genre-availability").textContent = `選択した条件の出題対象：${availableCount}問`;
+    document.getElementById("genre-select-all").disabled = filters.genres.length === PAST_GENRE_KEYS.length;
+    document.getElementById("genre-clear-all").disabled = filters.genres.length === 0;
+  } else {
+    document.getElementById("genre-availability").textContent = `ジャンル指定なしの出題対象：${availableCount}問`;
+  }
 
   const countInputs = [...document.querySelectorAll('input[name="count"]')];
 
