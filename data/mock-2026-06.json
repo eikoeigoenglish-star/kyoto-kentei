@@ -1,0 +1,2970 @@
+{
+  "meta": {
+    "id": "mock-2026-06",
+    "title": "2026年度模試 第6回",
+    "grade": 2,
+    "year": 2026,
+    "type": "mock",
+    "sourceType": "mock",
+    "mock": 6,
+    "questionCount": 100,
+    "status": "UNAPPROVED-GA-CANDIDATE",
+    "specialThemes": [
+      "豊臣家と京都",
+      "京都の神仏習合と本地垂迹",
+      "京都の街道・宿場と物流"
+    ],
+    "version": "1.0-RC-STEP4M",
+    "difficultyNote": "Claude第4次査読の推定ラベルを反映。v0.7修正後の再採点・実測なし。",
+    "reviewNote": "STEP4L局所査読の残存P1四件を修正したGA候補。最新4件は独立再査読前。ユーザーLGTMと本番統合前。"
+  },
+  "questions": [
+    {
+      "id": "mock-2026-06-001",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 1,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "歴史・史跡",
+      "subcategory": "歴史・史跡",
+      "difficulty": "やや難",
+      "question": "延暦12年（793）、桓武天皇の命により紀古佐美らとともに山背国葛野郡宇太村を視察し、新京の地を定めるのに関わった大納言は誰か。",
+      "choices": [
+        "藤原小黒麻呂",
+        "和気清麻呂",
+        "坂上田村麻呂",
+        "藤原種継"
+      ],
+      "correct": "藤原小黒麻呂",
+      "explanation": "延暦12年（793）正月、桓武天皇は大納言藤原小黒麻呂と左大弁紀古佐美らを山背国葛野郡宇太村に遣わして新京の地を視察させ、翌延暦13年（794）に平安京へ遷都した。和気清麻呂は造営を進めた造宮大夫、藤原種継は長岡京造営を主導し延暦4年（785）に暗殺された人物、坂上田村麻呂は征夷大将軍として知られる。",
+      "sourceUrls": [
+        "https://japanknowledge.com/introduction/keyword.html?i=2258"
+      ],
+      "tags": [
+        "歴史・史跡"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "個別史料確認あり",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-002",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 2,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "歴史・史跡",
+      "subcategory": "歴史・史跡",
+      "difficulty": "基本",
+      "question": "保元の乱において後白河天皇方に与し、のちに平氏政権を築いた武将は誰か。",
+      "choices": [
+        "平忠正",
+        "平清盛",
+        "源為義",
+        "源為朝"
+      ],
+      "correct": "平清盛",
+      "explanation": "保元元年（1156）の保元の乱では、皇位継承や摂関家の家督をめぐる対立から、後白河天皇方と崇徳上皇方が京都で衝突した。平清盛は源義朝とともに後白河天皇方について勝利し、のちの平治の乱（1159）を経て平氏政権を築いた。平忠正（清盛の叔父）、源為義（義朝の父）、源為朝（義朝の弟）は崇徳上皇方について敗れ、忠正・為義は処刑、為朝は伊豆大島へ流された。一族が敵味方に分かれて戦った点が保元の乱の特徴である。",
+      "sourceUrls": [],
+      "tags": [
+        "歴史・史跡"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-003",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 3,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "歴史・史跡",
+      "subcategory": "歴史・史跡",
+      "difficulty": "基本",
+      "question": "鎌倉幕府滅亡後に始まった建武の新政を主導した天皇は誰か。",
+      "choices": [
+        "後宇多天皇",
+        "後伏見天皇",
+        "花園天皇",
+        "後醍醐天皇"
+      ],
+      "correct": "後醍醐天皇",
+      "explanation": "元弘3年（1333）の鎌倉幕府滅亡後、後醍醐天皇は京都に戻って天皇親政（建武の新政）を始めたが、足利尊氏の離反により約3年で崩れ、天皇は吉野へ移った。後宇多天皇は後醍醐の父、後伏見・花園天皇は持明院統の天皇。",
+      "sourceUrls": [],
+      "tags": [
+        "歴史・史跡"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-004",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 4,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "歴史・史跡",
+      "subcategory": "歴史・史跡",
+      "difficulty": "標準",
+      "question": "室町幕府3代将軍・足利義満が開基となり、京都五山の第二位に位置づけられた寺院はどれか。",
+      "choices": [
+        "東福寺",
+        "相国寺",
+        "天龍寺",
+        "建仁寺"
+      ],
+      "correct": "相国寺",
+      "explanation": "相国寺は永徳2年（1382）に足利義満が発願した臨済宗の寺院で、夢窓疎石を勧請開山、春屋妙葩を実質的な開山とする。京都五山では天龍寺に次ぐ第二位とされた。建仁寺は第三位、東福寺は第四位。",
+      "sourceUrls": [
+        "https://www.shokoku-ji.jp/"
+      ],
+      "tags": [
+        "歴史・史跡"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "代表的典拠あり・全誤答の独立検証は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-005",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 5,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "歴史・史跡",
+      "subcategory": "歴史・史跡",
+      "difficulty": "基本",
+      "question": "応仁の乱の東軍総大将となった守護大名は誰か。",
+      "choices": [
+        "畠山義就",
+        "山名宗全",
+        "細川勝元",
+        "大内政弘"
+      ],
+      "correct": "細川勝元",
+      "explanation": "応仁元年（1467）に始まる応仁の乱では、管領細川勝元が東軍、山名宗全（持豊）が西軍を率いた。畠山義就と大内政弘は西軍の有力武将。",
+      "sourceUrls": [],
+      "tags": [
+        "歴史・史跡"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-006",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 6,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "歴史・史跡",
+      "subcategory": "歴史・史跡",
+      "difficulty": "基本",
+      "question": "京都における本能寺の変が起こった年はどれか。",
+      "choices": [
+        "1568年",
+        "1590年",
+        "1573年",
+        "1582年"
+      ],
+      "correct": "1582年",
+      "explanation": "天正10年（1582）6月2日、明智光秀が本能寺に宿泊していた織田信長を襲い、信長は自害した。1568年は信長の上洛、1573年は足利義昭の追放、1590年は秀吉による小田原攻め（天下統一）の年。",
+      "sourceUrls": [],
+      "tags": [
+        "歴史・史跡"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-007",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 7,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "歴史・史跡",
+      "subcategory": "歴史・史跡",
+      "difficulty": "基本",
+      "question": "慶長年間に二条城の築城を命じた徳川将軍は誰か。",
+      "choices": [
+        "徳川家綱",
+        "徳川家康",
+        "徳川家光",
+        "徳川秀忠"
+      ],
+      "correct": "徳川家康",
+      "explanation": "二条城は慶長8年（1603）ごろ、徳川家康が上洛時の宿所として築いた。現在の二の丸御殿などは、寛永3年（1626）の後水尾天皇行幸に向けて3代将軍家光が行った大改修の姿をよく伝える。",
+      "sourceUrls": [],
+      "tags": [
+        "歴史・史跡"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-008",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 8,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "歴史・史跡",
+      "subcategory": "歴史・史跡",
+      "difficulty": "基本",
+      "question": "元治元年（1864）の禁門の変で、長州藩勢と薩摩・会津藩などの軍勢が激しく戦った京都御所の門の通称はどれか。",
+      "choices": [
+        "清和院御門",
+        "朔平門",
+        "建礼門",
+        "蛤御門"
+      ],
+      "correct": "蛤御門",
+      "explanation": "元治元年（1864）7月、長州藩勢が京都御所に迫り、御所を守る会津・薩摩藩などの軍勢と蛤御門付近で最も激しく戦った（禁門の変。蛤御門の変ともいう）。蛤御門の正式名は新在家御門で、天明の大火の際に初めて開かれたことから、焼けて口を開く蛤にたとえてこの通称が付いたと伝わる。門には弾痕と伝わる跡が残る。戦闘は堺町御門付近の鷹司邸などにも及び、戦火は「どんどん焼け」と呼ばれる大火となった。建礼門は御所の正門、朔平門は北側の門、清和院御門は京都御苑の東側の門である。",
+      "sourceUrls": [
+        "https://www2.city.kyoto.lg.jp/somu/rekishi/fm/nenpyou/htmlsheet/toshi25.html"
+      ],
+      "tags": [
+        "歴史・史跡"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4I-v0.8-PR-UNAPPROVED-NOT-INDEPENDENTLY-REVIEWED",
+      "evidenceStatus": "査読提案を暫定反映。各誤答・典拠は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-009",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 9,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "歴史・史跡",
+      "subcategory": "歴史・史跡",
+      "difficulty": "標準",
+      "question": "明治初期の京都で、女子教育と授産のために設けられた施設はどれか。",
+      "choices": [
+        "集書院",
+        "女紅場",
+        "京都府画学校",
+        "舎密局"
+      ],
+      "correct": "女紅場",
+      "explanation": "明治5年（1872）、京都府は「新英学校及女紅場」を開設し、女子に読み書きのほか裁縫・手芸などの技術を教えた。のちの府立第一高等女学校（現・府立鴨沂高校）につながる。舎密局は理化学の研究・教育施設（明治3年）、集書院は初期の公共図書館（明治6年）、京都府画学校は明治13年開校の美術学校。",
+      "sourceUrls": [
+        "https://www.city.kyoto.lg.jp/"
+      ],
+      "tags": [
+        "歴史・史跡"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "代表的典拠あり・全誤答の独立検証は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-010",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 10,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "歴史・史跡",
+      "subcategory": "歴史・史跡",
+      "difficulty": "標準",
+      "question": "京都市が市制を施行した年はどれか。",
+      "choices": [
+        "1877年",
+        "1895年",
+        "1868年",
+        "1889年"
+      ],
+      "correct": "1889年",
+      "explanation": "明治22年（1889）4月1日、市制施行により京都市が誕生した。ただし市制特例により当初は府知事が市長の職務を兼ね、市長が置かれたのは明治31年（1898）である。",
+      "sourceUrls": [],
+      "tags": [
+        "歴史・史跡"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-011",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 11,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "神社・寺院",
+      "subcategory": "神社・寺院",
+      "difficulty": "標準",
+      "question": "賀茂別雷神社で国宝に指定されている二棟の社殿の組合せはどれか。",
+      "choices": [
+        "本殿・楼門",
+        "権殿・舞殿",
+        "細殿・楼門",
+        "本殿・権殿"
+      ],
+      "correct": "本殿・権殿",
+      "explanation": "賀茂別雷神社には、本殿と権殿という同じ形式の社殿が東西に並び、両殿とも国宝に指定されている。権殿は本殿の修理や式年遷宮の際に祭神を一時的に移す仮殿である。楼門、舞殿、細殿なども重要な建造物だが、この二棟の組合せとは異なる。",
+      "sourceUrls": [
+        "https://www.kamigamojinja.jp/shaden/honden/"
+      ],
+      "tags": [
+        "神社・寺院"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-012",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 12,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "神社・寺院",
+      "subcategory": "神社・寺院",
+      "difficulty": "基本",
+      "question": "伏見稲荷大社の主祭神はどれか。",
+      "choices": [
+        "賀茂建角身命",
+        "建御雷神",
+        "宇迦之御魂大神",
+        "大山咋神"
+      ],
+      "correct": "宇迦之御魂大神",
+      "explanation": "伏見稲荷大社は宇迦之御魂大神を主祭神とし、佐田彦大神・大宮能売大神などとあわせて稲荷大神と総称する。全国の稲荷神社の総本宮で、五穀豊穣・商売繁盛の神として信仰を集める。建御雷神は鹿島神宮などに祀られる武神、賀茂建角身命は賀茂氏の祖神で、大山咋神は比叡山の地主神として日吉大社に祀られる神である。",
+      "sourceUrls": [],
+      "tags": [
+        "神社・寺院"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4I-v0.8-PR-UNAPPROVED-NOT-INDEPENDENTLY-REVIEWED",
+      "evidenceStatus": "査読提案を暫定反映。各誤答・典拠は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-013",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 13,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "神社・寺院",
+      "subcategory": "神社・寺院",
+      "difficulty": "標準",
+      "question": "北野天満宮で祀られる菅原道真が生前に就いた官職はどれか。",
+      "choices": [
+        "太政大臣",
+        "関白",
+        "右大臣",
+        "左大臣"
+      ],
+      "correct": "右大臣",
+      "explanation": "菅原道真は宇多天皇に重用され、昌泰2年（899）に右大臣となったが、昌泰4年（901）、左大臣藤原時平の讒言により大宰権帥に左遷され、延喜3年（903）に大宰府で没した。死後は怨霊として恐れられ、天暦元年（947）に北野の地に社殿が営まれたのが北野天満宮の起こりとされる。正暦4年（993）に正一位左大臣、ついで太政大臣が追贈されたが、生前に就いた最高の官職は右大臣である。関白には就いていない。",
+      "sourceUrls": [],
+      "tags": [
+        "神社・寺院"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-014",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 14,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "神社・寺院",
+      "subcategory": "神社・寺院",
+      "difficulty": "基本",
+      "question": "京都市南区にある教王護国寺を総本山とする宗派はどれか。",
+      "choices": [
+        "真言宗御室派",
+        "真言宗智山派",
+        "東寺真言宗",
+        "真言宗豊山派"
+      ],
+      "correct": "東寺真言宗",
+      "explanation": "教王護国寺は東寺の正式名称の一つで、弘仁14年（823）に嵯峨天皇から空海（弘法大師）に下賜され、真言密教の根本道場となった。現在は東寺真言宗の総本山である。真言宗の各派は総本山がそれぞれ異なり、智山派は東山七条の智積院、豊山派は奈良の長谷寺を総本山とし、御室派も東寺とは別の寺院を総本山とする。東寺は世界遺産「古都京都の文化財」の構成資産で、五重塔（国宝）は京都を象徴する建造物として知られる。",
+      "sourceUrls": [],
+      "tags": [
+        "神社・寺院"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4I-v0.8-PR-UNAPPROVED-NOT-INDEPENDENTLY-REVIEWED",
+      "evidenceStatus": "査読提案を暫定反映。各誤答・典拠は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-015",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 15,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "神社・寺院",
+      "subcategory": "神社・寺院",
+      "difficulty": "基本",
+      "question": "延暦7年（788）に比叡山へ一乗止観院を建て、のちに唐で学んだ仏教の教学を伝えた僧は誰か。",
+      "choices": [
+        "最澄",
+        "良源",
+        "空海",
+        "円珍"
+      ],
+      "correct": "最澄",
+      "explanation": "最澄（伝教大師）は延暦7年（788）、比叡山に一乗止観院を建立した。延暦23年（804）には遣唐使とともに唐へ渡って教学を学び、帰国後に日本に伝えた。良源（元三大師）は比叡山の中興の祖、円珍（智証大師）は比叡山の僧で、のちに寺門派の祖と仰がれた。空海（弘法大師）は最澄と同じ遣唐使で唐に渡り、密教を学んで真言密教を広めた僧である。",
+      "sourceUrls": [],
+      "tags": [
+        "神社・寺院"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4K v0.9 未承認編集提案・局所査読前",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第6次査読による推定（受験者実測なし、最終修正の再査読前）"
+    },
+    {
+      "id": "mock-2026-06-016",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 16,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "神社・寺院",
+      "subcategory": "神社・寺院",
+      "difficulty": "標準",
+      "question": "法然の廟所がある京都の浄土宗総本山はどれか。",
+      "choices": [
+        "清浄華院",
+        "知恩寺",
+        "金戒光明寺",
+        "知恩院"
+      ],
+      "correct": "知恩院",
+      "explanation": "知恩院は浄土宗の総本山で、法然が晩年を過ごし入寂した東山・大谷の地に営まれた。境内の御廟は法然の遺骨を納める廟所で、国宝の御影堂（寛永16年〈1639〉再建）は法然の御影（像）を安置する本堂である。知恩寺・清浄華院・金戒光明寺は、いずれも京都にある浄土宗の大本山で、総本山ではない。",
+      "sourceUrls": [
+        "https://www.chion-in.or.jp/highlight/building/gobyo.php",
+        "https://www.chion-in.or.jp/highlight/building/mieido.php"
+      ],
+      "tags": [
+        "神社・寺院"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4K v0.9 未承認編集提案・局所査読前",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第6次査読による推定（受験者実測なし、最終修正の再査読前）"
+    },
+    {
+      "id": "mock-2026-06-017",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 17,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "神社・寺院",
+      "subcategory": "神社・寺院",
+      "difficulty": "標準",
+      "question": "鎌倉時代末期に大徳寺を開いた臨済宗の禅僧は誰か。",
+      "choices": [
+        "円爾",
+        "宗峰妙超",
+        "夢窓疎石",
+        "無関普門"
+      ],
+      "correct": "宗峰妙超",
+      "explanation": "大徳寺は宗峰妙超（大燈国師）が開いた。無関普門は南禅寺、円爾は東福寺の開山。夢窓疎石は天龍寺・相国寺（勧請開山）の開山。",
+      "sourceUrls": [],
+      "tags": [
+        "神社・寺院"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-018",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 18,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "神社・寺院",
+      "subcategory": "神社・寺院",
+      "difficulty": "標準",
+      "question": "寛文元年（1661）、宇治に黄檗山萬福寺を開いた禅僧は誰か。",
+      "choices": [
+        "蘭渓道隆",
+        "即非如一",
+        "隠元隆琦",
+        "木庵性瑫"
+      ],
+      "correct": "隠元隆琦",
+      "explanation": "隠元隆琦は承応3年（1654）に明から来日し、寛文元年に萬福寺を開いた。木庵性瑫は萬福寺第2代住持、即非如一も隠元の弟子の渡来僧。蘭渓道隆は鎌倉・建長寺の開山。",
+      "sourceUrls": [],
+      "tags": [
+        "神社・寺院"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-019",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 19,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "神社・寺院",
+      "subcategory": "神社・寺院",
+      "difficulty": "標準",
+      "question": "京都の泉涌寺の通称はどれか。",
+      "choices": [
+        "百万遍",
+        "革堂",
+        "御寺",
+        "因幡堂"
+      ],
+      "correct": "御寺",
+      "explanation": "泉涌寺は鎌倉時代の四条天皇以降、歴代の天皇・皇族の陵墓が境内に営まれ、皇室の菩提所として「御寺（みてら）」と呼ばれる。東山の月輪山の麓にある真言宗泉涌寺派の総本山である。百万遍は知恩寺、革堂は行願寺、因幡堂は平等寺の通称である。",
+      "sourceUrls": [],
+      "tags": [
+        "神社・寺院"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4I-v0.8-PR-UNAPPROVED-NOT-INDEPENDENTLY-REVIEWED",
+      "evidenceStatus": "査読提案を暫定反映。各誤答・典拠は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-020",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 20,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "神社・寺院",
+      "subcategory": "神社・寺院",
+      "difficulty": "標準",
+      "question": "京都の壬生寺が属する宗派はどれか。",
+      "choices": [
+        "律宗",
+        "臨済宗",
+        "真言宗",
+        "天台宗"
+      ],
+      "correct": "律宗",
+      "explanation": "壬生寺は律宗の大本山で、本尊は地蔵菩薩。壬生狂言（重要無形民俗文化財）や、新選組ゆかりの寺としても知られる。",
+      "sourceUrls": [],
+      "tags": [
+        "神社・寺院"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-021",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 21,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "建築・庭園・美術",
+      "subcategory": "建築・庭園・美術",
+      "difficulty": "標準",
+      "question": "現在の京都御所の紫宸殿南庭に植えられている樹木の配置として正しいものはどれか。",
+      "choices": [
+        "西側に左近の桜・東側に右近の橘",
+        "東側に左近の桜・西側に右近の橘",
+        "東側に左近の梅・西側に右近の橘",
+        "東側に左近の橘・西側に右近の桜"
+      ],
+      "correct": "東側に左近の桜・西側に右近の橘",
+      "explanation": "紫宸殿の南庭には、東側に「左近の桜」、西側に「右近の橘」が植えられている。左右は、紫宸殿に座した天皇が南を向いたときの左右で、東が左、西が右にあたる。名称は、儀式の際に左近衛府・右近衛府の官人がそれぞれの木の近くに陣を敷いたことに由来する。左近の木は平安時代初期には梅であったが、のちに桜に植え替えられたと伝わるため、「左近の梅」は現在の配置ではない。",
+      "sourceUrls": [],
+      "tags": [
+        "建築・庭園・美術"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "v0.7未承認・第4次査読後編集・次回独立査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-022",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 22,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "建築・庭園・美術",
+      "subcategory": "建築・庭園・美術",
+      "difficulty": "基本",
+      "question": "桂離宮の庭園形式として最も適切なものはどれか。",
+      "choices": [
+        "枯山水庭園",
+        "浄土式庭園",
+        "池泉回遊式庭園",
+        "露地だけから成る庭園"
+      ],
+      "correct": "池泉回遊式庭園",
+      "explanation": "桂離宮の庭園は、中心の池の周りに御殿や茶屋を配し、園路をめぐりながら景色の移り変わりを楽しむ池泉回遊式庭園の代表例である。枯山水は龍安寺石庭など、浄土式庭園は平等院・浄瑠璃寺などに見られる。",
+      "sourceUrls": [],
+      "tags": [
+        "建築・庭園・美術"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-023",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 23,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "建築・庭園・美術",
+      "subcategory": "建築・庭園・美術",
+      "difficulty": "標準",
+      "question": "修学院離宮の上離宮の大きな池は何と呼ばれるか。",
+      "choices": [
+        "浴龍池",
+        "曹源池",
+        "鏡容池",
+        "心字池"
+      ],
+      "correct": "浴龍池",
+      "explanation": "修学院離宮は後水尾上皇が造営した山荘で、上離宮の浴龍池は谷をせき止めて造った大池。隣雲亭から池と洛北の山並みを一望できる。曹源池は天龍寺、鏡容池は龍安寺の池。",
+      "sourceUrls": [],
+      "tags": [
+        "建築・庭園・美術"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-024",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 24,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "建築・庭園・美術",
+      "subcategory": "建築・庭園・美術",
+      "difficulty": "基本",
+      "question": "金閣寺の金閣の正式名称はどれか。",
+      "choices": [
+        "経蔵",
+        "舎利殿",
+        "開山堂",
+        "法堂"
+      ],
+      "correct": "舎利殿",
+      "explanation": "金閣は足利義満が営んだ北山殿の一部として建てられた舎利殿で、三層の楼閣のうち初層は寝殿造風、二層は武家造風、三層は禅宗様の仏殿風とされ、二層・三層に金箔が貼られている。昭和25年（1950）の放火で焼失し、昭和30年（1955）に再建された。経蔵は経典を納める建物、開山堂は寺を開いた僧を祀る堂、法堂は禅寺で説法を行う堂で、いずれも金閣の名称ではない。",
+      "sourceUrls": [],
+      "tags": [
+        "建築・庭園・美術"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4I-v0.8-PR-UNAPPROVED-NOT-INDEPENDENTLY-REVIEWED",
+      "evidenceStatus": "査読提案を暫定反映。各誤答・典拠は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-025",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 25,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "建築・庭園・美術",
+      "subcategory": "建築・庭園・美術",
+      "difficulty": "標準",
+      "question": "慈照寺の東求堂は、足利義政が何のために建てた建物とされるか。",
+      "choices": [
+        "禅僧の坐禅堂",
+        "舎利を納める塔",
+        "持仏堂",
+        "梵鐘を吊る鐘楼"
+      ],
+      "correct": "持仏堂",
+      "explanation": "東求堂は文明18年（1486）ごろ、足利義政が東山殿に建てた持仏堂で、阿弥陀如来像を安置する（国宝）。東北隅の四畳半「同仁斎」は付書院と違棚を備えた座敷として現存最古とされ、のちの茶室や和室の源流と位置づけられる。坐禅堂・舎利を納める塔・鐘楼は、いずれも東求堂の用途ではない。",
+      "sourceUrls": [
+        "https://ja.kyoto.travel/tourism/single01.php?category_id=7&tourism_id=308"
+      ],
+      "tags": [
+        "建築・庭園・美術"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "代表的典拠あり・全誤答の独立検証は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-026",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 26,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "建築・庭園・美術",
+      "subcategory": "建築・庭園・美術",
+      "difficulty": "基本",
+      "question": "二条城二の丸御殿の主要な座敷構成に見られる建築様式はどれか。",
+      "choices": [
+        "校倉造",
+        "書院造",
+        "大仏様",
+        "寝殿造"
+      ],
+      "correct": "書院造",
+      "explanation": "二条城二の丸御殿（国宝）は、遠侍・式台・大広間・蘇鉄の間・黒書院・白書院の6棟が雁行形に連なる武家風書院造の代表例で、床・違棚・付書院・帳台構からなる座敷飾りと狩野派の障壁画が将軍の格式を示す。現在の姿は寛永3年（1626）の後水尾天皇行幸に向けた改修による。寝殿造は平安貴族の住宅、校倉造は正倉院などの倉庫、大仏様は東大寺南大門などに見られる寺院建築の様式である。",
+      "sourceUrls": [],
+      "tags": [
+        "建築・庭園・美術"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-027",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 27,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "建築・庭園・美術",
+      "subcategory": "建築・庭園・美術",
+      "difficulty": "基本",
+      "question": "東山の清水寺の本堂で採用される懸造の別称はどれか。",
+      "choices": [
+        "校倉造",
+        "舞台造",
+        "大社造",
+        "八幡造"
+      ],
+      "correct": "舞台造",
+      "explanation": "清水寺本堂は崖に長い柱を組んで床を張り出す懸造で、張り出した部分が「清水の舞台」と呼ばれることから舞台造とも言う。現在の本堂は寛永10年（1633）に徳川家光の寄進で再建された。",
+      "sourceUrls": [],
+      "tags": [
+        "建築・庭園・美術"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-028",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 28,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "建築・庭園・美術",
+      "subcategory": "建築・庭園・美術",
+      "difficulty": "標準",
+      "question": "与謝蕪村と円山応挙に学んだ呉春（松村月溪）を祖とする京都の画派はどれか。",
+      "choices": [
+        "鶴沢派",
+        "岸派",
+        "四条派",
+        "原派"
+      ],
+      "correct": "四条派",
+      "explanation": "呉春が四条通付近に住んだことから四条派と呼ばれ、円山派と合わせて円山四条派と総称される。岸派は岸駒、原派は原在中、鶴沢派は鶴沢探山に始まる、いずれも京都の画派。",
+      "sourceUrls": [],
+      "tags": [
+        "建築・庭園・美術"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-029",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 29,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "建築・庭園・美術",
+      "subcategory": "建築・庭園・美術",
+      "difficulty": "基本",
+      "question": "俵屋宗達の代表的な屏風絵として知られるのはどれか。",
+      "choices": [
+        "風神雷神図屏風",
+        "洛中洛外図屏風（上杉本）",
+        "松林図屏風",
+        "唐獅子図屏風"
+      ],
+      "correct": "風神雷神図屏風",
+      "explanation": "「風神雷神図屏風」（国宝、建仁寺蔵）は俵屋宗達の代表作で、のちに尾形光琳・酒井抱一が模写した。松林図屏風は長谷川等伯、唐獅子図屏風と上杉本洛中洛外図屏風は狩野永徳の作。",
+      "sourceUrls": [],
+      "tags": [
+        "建築・庭園・美術"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-030",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 30,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "建築・庭園・美術",
+      "subcategory": "建築・庭園・美術",
+      "difficulty": "標準",
+      "question": "明治期、山県有朋の別荘・無鄰菴の庭園を手がけ、東山を借景に琵琶湖疏水の水を引き入れた作庭で、近代日本庭園の先駆けとされる庭師は誰か。",
+      "choices": [
+        "重森三玲",
+        "中根金作",
+        "七代小川治兵衛",
+        "小堀遠州"
+      ],
+      "correct": "七代小川治兵衛",
+      "explanation": "七代小川治兵衛（植治）は明治から昭和初期にかけて活躍した京都の庭師で、明治27〜29年（1894〜96）ごろ、山県有朋の意向を受けて無鄰菴の庭園をつくった。東山を借景とし、琵琶湖疏水から引いた水を流れとして取り入れた明るい芝生の庭は、近代日本庭園の先駆けと評価される。平安神宮神苑や円山公園なども手がけた。重森三玲は昭和期に東福寺方丈庭園などを作庭した作庭家、中根金作は昭和期に城南宮の楽水苑などを手がけた作庭家、小堀遠州は江戸時代初期の大名茶人で、作庭にも優れた人物である。",
+      "sourceUrls": [
+        "https://ja.kyoto.travel/tourism/single01.php?category_id=8&tourism_id=709"
+      ],
+      "tags": [
+        "建築・庭園・美術"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4K v0.9 未承認編集提案・局所査読前",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第6次査読による推定（受験者実測なし、最終修正の再査読前）"
+    },
+    {
+      "id": "mock-2026-06-031",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 31,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "伝統文化・芸能",
+      "subcategory": "伝統文化・芸能",
+      "difficulty": "やや難",
+      "question": "元伯宗旦の三男で、千家の家督と不審菴を継承し表千家の基礎を固めた茶人は誰か。",
+      "choices": [
+        "一翁宗守",
+        "仙叟宗室",
+        "千少庵",
+        "江岑宗左"
+      ],
+      "correct": "江岑宗左",
+      "explanation": "千利休の孫・元伯宗旦は、家督と不審菴を三男の江岑宗左に譲り、自らは隠居所として今日庵を営んだ。江岑宗左の系統が表千家、今日庵を継いだ四男・仙叟宗室の系統が裏千家、次男・一翁宗守の系統が武者小路千家で、これらを三千家と総称する。千少庵は宗旦の父で、利休の自刃後に京都で千家を再興した人物である。",
+      "sourceUrls": [
+        "https://www.omotesenke.jp/about-omotesenke/"
+      ],
+      "tags": [
+        "伝統文化・芸能"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "代表的典拠あり・全誤答の独立検証は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-032",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 32,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "伝統文化・芸能",
+      "subcategory": "伝統文化・芸能",
+      "difficulty": "標準",
+      "question": "千家十職で釜師を務める家はどれか。",
+      "choices": [
+        "大西清右衛門家",
+        "土田友湖家",
+        "中村宗哲家",
+        "黒田正玄家"
+      ],
+      "correct": "大西清右衛門家",
+      "explanation": "千家十職のうち、釜師は大西清右衛門家。袋師は土田友湖、塗師は中村宗哲、柄杓師は黒田正玄の家である。",
+      "sourceUrls": [],
+      "tags": [
+        "伝統文化・芸能"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-033",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 33,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "伝統文化・芸能",
+      "subcategory": "伝統文化・芸能",
+      "difficulty": "基本",
+      "question": "西陣織が「先染めの紋織物」と呼ばれる理由として適切なものはどれか。",
+      "choices": [
+        "糸を先に染め、織り方で文様を表すから",
+        "織った布を板で挟んで染めるから",
+        "白生地を織り、筆で文様を描くから",
+        "文様に糊を置き、地色を後で染めるから"
+      ],
+      "correct": "糸を先に染め、織り方で文様を表すから",
+      "explanation": "西陣織は、糸を先に染めてから織り、経糸と緯糸の組み合わせで文様を表す「先染めの紋織物」。白生地を織ってから染める友禅（後染め）とは対照的である。",
+      "sourceUrls": [],
+      "tags": [
+        "伝統文化・芸能"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-034",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 34,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "伝統文化・芸能",
+      "subcategory": "伝統文化・芸能",
+      "difficulty": "基本",
+      "question": "京友禅で、地染めの後に生地へ蒸気を当てる「蒸し」工程の主な目的はどれか。",
+      "choices": [
+        "生地の下絵を描く",
+        "絹糸を撚り合わせる",
+        "刺繍糸を固定する",
+        "染料を定着・発色させる"
+      ],
+      "correct": "染料を定着・発色させる",
+      "explanation": "京友禅では、下絵・糸目糊置き・挿し友禅・伏せ糊・地染めの後、生地を蒸し箱で蒸して染料を繊維に定着させ、色を鮮やかに発色させる。その後、水元（水洗）で糊や余分な染料を落とす。蒸しが不十分だと色落ちや色むらの原因になる。下絵を描くのは初期の工程、糸を撚り合わせるのは製糸・撚糸の工程、刺繍糸を留めるのは仕上げの刺繍の工程で、いずれも蒸しの目的ではない。",
+      "sourceUrls": [
+        "https://www.kyosenren.or.jp/union/yuzen-musi.html"
+      ],
+      "tags": [
+        "伝統文化・芸能"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "代表的典拠あり・全誤答の独立検証は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-035",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 35,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "伝統文化・芸能",
+      "subcategory": "伝統文化・芸能",
+      "difficulty": "基本",
+      "question": "京都の花街のうち、鴨川の西岸に沿う花街はどれか。",
+      "choices": [
+        "宮川町",
+        "先斗町",
+        "上七軒",
+        "祇園東"
+      ],
+      "correct": "先斗町",
+      "explanation": "先斗町は鴨川西岸と木屋町通の間、三条から四条にかけて細長く続く花街で、春に「鴨川をどり」を上演する。宮川町は鴨川東岸、上七軒は北野天満宮の東、祇園東は四条通の北側にある花街。",
+      "sourceUrls": [],
+      "tags": [
+        "伝統文化・芸能"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-036",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 36,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "伝統文化・芸能",
+      "subcategory": "伝統文化・芸能",
+      "difficulty": "標準",
+      "question": "能楽シテ方五流のうち、唯一京都に家元を置く流派はどれか。",
+      "choices": [
+        "金春流",
+        "金剛流",
+        "宝生流",
+        "観世流"
+      ],
+      "correct": "金剛流",
+      "explanation": "シテ方五流（観世・宝生・金春・金剛・喜多）のうち、宗家が京都にあるのは金剛流だけで、京都御苑西側の金剛能楽堂を拠点とする。",
+      "sourceUrls": [],
+      "tags": [
+        "伝統文化・芸能"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-037",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 37,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "伝統文化・芸能",
+      "subcategory": "伝統文化・芸能",
+      "difficulty": "標準",
+      "question": "京都を拠点に大蔵流狂言を伝える家はどれか。",
+      "choices": [
+        "三宅藤九郎家",
+        "野村万蔵家",
+        "野村又三郎家",
+        "茂山千五郎家"
+      ],
+      "correct": "茂山千五郎家",
+      "explanation": "茂山千五郎家は京都を拠点とする大蔵流狂言の家で、京都ではほかに茂山忠三郎家も大蔵流を伝える。野村万蔵家・三宅藤九郎家・野村又三郎家はいずれも和泉流の家。",
+      "sourceUrls": [],
+      "tags": [
+        "伝統文化・芸能"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-038",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 38,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "伝統文化・芸能",
+      "subcategory": "伝統文化・芸能",
+      "difficulty": "標準",
+      "question": "近松門左衛門が京都で歌舞伎の作者として活動した時期に、多くの作品を書いて提携した名優は誰か。",
+      "choices": [
+        "初代市川團十郎",
+        "初代坂田藤十郎",
+        "初代芳沢あやめ",
+        "初代中村勘三郎"
+      ],
+      "correct": "初代坂田藤十郎",
+      "explanation": "近松は元禄期に京都の都万太夫座で初代坂田藤十郎のために歌舞伎台本を書き、和事の名作を生んだ。その後、竹本義太夫と組んで人形浄瑠璃に重心を移した。",
+      "sourceUrls": [],
+      "tags": [
+        "伝統文化・芸能"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-039",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 39,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "伝統文化・芸能",
+      "subcategory": "伝統文化・芸能",
+      "difficulty": "基本",
+      "question": "京都の京舞井上流と特に関わりが深い花街はどれか。",
+      "choices": [
+        "祇園甲部",
+        "宮川町",
+        "先斗町",
+        "上七軒"
+      ],
+      "correct": "祇園甲部",
+      "explanation": "京舞井上流は祇園甲部の舞の流儀で、家元は代々「井上八千代」を名乗る。祇園甲部の「都をどり」も井上流の振付で上演される。",
+      "sourceUrls": [],
+      "tags": [
+        "伝統文化・芸能"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-040",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 40,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "伝統文化・芸能",
+      "subcategory": "伝統文化・芸能",
+      "difficulty": "標準",
+      "question": "版木に雲母などの絵具をのせ、和紙に文様を手摺りして作る京都の工芸品はどれか。",
+      "choices": [
+        "京象嵌",
+        "京からかみ",
+        "京焼",
+        "京くみひも"
+      ],
+      "correct": "京からかみ",
+      "explanation": "京からかみは、文様を彫った版木に雲母（きら）や胡粉などの絵具をのせ、和紙を当てて手でこすり写す工芸品で、襖や壁紙に用いられる。京象嵌は金属に金銀をはめ込む技法、京くみひもは絹糸を組む工芸。",
+      "sourceUrls": [],
+      "tags": [
+        "伝統文化・芸能"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-041",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 41,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "祭礼・行事",
+      "subcategory": "祭礼・行事",
+      "difficulty": "基本",
+      "question": "祇園祭の前祭（さきまつり）の山鉾巡行が行われる日はどれか。",
+      "choices": [
+        "7月24日",
+        "7月21日",
+        "7月10日",
+        "7月17日"
+      ],
+      "correct": "7月17日",
+      "explanation": "祇園祭の山鉾巡行は、7月17日の前祭と7月24日の後祭の2回行われる。昭和41年（1966）から17日に合同で行われていたが、平成26年（2014）に後祭の巡行が49年ぶりに復活し、本来の2回の形に戻った。前祭は長刀鉾を先頭に進み、後祭の巡行には大船鉾などが加わる。7月10日は神輿洗が行われる日で、巡行日ではない。",
+      "sourceUrls": [],
+      "tags": [
+        "祭礼・行事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-042",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 42,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "祭礼・行事",
+      "subcategory": "祭礼・行事",
+      "difficulty": "やや難",
+      "question": "葵祭で、斎王代を中心とする女人列が行列に加わるようになったのはいつからか。",
+      "choices": [
+        "昭和31年（1956）",
+        "明治17年（1884）",
+        "平成6年（1994）",
+        "大正3年（1914）"
+      ],
+      "correct": "昭和31年（1956）",
+      "explanation": "斎王は未婚の皇女から選ばれて賀茂社に奉仕した女性で、平安時代初期の嵯峨天皇の代に始まり、鎌倉時代初期に途絶えた。葵祭（賀茂祭）自体は明治17年（1884）に旧儀に近い形で再興されたが、斎王に代わる斎王代と女人列が行列に加わったのは昭和31年（1956）である。斎王代は京都ゆかりの一般女性から選ばれ、十二単姿で腰輿（およよ）に乗って行列する。",
+      "sourceUrls": [],
+      "tags": [
+        "祭礼・行事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-043",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 43,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "祭礼・行事",
+      "subcategory": "祭礼・行事",
+      "difficulty": "標準",
+      "question": "時代祭の時代風俗行列が、当日の正午に出発する地点はどこか。",
+      "choices": [
+        "平安神宮の応天門前",
+        "京都御所の建礼門前",
+        "二条城の東大手門前",
+        "八坂神社の西楼門前"
+      ],
+      "correct": "京都御所の建礼門前",
+      "explanation": "時代祭は毎年10月22日に行われる平安神宮の祭礼である。朝、祭神（桓武天皇・孝明天皇）の神霊を乗せた鳳輦が平安神宮から京都御所へ向かい、正午に時代風俗行列が京都御所の建礼門前を出発する。行列は明治維新から延暦時代へと時代をさかのぼる順に、烏丸通・御池通・三条通などを経て平安神宮へ向かう。",
+      "sourceUrls": [
+        "https://ja.kyoto.travel/event/major/jidai/letsgo.php"
+      ],
+      "tags": [
+        "祭礼・行事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "代表的典拠あり・全誤答の独立検証は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-044",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 44,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "祭礼・行事",
+      "subcategory": "祭礼・行事",
+      "difficulty": "基本",
+      "question": "五山送り火で「大文字」が点火される山はどれか。",
+      "choices": [
+        "如意ヶ嶽",
+        "愛宕山",
+        "比叡山",
+        "船岡山"
+      ],
+      "correct": "如意ヶ嶽",
+      "explanation": "8月16日の五山送り火で最初に点火される「大文字」は、東山の如意ヶ嶽の西峰（通称・大文字山）に灯される。左大文字は大北山、鳥居形は嵯峨鳥居本の曼荼羅山で点火される。",
+      "sourceUrls": [],
+      "tags": [
+        "祭礼・行事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-045",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 45,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "祭礼・行事",
+      "subcategory": "祭礼・行事",
+      "difficulty": "基本",
+      "question": "壬生寺の壬生狂言の特徴として正しいものはどれか。",
+      "choices": [
+        "台詞を用いない無言劇で演じられる",
+        "毎年元日に一日だけ上演される",
+        "能面を用いず、能舞台で謡に合わせて演じる",
+        "女性の演者だけで演じられる"
+      ],
+      "correct": "台詞を用いない無言劇で演じられる",
+      "explanation": "壬生狂言は鎌倉時代に円覚上人が始めたと伝わる大念仏狂言で、面を着けた演者が鉦・太鼓・笛の囃子に合わせ、台詞のない無言劇として演じる。春・節分・秋に公開される。",
+      "sourceUrls": [],
+      "tags": [
+        "祭礼・行事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-046",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 46,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "祭礼・行事",
+      "subcategory": "祭礼・行事",
+      "difficulty": "標準",
+      "question": "節分に「鬼法楽」が行われる、紫式部ゆかりの寺院はどれか。",
+      "choices": [
+        "因幡堂",
+        "廬山寺",
+        "誠心院",
+        "頂法寺"
+      ],
+      "correct": "廬山寺",
+      "explanation": "廬山寺は紫式部の邸宅跡とされる寺で、節分には三匹の鬼が本堂で踊ったのち追い払われる「鬼法楽（鬼おどり）」が行われる。誠心院は和泉式部ゆかりの寺。",
+      "sourceUrls": [],
+      "tags": [
+        "祭礼・行事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-047",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 47,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "祭礼・行事",
+      "subcategory": "祭礼・行事",
+      "difficulty": "基本",
+      "question": "京都の北野天満宮で、2月25日に営まれる行事はどれか。",
+      "choices": [
+        "御蔭祭",
+        "曲水の宴",
+        "梅花祭",
+        "御手洗祭"
+      ],
+      "correct": "梅花祭",
+      "explanation": "梅花祭は菅原道真の祥月命日にあたる2月25日に北野天満宮で営まれる祭典で、道真が梅を愛したことにちなみ、梅花御供と呼ばれる供物が神前に供えられる。境内の梅苑では花街の芸舞妓による野点も行われる。御蔭祭と御手洗祭は北野天満宮の行事ではなく、曲水の宴は城南宮などで行われる行事である。",
+      "sourceUrls": [],
+      "tags": [
+        "祭礼・行事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4I-v0.8-PR-UNAPPROVED-NOT-INDEPENDENTLY-REVIEWED",
+      "evidenceStatus": "査読提案を暫定反映。各誤答・典拠は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-048",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 48,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "祭礼・行事",
+      "subcategory": "祭礼・行事",
+      "difficulty": "標準",
+      "question": "葵祭に先立つ斎王代の御禊は、例年、下鴨神社とどの神社で隔年交互に行われるか。",
+      "choices": [
+        "上賀茂神社",
+        "松尾大社",
+        "八坂神社",
+        "貴船神社"
+      ],
+      "correct": "上賀茂神社",
+      "explanation": "葵祭（5月15日）に先立ち、斎王代と女人列の女性たちが手を水に浸して身を清める「斎王代御禊の儀」は、5月上旬に上賀茂神社と下鴨神社で隔年交互に行われる。葵祭は賀茂別雷神社（上賀茂神社）と賀茂御祖神社（下鴨神社）の例祭であり、松尾大社・八坂神社・貴船神社で御禊が行われることはない。",
+      "sourceUrls": [],
+      "tags": [
+        "祭礼・行事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-049",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 49,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "祭礼・行事",
+      "subcategory": "祭礼・行事",
+      "difficulty": "標準",
+      "question": "京都の大原で、毎年5月に「御懺法講」を営む寺院はどれか。",
+      "choices": [
+        "三千院",
+        "来迎院",
+        "勝林院",
+        "寂光院"
+      ],
+      "correct": "三千院",
+      "explanation": "三千院では毎年5月30日、宸殿で歴代天皇の追善のために御懺法講を営む。声明と雅楽を融合した法要で、かつては宮中で行われていた。勝林院・来迎院は大原の声明の道場として知られる。",
+      "sourceUrls": [],
+      "tags": [
+        "祭礼・行事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-050",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 50,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "祭礼・行事",
+      "subcategory": "祭礼・行事",
+      "difficulty": "標準",
+      "question": "京都の寺社で、大根焚きの行事で特に知られる千本釈迦堂の正式名称はどれか。",
+      "choices": [
+        "大乗寺",
+        "大徳寺",
+        "大報恩寺",
+        "大善寺"
+      ],
+      "correct": "大報恩寺",
+      "explanation": "千本釈迦堂の正式名称は大報恩寺。本堂（国宝）は安貞元年（1227）の建立で、洛中に残る最古の木造建造物とされる。12月7・8日の成道会に大根焚きが行われる。",
+      "sourceUrls": [],
+      "tags": [
+        "祭礼・行事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-051",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 51,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "生活文化・食文化",
+      "subcategory": "生活文化・食文化",
+      "difficulty": "基本",
+      "question": "京都の正月の雑煮の一般的な組合せとして適切なものはどれか。",
+      "choices": [
+        "醤油仕立てと焼き餅",
+        "白味噌仕立てと丸餅",
+        "すまし汁と角餅",
+        "赤味噌仕立てと角餅"
+      ],
+      "correct": "白味噌仕立てと丸餅",
+      "explanation": "京都の雑煮は白味噌仕立ての汁に丸餅を入れるのが一般的で、餅は焼かずに煮る。頭芋（親芋）や祝い大根なども丸く切って入れ、角を立てずに円満に過ごせるよう願う。関東などでは醤油味のすまし汁に焼いた角餅を入れることが多く、雑煮は地域差の大きい料理の代表例である。",
+      "sourceUrls": [],
+      "tags": [
+        "生活文化・食文化"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-052",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 52,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "生活文化・食文化",
+      "subcategory": "生活文化・食文化",
+      "difficulty": "基本",
+      "question": "京野菜の聖護院かぶを用いた漬物として知られるのはどれか。",
+      "choices": [
+        "しば漬",
+        "すぐき漬",
+        "千枚漬",
+        "奈良漬"
+      ],
+      "correct": "千枚漬",
+      "explanation": "千枚漬は聖護院かぶを薄く切り、昆布・酢・砂糖などで漬けた京漬物で、冬の京都を代表する味である。江戸時代末に宮中の料理方が考案したと伝わる。しば漬・すぐき漬も京都の三大漬物に数えられるが、聖護院かぶを用いるものではない。奈良漬は瓜などを酒粕に漬けた奈良ゆかりの漬物である。",
+      "sourceUrls": [],
+      "tags": [
+        "生活文化・食文化"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4I-v0.8-PR-UNAPPROVED-NOT-INDEPENDENTLY-REVIEWED",
+      "evidenceStatus": "査読提案を暫定反映。各誤答・典拠は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-053",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 53,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "生活文化・食文化",
+      "subcategory": "生活文化・食文化",
+      "difficulty": "基本",
+      "question": "祇園祭は、京都の夏に旬を迎える魚にちなんで別名何と呼ばれるか。",
+      "choices": [
+        "鱧祭",
+        "鮎祭",
+        "鯖祭",
+        "鯛祭"
+      ],
+      "correct": "鱧祭",
+      "explanation": "祇園祭が行われる7月は鱧が旬を迎え、骨切りした鱧の落としや鱧寿司が祭の膳に欠かせないことから「鱧祭」とも呼ばれる。",
+      "sourceUrls": [
+        "https://ja.kyoto.travel/"
+      ],
+      "tags": [
+        "生活文化・食文化"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "代表的典拠あり・全誤答の独立検証は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-054",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 54,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "生活文化・食文化",
+      "subcategory": "生活文化・食文化",
+      "difficulty": "標準",
+      "question": "京都の冬の料理で、えびいもと棒だらを炊き合わせた料理はどれか。",
+      "choices": [
+        "にしんそば",
+        "たぬきうどん",
+        "いもぼう",
+        "鯖寿司"
+      ],
+      "correct": "いもぼう",
+      "explanation": "いもぼうは、えびいもと棒だら（干しだら）を炊き合わせた京料理で、円山公園の「いもぼう平野家」が発祥とされる。",
+      "sourceUrls": [],
+      "tags": [
+        "生活文化・食文化"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-055",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 55,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "生活文化・食文化",
+      "subcategory": "生活文化・食文化",
+      "difficulty": "基本",
+      "question": "和菓子の八ッ橋に伝統的に用いられる香辛料はどれか。",
+      "choices": [
+        "花椒",
+        "唐辛子",
+        "山椒",
+        "ニッキ"
+      ],
+      "correct": "ニッキ",
+      "explanation": "八ッ橋は米粉に砂糖とニッキ（肉桂）を加えて焼いた京菓子。生地を焼かない「生八ッ橋」も広く親しまれている。",
+      "sourceUrls": [],
+      "tags": [
+        "生活文化・食文化"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-056",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 56,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "生活文化・食文化",
+      "subcategory": "生活文化・食文化",
+      "difficulty": "基本",
+      "question": "京都の宇治茶のうち、覆い下栽培で育てられる高級茶の代表はどれか。",
+      "choices": [
+        "ほうじ茶",
+        "番茶",
+        "玄米茶",
+        "玉露"
+      ],
+      "correct": "玉露",
+      "explanation": "玉露は、新芽の時期に茶園をよしずや寒冷紗で覆って日光を遮る「覆い下栽培」の茶葉から作る高級茶。抹茶の原料となる碾茶も覆い下で育てる。",
+      "sourceUrls": [],
+      "tags": [
+        "生活文化・食文化"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-057",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 57,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "生活文化・食文化",
+      "subcategory": "生活文化・食文化",
+      "difficulty": "基本",
+      "question": "今宮神社の門前で、竹串に刺したきな粉まぶしの小餅を炭火で焼き、白味噌のたれをかけて供する名物はどれか。",
+      "choices": [
+        "あぶり餅",
+        "唐板",
+        "やきもち",
+        "粟餅"
+      ],
+      "correct": "あぶり餅",
+      "explanation": "あぶり餅は今宮神社東門前の茶店で供され、疫病除けの信仰と結び付く。粟餅は北野天満宮前、唐板は上御霊神社前、やきもち（葵餅）は上賀茂神社前の名物。",
+      "sourceUrls": [],
+      "tags": [
+        "生活文化・食文化"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-058",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 58,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "生活文化・食文化",
+      "subcategory": "生活文化・食文化",
+      "difficulty": "基本",
+      "question": "京ことばの「ぶぶ漬け」で「ぶぶ」が指すものは何か。",
+      "choices": [
+        "漬物",
+        "湯葉",
+        "お茶",
+        "米"
+      ],
+      "correct": "お茶",
+      "explanation": "京ことばの「ぶぶ」は茶（お茶）のことで、「ぶぶ漬け」は茶漬けを指す。「ぶぶ漬けでもどうどす」が客に帰りを促す遠回しな表現だという話は、京都の言い回しを誇張した逸話として広く知られている。湯葉・漬物・米を指す語ではない。",
+      "sourceUrls": [],
+      "tags": [
+        "生活文化・食文化"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-059",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 59,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "生活文化・食文化",
+      "subcategory": "生活文化・食文化",
+      "difficulty": "標準",
+      "question": "京ことばの「はばかりさん」の意味に最も近いものはどれか。",
+      "choices": [
+        "お大事に",
+        "遠慮してください",
+        "ご苦労さま",
+        "お手洗い"
+      ],
+      "correct": "ご苦労さま",
+      "explanation": "「はばかりさん」は「お世話さま・ご苦労さま」にあたるねぎらい・礼の言葉。「はばかり（お手洗い）」と混同しやすい。",
+      "sourceUrls": [],
+      "tags": [
+        "生活文化・食文化"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-060",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 60,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "生活文化・食文化",
+      "subcategory": "生活文化・食文化",
+      "difficulty": "基本",
+      "question": "京都の京ことばで「はんなり」が表すものに最も近いのはどれか。",
+      "choices": [
+        "寂しく物悲しいさま",
+        "無骨で荒々しいさま",
+        "華やかで上品なさま",
+        "慌ただしいさま"
+      ],
+      "correct": "華やかで上品なさま",
+      "explanation": "「はんなり」は、華やかで上品、明るく落ち着いた様子を表す京ことば。色合いや着物の柄、人柄などをほめるときに使う。",
+      "sourceUrls": [],
+      "tags": [
+        "生活文化・食文化"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-061",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 61,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "地理・観光・時事",
+      "subcategory": "地理・観光・時事",
+      "difficulty": "標準",
+      "question": "京都の通りで、烏丸通の東隣を南北に走る通りはどれか。",
+      "choices": [
+        "新町通",
+        "油小路通",
+        "室町通",
+        "東洞院通"
+      ],
+      "correct": "東洞院通",
+      "explanation": "南北の通りは、烏丸通の東隣が東洞院通、西隣が室町通。その西に新町通・西洞院通・油小路通なども並ぶ。",
+      "sourceUrls": [],
+      "tags": [
+        "地理・観光・時事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-062",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 62,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "地理・観光・時事",
+      "subcategory": "地理・観光・時事",
+      "difficulty": "基本",
+      "question": "京都盆地の西側を流れて淀川水系を形成する河川はどれか。",
+      "choices": [
+        "鴨川",
+        "白川",
+        "高野川",
+        "桂川"
+      ],
+      "correct": "桂川",
+      "explanation": "桂川は京都盆地の西部を南へ流れ、大山崎付近で盆地東部と南部の河川と合流して淀川となる。鴨川・高野川・白川は盆地東部を流れる。",
+      "sourceUrls": [],
+      "tags": [
+        "地理・観光・時事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-063",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 63,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "地理・観光・時事",
+      "subcategory": "地理・観光・時事",
+      "difficulty": "基本",
+      "question": "保津川下りの出発地として知られる京都府の市はどこか。",
+      "choices": [
+        "宮津市",
+        "亀岡市",
+        "宇治市",
+        "舞鶴市"
+      ],
+      "correct": "亀岡市",
+      "explanation": "保津川下りは亀岡市の乗船場から嵐山までの渓谷を舟で下る観光行事で、江戸時代には丹波から京都への物資の輸送路としても利用された。",
+      "sourceUrls": [],
+      "tags": [
+        "地理・観光・時事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-064",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 64,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "地理・観光・時事",
+      "subcategory": "地理・観光・時事",
+      "difficulty": "標準",
+      "question": "天橋立の南端と文珠地区を結び、船の通過時に橋桁が回転する橋はどれか。",
+      "choices": [
+        "廻旋橋",
+        "渡月橋",
+        "大天橋",
+        "観月橋"
+      ],
+      "correct": "廻旋橋",
+      "explanation": "廻旋橋（小天橋）は天橋立の南端、文珠側の水路に架かる橋で、天橋立と文珠地区を結ぶ。宮津湾と阿蘇海を行き来する船が通るたびに、橋桁が約90度回転して水路を開ける。大天橋は天橋立の砂州上にある別の橋、渡月橋は嵐山の桂川に架かる橋、観月橋は伏見区にある橋である。",
+      "sourceUrls": [
+        "https://www.amanohashidate.jp/spot/kaisenkyou/"
+      ],
+      "tags": [
+        "地理・観光・時事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "代表的典拠あり・全誤答の独立検証は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-065",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 65,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "地理・観光・時事",
+      "subcategory": "地理・観光・時事",
+      "difficulty": "標準",
+      "question": "山科盆地の東側で、古来、京都と大津を結ぶ交通の要衝となった峠はどれか。",
+      "choices": [
+        "老ノ坂",
+        "花折峠",
+        "逢坂山",
+        "日ノ岡峠"
+      ],
+      "correct": "逢坂山",
+      "explanation": "逢坂山は山科盆地の東側で大津との間に位置し、古来、京都と近江を結ぶ交通の要衝だった。日ノ岡峠は山科から京都盆地へ入る側、花折峠は若狭方面へ向かう経路にある。",
+      "sourceUrls": [],
+      "tags": [
+        "地理・観光・時事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-066",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 66,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "地理・観光・時事",
+      "subcategory": "地理・観光・時事",
+      "difficulty": "標準",
+      "question": "世界遺産「古都京都の文化財」の構成資産に含まれる二条城の正式な名称はどれか。",
+      "choices": [
+        "元離宮二条城",
+        "二条行宮",
+        "二条離宮",
+        "二条御所"
+      ],
+      "correct": "元離宮二条城",
+      "explanation": "二条城の世界遺産構成資産としての名称は「元離宮二条城」である。二条城は明治17年（1884）に皇室の離宮「二条離宮」となり、昭和14年（1939）に京都市へ下賜されて「元離宮二条城」と呼ばれるようになった。「二条離宮」は旧称であり、現在の名称ではない。国の史跡としての指定名称は「旧二条離宮（二条城）」である。二条御所は室町時代の将軍御所などを指す呼称で、別のものである。",
+      "sourceUrls": [],
+      "tags": [
+        "地理・観光・時事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-067",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 67,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "地理・観光・時事",
+      "subcategory": "地理・観光・時事",
+      "difficulty": "標準",
+      "question": "嵐電（京福電気鉄道）で、嵐山本線と北野線が分岐する駅はどれか。",
+      "choices": [
+        "西院",
+        "帷子ノ辻",
+        "四条大宮",
+        "北野白梅町"
+      ],
+      "correct": "帷子ノ辻",
+      "explanation": "嵐山本線（四条大宮〜嵐山）と北野線（北野白梅町〜帷子ノ辻）は帷子ノ辻駅で接続する。",
+      "sourceUrls": [],
+      "tags": [
+        "地理・観光・時事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-068",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 68,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "地理・観光・時事",
+      "subcategory": "地理・観光・時事",
+      "difficulty": "標準",
+      "question": "平成16年（2004）、峰山町・網野町・久美浜町など、中郡・竹野郡・熊野郡の6町が合併して成立した市はどれか。",
+      "choices": [
+        "南丹市",
+        "京丹後市",
+        "宮津市",
+        "木津川市"
+      ],
+      "correct": "京丹後市",
+      "explanation": "京丹後市は平成16年（2004）4月1日、中郡の峰山町・大宮町、竹野郡の網野町・丹後町・弥栄町、熊野郡の久美浜町の6町が合併して成立した市で、市役所は旧峰山町に置かれた。丹後半島の北西部を占め、京都府の最北端に位置する。南丹市は平成18年（2006）に船井郡の園部町・八木町・日吉町と北桑田郡の美山町が、木津川市は平成19年（2007）に相楽郡の木津町・加茂町・山城町が合併して成立した市である。宮津市は平成の合併には加わっていない。",
+      "sourceUrls": [],
+      "tags": [
+        "地理・観光・時事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "GA candidate v1.0 / STEP4L P1 fixes, awaiting user LGTM",
+      "evidenceStatus": "official sources checked for essential correction; final edition not independently audited",
+      "difficultyReviewBasis": "Claude第6次査読による推定（受験者実測なし、最終修正の再査読前）"
+    },
+    {
+      "id": "mock-2026-06-069",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 69,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "地理・観光・時事",
+      "subcategory": "地理・観光・時事",
+      "difficulty": "基本",
+      "question": "京都市京セラ美術館が位置する地区はどれか。",
+      "choices": [
+        "岡崎",
+        "梅小路",
+        "太秦",
+        "西陣"
+      ],
+      "correct": "岡崎",
+      "explanation": "京都市京セラ美術館は左京区岡崎にあり、周辺には平安神宮・京都国立近代美術館・ロームシアター京都などが集まる。岡崎は第4回内国勧業博覧会の会場となった地である。",
+      "sourceUrls": [],
+      "tags": [
+        "地理・観光・時事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-070",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 70,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "地理・観光・時事",
+      "subcategory": "地理・観光・時事",
+      "difficulty": "標準",
+      "question": "京都府の最高峰はどれか。",
+      "choices": [
+        "比叡山",
+        "皆子山",
+        "愛宕山",
+        "大江山"
+      ],
+      "correct": "皆子山",
+      "explanation": "京都府の最高峰は京都市左京区と滋賀県の境にある皆子山（971.5m）。愛宕山（924m）は京都市を代表する山だが最高峰ではない。",
+      "sourceUrls": [],
+      "tags": [
+        "地理・観光・時事"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-071",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 71,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "公開テーマ",
+      "subcategory": "公開テーマ",
+      "difficulty": "基本",
+      "question": "豊臣秀吉が洛中を囲う形で築いた土塁・堀の遺構は何と呼ばれるか。",
+      "choices": [
+        "上京の惣構",
+        "羅城門",
+        "御土居",
+        "総構の石垣"
+      ],
+      "correct": "御土居",
+      "explanation": "御土居は天正19年（1591）、豊臣秀吉が京都の周囲に築いた土塁と堀で、総延長は約22.5kmに及ぶ。東は鴨川、北は鷹峯、西は紙屋川、南は九条付近を境とし、洛中と洛外を区画するとともに、防御や鴨川の洪水対策の役割もあったとされる。北区・上京区などに一部が残り、国の史跡に指定されている。上京の惣構は戦国時代に上京の町衆が町を守るために巡らせた堀や塀、羅城門は平安京の正門、総構の石垣は城下町全体を囲う城郭の防御施設を指す語で、いずれも秀吉の御土居とは異なる。",
+      "sourceUrls": [],
+      "tags": [
+        "公開テーマ"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4I-v0.8-PR-UNAPPROVED-NOT-INDEPENDENTLY-REVIEWED",
+      "evidenceStatus": "査読提案を暫定反映。各誤答・典拠は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-072",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 72,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "公開テーマ",
+      "subcategory": "公開テーマ",
+      "difficulty": "標準",
+      "question": "聚楽第について述べた文として適切なものはどれか。",
+      "choices": [
+        "秀吉の隠居所として伏見の指月に築かれた",
+        "秀頼の誕生に合わせて大坂に築かれた",
+        "方広寺大仏の造営事務を担う役所として設けられた",
+        "秀吉の政庁兼邸宅で、後陽成天皇の行幸を迎えた"
+      ],
+      "correct": "秀吉の政庁兼邸宅で、後陽成天皇の行幸を迎えた",
+      "explanation": "聚楽第は天正15年（1587）に完成した豊臣秀吉の政庁兼邸宅で、翌天正16年に後陽成天皇の行幸を迎えた。のちに秀次に譲られたが、文禄4年（1595）の秀次失脚後に破却された。",
+      "sourceUrls": [],
+      "tags": [
+        "公開テーマ"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-073",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 73,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "公開テーマ",
+      "subcategory": "公開テーマ",
+      "difficulty": "基本",
+      "question": "天正15年（1587）の北野大茶湯に際し、豊臣秀吉が高札で示した参加の条件として適切なのはどれか。",
+      "choices": [
+        "茶の湯に関心があっても、千利休の門下しか参加できなかった",
+        "茶の湯に関心があれば、秀吉がすべての道具を用意していた",
+        "茶の湯に関心があれば、身分を問わず道具を持参して参加できた",
+        "茶の湯に関心があっても、大名と公家しか参加できなかった"
+      ],
+      "correct": "茶の湯に関心があれば、身分を問わず道具を持参して参加できた",
+      "explanation": "北野大茶湯では身分を問わず茶の湯への参加を呼びかけ、釜や茶碗などの道具の持参を求めた。茶のない者は焦がしを持参することも認めたという。",
+      "sourceUrls": [
+        "https://kotobank.jp/word/北野大茶湯-828424",
+        "https://online.bunka.go.jp/heritages/detail/46048"
+      ],
+      "tags": [
+        "公開テーマ"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "代表的典拠あり・全誤答の独立検証は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-074",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 74,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "公開テーマ",
+      "subcategory": "公開テーマ",
+      "difficulty": "やや難",
+      "question": "豊臣秀吉が造立した最初の方広寺大仏（京の大仏）が、開眼供養を前に大破した原因はどれか。",
+      "choices": [
+        "落雷による火災",
+        "鴨川の洪水",
+        "慶長伏見地震",
+        "鋳造中の失火"
+      ],
+      "correct": "慶長伏見地震",
+      "explanation": "秀吉が造立を命じた初代の方広寺大仏は、文禄5年（1596）の慶長伏見地震によって開眼供養前に大破した。これに対し、慶長7年（1602）の失火は秀頼が進めた再建工事中の出来事で、大仏殿も焼失した。さらに再建された大仏は寛文2年（1662）の地震で損傷し、木像に造り替えられた。寛政10年（1798）にはその木像と大仏殿が落雷によって焼失した。",
+      "sourceUrls": [
+        "https://www.kyoto-arc.or.jp/news/s-kouza/kouza219.pdf",
+        "https://online.bunka.go.jp/heritages/detail/216869",
+        "https://online.bunka.go.jp/db/heritages/detail/216869/2",
+        "https://crd.ndl.go.jp/reference/entry/reference/show?asc=desc&fi=2_7+3_%E6%96%87%E7%8C%AE%E7%B4%B9%E4%BB%8B+2_2+5_%E7%A4%BE%E4%BC%9A%E4%BA%BA&id=1000074187&lsmp=1&mcbt=200&mcmd=200&mcup=200&oldasc=desc&oldmc=25&oldst=update&page=ref_view&rnk=1&st=update"
+      ],
+      "tags": [
+        "公開テーマ"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "出典URL確認済み・要独立検証",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-075",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 75,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "公開テーマ",
+      "subcategory": "公開テーマ",
+      "difficulty": "基本",
+      "question": "高台寺を創建した北政所が、豊臣秀吉の正室として知られるときの名はどれか。",
+      "choices": [
+        "お市",
+        "まつ",
+        "千姫",
+        "ねね"
+      ],
+      "correct": "ねね",
+      "explanation": "北政所は豊臣秀吉の正室で、名は「ねね」（「おね」とも）。秀吉の没後に落飾し、慶長8年（1603）に朝廷から高台院の院号を受けた。慶長11年（1606）には秀吉の菩提を弔うため、徳川家康の援助を得て東山に高台寺を創建した。お市は織田信長の妹で浅井長政・柴田勝家の妻、まつは前田利家の正室、千姫は徳川秀忠の娘で豊臣秀頼の正室である。",
+      "sourceUrls": [],
+      "tags": [
+        "公開テーマ"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4I-v0.8-PR-UNAPPROVED-NOT-INDEPENDENTLY-REVIEWED",
+      "evidenceStatus": "査読提案を暫定反映。各誤答・典拠は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-076",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 76,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "公開テーマ",
+      "subcategory": "公開テーマ",
+      "difficulty": "標準",
+      "question": "豊臣秀吉の側室・淀殿が、父・浅井長政の菩提を弔うため文禄3年（1594）に創建し、焼失後に妹の崇源院（江）が再建した東山七条の寺院はどれか。",
+      "choices": [
+        "智積院",
+        "妙法院",
+        "蓮華王院",
+        "養源院"
+      ],
+      "correct": "養源院",
+      "explanation": "養源院は文禄3年（1594）、淀殿が父・浅井長政の菩提を弔うために創建し、寺名は長政の法名に由来する。元和5年（1619）に焼失し、元和7年（1621）に妹の崇源院（江）によって再建された。伏見城の遺構を移したと伝わる血天井や、俵屋宗達の杉戸絵で知られる。智積院は秀吉が子の鶴松を弔って建てた祥雲寺の跡を受け継いだ寺、妙法院は皇族が門主を務めた門跡寺院、蓮華王院は三十三間堂の正式名称で、いずれも東山七条付近にあるが淀殿の創建ではない。",
+      "sourceUrls": [
+        "https://tabi-mag.jp/ky0080/"
+      ],
+      "tags": [
+        "公開テーマ"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4K v0.9 未承認編集提案・局所査読前",
+      "evidenceStatus": "査読提案を暫定反映。各誤答・典拠は未完了",
+      "difficultyReviewBasis": "Claude第6次査読による推定（受験者実測なし、最終修正の再査読前）"
+    },
+    {
+      "id": "mock-2026-06-077",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 77,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "公開テーマ",
+      "subcategory": "公開テーマ",
+      "difficulty": "基本",
+      "question": "豊臣家と徳川家の関係悪化に関連して争点となった、方広寺鐘銘の語句はどれか。",
+      "choices": [
+        "南無阿弥陀仏",
+        "国家安康",
+        "諸行無常",
+        "天下布武"
+      ],
+      "correct": "国家安康",
+      "explanation": "慶長19年（1614）、豊臣秀頼が再興した方広寺の梵鐘の銘文中「国家安康」「君臣豊楽」が、家康の名を分断し豊臣家の繁栄を願うものと問題視され、大坂の陣の口実となった（方広寺鐘銘事件）。この梵鐘は現存する。",
+      "sourceUrls": [],
+      "tags": [
+        "公開テーマ"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-078",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 78,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "公開テーマ",
+      "subcategory": "公開テーマ",
+      "difficulty": "基本",
+      "question": "豊臣秀吉が整備した京都の寺院集中地区として知られるのはどれか。",
+      "choices": [
+        "寺町",
+        "西陣",
+        "六角町",
+        "岡崎"
+      ],
+      "correct": "寺町",
+      "explanation": "秀吉は天正年間の都市改造で、洛中の寺院を東京極大路沿いに集めて寺町を形成した。御土居の内側の東端を固める意味もあったとされる。",
+      "sourceUrls": [],
+      "tags": [
+        "公開テーマ"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-079",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 79,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "公開テーマ",
+      "subcategory": "公開テーマ",
+      "difficulty": "標準",
+      "question": "伏見城の遺構と伝わる建造物を有する京都の神社はどれか。",
+      "choices": [
+        "北野天満宮",
+        "八坂神社",
+        "賀茂御祖神社",
+        "御香宮神社"
+      ],
+      "correct": "御香宮神社",
+      "explanation": "御香宮神社の表門（重要文化財）は、元和8年（1622）に伏見城の大手門を移したものと伝わる。御香宮は鳥羽伏見の戦いで薩摩藩の本陣が置かれたことでも知られる。",
+      "sourceUrls": [],
+      "tags": [
+        "公開テーマ"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-080",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 80,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "公開テーマ",
+      "subcategory": "公開テーマ",
+      "difficulty": "標準",
+      "question": "豊臣秀吉の遺骸が葬られ、のちに豊国廟が整備された東山の峰はどれか。",
+      "choices": [
+        "吉田山",
+        "双ヶ丘",
+        "船岡山",
+        "阿弥陀ヶ峰"
+      ],
+      "correct": "阿弥陀ヶ峰",
+      "explanation": "秀吉は慶長3年（1598）に伏見城で没し、東山の阿弥陀ヶ峰に葬られ、山麓に豊国社が造営された。豊臣家の滅亡後に破却されたが、明治31年（1898）の三百年祭にあわせて山頂に豊国廟の五輪石塔が再建された。",
+      "sourceUrls": [],
+      "tags": [
+        "公開テーマ"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-081",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 81,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集A",
+      "subcategory": "京都の神仏習合と本地垂迹",
+      "difficulty": "基本",
+      "question": "神仏習合を説明する本地垂迹説で、「本地」に当たるものはどれか。",
+      "choices": [
+        "仏・菩薩",
+        "日本の神",
+        "神職",
+        "寺社の境内"
+      ],
+      "correct": "仏・菩薩",
+      "explanation": "本地垂迹説では仏・菩薩が本来の姿（本地）で、日本の神はその仮の現れ（垂迹）と説明する。",
+      "sourceUrls": [],
+      "tags": [
+        "京都の神仏習合と本地垂迹"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-082",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 82,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集A",
+      "subcategory": "京都の神仏習合と本地垂迹",
+      "difficulty": "標準",
+      "question": "京都の愛宕信仰で火伏せの本地仏とされたのはどれか。",
+      "choices": [
+        "文殊菩薩",
+        "千手観音",
+        "薬師如来",
+        "勝軍地蔵"
+      ],
+      "correct": "勝軍地蔵",
+      "explanation": "愛宕山の白雲寺は勝軍地蔵を本地仏とし、山上に祀られた愛宕の神は火伏せ（防火）の神として全国に信仰が広まった。「火迺要慎」と記した愛宕の護符は、今も京都の家々の台所に貼られている。中世には、甲冑をまとい馬に乗る勝軍地蔵の姿から、軍神としても武士の崇敬を集めた。文殊菩薩・千手観音・薬師如来は愛宕の本地仏ではない。",
+      "sourceUrls": [],
+      "tags": [
+        "京都の神仏習合と本地垂迹"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4I-v0.8-PR-UNAPPROVED-NOT-INDEPENDENTLY-REVIEWED",
+      "evidenceStatus": "査読提案を暫定反映。各誤答・典拠は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-083",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 83,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集A",
+      "subcategory": "京都の神仏習合と本地垂迹",
+      "difficulty": "基本",
+      "question": "京都の祇園社の祭神・牛頭天王と習合した神はどれか。",
+      "choices": [
+        "大山咋神",
+        "宇迦之御魂神",
+        "建御雷神",
+        "素戔嗚尊"
+      ],
+      "correct": "素戔嗚尊",
+      "explanation": "祇園社（八坂神社）の祭神・牛頭天王は素戔嗚尊と同一視された。明治の神仏分離後、八坂神社は素戔嗚尊を主祭神とする。",
+      "sourceUrls": [],
+      "tags": [
+        "京都の神仏習合と本地垂迹"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-084",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 84,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集A",
+      "subcategory": "京都の神仏習合と本地垂迹",
+      "difficulty": "基本",
+      "question": "石清水八幡宮で祀られる八幡神が仏教と結び付いて称された神号はどれか。",
+      "choices": [
+        "八幡大菩薩",
+        "妙見菩薩",
+        "天満大自在天神",
+        "新羅明神"
+      ],
+      "correct": "八幡大菩薩",
+      "explanation": "八幡神は奈良時代から仏教と結び付き、天応元年（781）に朝廷から「八幡大菩薩」の号を贈られたと伝わる。石清水八幡宮は貞観元年（859）に大安寺の僧行教が宇佐から勧請したのに始まり、王城鎮護の神として朝廷の崇敬を受け、明治の神仏分離までは神前で僧が奉仕する「宮寺」であった。妙見菩薩は北極星を神格化した菩薩、新羅明神は園城寺（三井寺）の守護神、天満大自在天神は北野で祀られる神に贈られた神号で、いずれも八幡神の神号ではない。",
+      "sourceUrls": [],
+      "tags": [
+        "京都の神仏習合と本地垂迹"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4I-v0.8-PR-UNAPPROVED-NOT-INDEPENDENTLY-REVIEWED",
+      "evidenceStatus": "査読提案を暫定反映。各誤答・典拠は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-085",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 85,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集A",
+      "subcategory": "京都の神仏習合と本地垂迹",
+      "difficulty": "基本",
+      "question": "明治初年の神仏分離政策により、寺社から仏教的な要素を排除する動きが広がった。その過程で起きた仏教施設などの破壊を何というか。",
+      "choices": [
+        "本地垂迹",
+        "廃仏毀釈",
+        "大教宣布",
+        "神仏習合"
+      ],
+      "correct": "廃仏毀釈",
+      "explanation": "神仏分離令（神仏判然令）は神と仏の区別を命じたもので、寺院の破壊を命じたものではない。各地で起きた仏教施設の破壊運動を廃仏毀釈という。大教宣布は明治3年（1870）の神道国教化の詔。",
+      "sourceUrls": [],
+      "tags": [
+        "京都の神仏習合と本地垂迹"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-086",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 86,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集A",
+      "subcategory": "京都の神仏習合と本地垂迹",
+      "difficulty": "基本",
+      "question": "神社に付属して仏教的な祭祀を担い、神仏習合を体現した寺院を何というか。",
+      "choices": [
+        "禅堂",
+        "菩提寺",
+        "勧学院",
+        "神宮寺"
+      ],
+      "correct": "神宮寺",
+      "explanation": "神宮寺は神社に付属して置かれた寺院で、僧が神前で読経するなど神仏習合を体現した。明治の神仏分離で多くが廃絶または分離された。",
+      "sourceUrls": [],
+      "tags": [
+        "京都の神仏習合と本地垂迹"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-087",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 87,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集A",
+      "subcategory": "京都の神仏習合と本地垂迹",
+      "difficulty": "基本",
+      "question": "比叡山の山麓で日吉社の神を仏教的に説明する信仰と関わる宗派はどれか。",
+      "choices": [
+        "浄土真宗",
+        "律宗",
+        "天台宗",
+        "時宗"
+      ],
+      "correct": "天台宗",
+      "explanation": "日吉社（現・日吉大社）は比叡山の東麓、近江の坂本に鎮座する社で、最澄が比叡山に寺を開いてからは山の守護神として天台宗と深く結び付いた。日吉の神々を、仏・菩薩が仮に神の姿で現れたもの（垂迹）とみる山王信仰は、天台宗の教学のもとで発展し、中世には山王神道として体系化された。浄土真宗・律宗・時宗は、いずれも山王信仰を担った宗派ではない。",
+      "sourceUrls": [],
+      "tags": [
+        "京都の神仏習合と本地垂迹"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4I-v0.8-PR-UNAPPROVED-NOT-INDEPENDENTLY-REVIEWED",
+      "evidenceStatus": "査読提案を暫定反映。各誤答・典拠は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-088",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 88,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集A",
+      "subcategory": "京都の神仏習合と本地垂迹",
+      "difficulty": "標準",
+      "question": "神仏習合のもとで、日吉社の神は「山王○○」と称され、山王神道の中心となった。○○に入る語はどれか。",
+      "choices": [
+        "大菩薩",
+        "明王",
+        "天神",
+        "権現"
+      ],
+      "correct": "権現",
+      "explanation": "権現は、仏・菩薩が衆生救済のために仮に神の姿で現れたことを示す尊称。日吉社の神は山王権現と呼ばれた。八幡神は八幡大菩薩、道真は天神と称される。",
+      "sourceUrls": [],
+      "tags": [
+        "京都の神仏習合と本地垂迹"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-089",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 89,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集A",
+      "subcategory": "京都の神仏習合と本地垂迹",
+      "difficulty": "難",
+      "question": "明治初年の神仏分離で愛宕山の白雲寺が廃されたとき、白雲寺の本地仏が移された寺院はどれか。",
+      "choices": [
+        "善峯寺",
+        "金蔵寺",
+        "神護寺",
+        "月輪寺"
+      ],
+      "correct": "金蔵寺",
+      "explanation": "愛宕山の白雲寺は明治の神仏分離で廃寺となり、本地仏の勝軍地蔵は西京区大原野の金蔵寺に遷された。現在の愛宕山は伊弉冉尊などを祀る愛宕神社となっている。月輪寺は愛宕山の中腹にある寺。",
+      "sourceUrls": [
+        "https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=257"
+      ],
+      "tags": [
+        "京都の神仏習合と本地垂迹"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "個別史料確認あり",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-090",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 90,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集A",
+      "subcategory": "京都の神仏習合と本地垂迹",
+      "difficulty": "標準",
+      "question": "中世、祇園社（祇園感神院）を末寺として支配下に置いた寺院はどれか。",
+      "choices": [
+        "興福寺",
+        "園城寺",
+        "東寺",
+        "延暦寺"
+      ],
+      "correct": "延暦寺",
+      "explanation": "祇園社（祇園感神院）は牛頭天王を祀る神仏習合の社で、平安時代中期以降は比叡山延暦寺（山門）の末寺となった。それ以前は奈良の興福寺の影響下にあったとされる。中世には山門の支配のもとで、祇園社の神人や門前の商工業者を通じて京都の経済にも大きな影響を及ぼした。明治元年（1868）の神仏分離により八坂神社と改称した。東寺は真言宗、園城寺は天台寺門宗の寺院である。",
+      "sourceUrls": [
+        "https://www.yasaka-jinja.or.jp/about/history/"
+      ],
+      "tags": [
+        "京都の神仏習合と本地垂迹"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "代表的典拠あり・全誤答の独立検証は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-091",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 91,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集B",
+      "subcategory": "京都の街道・宿場と物流",
+      "difficulty": "基本",
+      "question": "江戸期の東海道の京都側起点として知られる橋はどれか。",
+      "choices": [
+        "七条大橋",
+        "四条大橋",
+        "三条大橋",
+        "五条大橋"
+      ],
+      "correct": "三条大橋",
+      "explanation": "江戸時代の東海道五十三次は、江戸・日本橋を起点とし、京都・三条大橋を終点とする（京都側から見れば起点）。三条大橋は天正18年（1590）、豊臣秀吉の命で増田長盛が石柱の橋に改修したと伝わり、擬宝珠には天正の銘が残る。四条大橋は八坂神社への参詣路、五条大橋は牛若丸と弁慶の伝説、七条大橋は大正2年（1913）架設で鴨川に現存する最古級の橋として知られる。",
+      "sourceUrls": [],
+      "tags": [
+        "京都の街道・宿場と物流"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-092",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 92,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集B",
+      "subcategory": "京都の街道・宿場と物流",
+      "difficulty": "標準",
+      "question": "京都の東寺口から山崎を経て摂津方面に向かう街道はどれか。",
+      "choices": [
+        "若狭街道",
+        "北国街道",
+        "西国街道",
+        "周山街道"
+      ],
+      "correct": "西国街道",
+      "explanation": "西国街道は東寺口（羅城門跡付近）から向日・長岡・山崎を経て西宮方面へ向かう街道で、参勤交代にも用いられた。若狭街道は大原・朽木を経て小浜へ、周山街道は京北方面へ向かう。",
+      "sourceUrls": [],
+      "tags": [
+        "京都の街道・宿場と物流"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-093",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 93,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集B",
+      "subcategory": "京都の街道・宿場と物流",
+      "difficulty": "標準",
+      "question": "京街道（大坂街道）の四宿に含まれないものはどれか。",
+      "choices": [
+        "大津宿",
+        "守口宿",
+        "伏見宿",
+        "淀宿"
+      ],
+      "correct": "大津宿",
+      "explanation": "大坂と伏見を結ぶ京街道（大坂街道）には伏見・淀・枚方・守口の四宿が置かれ、東海道五十三次とあわせて「五十七次」とも呼ばれる。大津宿は東海道の宿場。",
+      "sourceUrls": [],
+      "tags": [
+        "京都の街道・宿場と物流"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-094",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 94,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集B",
+      "subcategory": "京都の街道・宿場と物流",
+      "difficulty": "基本",
+      "question": "朱印船貿易で財をなし、慶長16年（1611）に着手して慶長19年（1614）に京都の二条と伏見を結ぶ高瀬川を完成させた豪商は誰か。",
+      "choices": [
+        "角倉了以",
+        "茶屋四郎次郎",
+        "後藤庄三郎",
+        "淀屋常安"
+      ],
+      "correct": "角倉了以",
+      "explanation": "角倉了以は朱印船貿易で財をなした京都の豪商で、慶長11年（1606）に保津川（大堰川）を開削したのに続き、子の素庵とともに慶長16年（1611）から高瀬川の開削に着手し、慶長19年（1614）に完成させた。高瀬川は二条から伏見までを結び、伏見で淀川水系の舟運とつながって京都と大坂を水路で結んだ。茶屋四郎次郎は徳川家康と結んだ呉服商、後藤庄三郎は金座を主宰した金銀改役、淀屋常安は大坂の豪商・淀屋の初代である。",
+      "sourceUrls": [
+        "https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=303",
+        "https://www.city.kyoto.lg.jp/kensetu/page/0000272260.html"
+      ],
+      "tags": [
+        "京都の街道・宿場と物流"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "v0.7未承認・第4次査読後編集・次回独立査読待ち",
+      "evidenceStatus": "代表的典拠あり・全誤答の独立検証は未完了",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-095",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 95,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集B",
+      "subcategory": "京都の街道・宿場と物流",
+      "difficulty": "標準",
+      "question": "京都盆地西端から丹波方面へ向かう山陰道が越える峠はどれか。",
+      "choices": [
+        "栗尾峠",
+        "老ノ坂",
+        "芹生峠",
+        "六丁峠"
+      ],
+      "correct": "老ノ坂",
+      "explanation": "老ノ坂は京都市西京区と亀岡市の境にある峠で、古代以来の山陰道（江戸時代の山陰街道）が京都盆地から丹波へ越える交通の要衝だった。峠の近くには、酒呑童子伝説にちなむ首塚大明神がある。栗尾峠は周山街道（高雄から京北へ）の峠、芹生峠は貴船から京北の芹生へ越える峠、六丁峠は嵯峨から保津峡・越畑方面へ向かう府道（京都日吉美山線）が越える峠で、いずれも山陰道が越える峠ではない。",
+      "sourceUrls": [],
+      "tags": [
+        "京都の街道・宿場と物流"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4K v0.9 未承認編集提案・局所査読前",
+      "evidenceStatus": "査読提案を暫定反映。各誤答・典拠は未完了",
+      "difficultyReviewBasis": "Claude第6次査読による推定（受験者実測なし、最終修正の再査読前）"
+    },
+    {
+      "id": "mock-2026-06-096",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 96,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集B",
+      "subcategory": "京都の街道・宿場と物流",
+      "difficulty": "基本",
+      "question": "若狭の小浜から鯖などを運んだ鯖街道の、京都側の終点として知られる地はどこか。",
+      "choices": [
+        "出町",
+        "東寺口",
+        "伏見",
+        "三条大橋"
+      ],
+      "correct": "出町",
+      "explanation": "若狭湾で獲れた鯖に塩をして京都へ運んだ道は「鯖街道」と呼ばれ、主要な道筋である若狭街道の京都側の終点が出町（出町柳付近）とされる。",
+      "sourceUrls": [],
+      "tags": [
+        "京都の街道・宿場と物流"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-097",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 97,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集B",
+      "subcategory": "京都の街道・宿場と物流",
+      "difficulty": "標準",
+      "question": "京都市の大原を経由して若狭方面へ通じる国道はどれか。",
+      "choices": [
+        "国道9号",
+        "国道367号",
+        "国道1号",
+        "国道24号"
+      ],
+      "correct": "国道367号",
+      "explanation": "国道367号は京都市左京区から大原・途中越・花折峠を経て滋賀県の朽木方面へ通じ、旧若狭街道（鯖街道）の道筋に近い。国道9号は山陰方面、1号は東海道沿い、24号は奈良方面へ向かう。",
+      "sourceUrls": [],
+      "tags": [
+        "京都の街道・宿場と物流"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-098",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 98,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集B",
+      "subcategory": "京都の街道・宿場と物流",
+      "difficulty": "基本",
+      "question": "淀川水系の舟運の拠点として栄え、江戸時代に城も築かれた、現在の京都市伏見区の港町はどれか。",
+      "choices": [
+        "淀",
+        "鷹峯",
+        "嵯峨",
+        "山科"
+      ],
+      "correct": "淀",
+      "explanation": "淀は桂川などの複数の河川の合流点近くにあり、淀川舟運の要地として栄えた。元和9年（1623）に松平定綱が淀城を築き、のちに稲葉氏が城主を務めた。",
+      "sourceUrls": [],
+      "tags": [
+        "京都の街道・宿場と物流"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4K v0.9 未承認編集提案・局所査読前",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第6次査読による推定（受験者実測なし、最終修正の再査読前）"
+    },
+    {
+      "id": "mock-2026-06-099",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 99,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集B",
+      "subcategory": "京都の街道・宿場と物流",
+      "difficulty": "標準",
+      "question": "江戸時代、京都の高瀬川で伏見から京都市中へ上る高瀬舟は、主にどのように動かされたか。",
+      "choices": [
+        "帆に風を受けて遡った",
+        "牛に曳かせて遡った",
+        "曳き子が綱で曳いて遡った",
+        "櫓を漕いで遡った"
+      ],
+      "correct": "曳き子が綱で曳いて遡った",
+      "explanation": "高瀬川は水深が浅く幅の狭い運河で、底が平らな高瀬舟が使われ、川の名もこれに由来するとされる。上りの舟は曳き子が川沿いの道から綱で曳いて京へ上った。高瀬川の舟運は大正9年（1920）に終わった。",
+      "sourceUrls": [
+        "https://www.kkr.mlit.go.jp/river/oyakudachi/qgl8vl0000000fne-att/sarasa117.pdf",
+        "https://www.keihan.co.jp/navi/kyoto_tsu/tsu201902.html"
+      ],
+      "tags": [
+        "京都の街道・宿場と物流"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    },
+    {
+      "id": "mock-2026-06-100",
+      "grade": 2,
+      "year": 2026,
+      "mock": 6,
+      "questionNumber": 100,
+      "type": "choice",
+      "sourceType": "mock",
+      "category": "独自特集B",
+      "subcategory": "京都の街道・宿場と物流",
+      "difficulty": "基本",
+      "question": "伏見港を経て大坂との舟運に利用された川はどれか。",
+      "choices": [
+        "天神川",
+        "由良川",
+        "高野川",
+        "宇治川"
+      ],
+      "correct": "宇治川",
+      "explanation": "伏見港は宇治川（濠川・宇治川派流）を通じて淀川とつながり、三十石船などで大坂と結ばれた。秀吉の伏見城下の整備に伴って港が開かれた。",
+      "sourceUrls": [],
+      "tags": [
+        "京都の街道・宿場と物流"
+      ],
+      "difficultyTarget": "査読時に確定",
+      "reviewStatus": "STEP4E編集プレビュー・未承認・差分再査読待ち",
+      "evidenceStatus": "編集側未確認・独立査読必要",
+      "difficultyReviewBasis": "Claude第4次査読推定。v0.7修正前の評価（未実測）。"
+    }
+  ]
+}
