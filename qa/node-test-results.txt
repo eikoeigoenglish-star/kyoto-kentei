@@ -1,4 +1,4 @@
-PASS load five v1.2 sets / 500 questions
+PASS load seven sets / 700 questions
 PASS saved mock data validation
 PASS initial mock pool
 PASS mock direct URL resolution
@@ -27,12 +27,18 @@ PASS 3-second timer installed
 PASS short press cancels timer
 PASS pointer movement cancels timer
 PASS long press calls only selected round and suppresses click
+PASS round 6 and 7 selected yield 200 questions
+PASS full 700 count reflected in progress denominator
+PASS headline uses 700 total
+PASS all 200 round 6-7 questions launch
+PASS full round 7 launches
+PASS reset round 7 preserves rounds 1 and 6
 PASS full 100-question mock round in order
 PASS shared result handler stores mock scores without altering past/theme
 模試の読み込みに失敗 Error: 第1回 HTTP 404
     at mock.js:12:26
     at async Promise.all (index 0)
     at async initMocks (mock.js:10:18)
-    at async /tmp/kyotoimpl/kyoto-kentei-main/tools/test_mock.js:52:43
+    at async /mnt/data/kyoto700_work/kyoto-kentei-main/tools/test_mock.js:63:43
 PASS failed mock load disables mock mode
-TOTAL 32
+TOTAL 38

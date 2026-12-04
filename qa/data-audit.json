@@ -1,23 +1,23 @@
 {
-  "total_questions": 1700,
+  "total_questions": 1900,
   "past_and_theme": 1200,
-  "mock_questions": 500,
-  "unique_ids": 1700,
+  "mock_questions": 700,
+  "unique_ids": 1900,
   "required_field_checks": "pass",
-  "mock_choices": 2000,
-  "mock_explanations": 500,
-  "mock_url_presence_format": 500,
+  "mock_choices": 2800,
+  "mock_explanations": 700,
+  "mock_url_presence_format": 543,
   "exact_mock_stem_matches": 0,
   "exact_matches_vs_old": 0,
-  "mock_to_mock_answer_pairs": 3,
-  "mock_to_old_answer_pairs": 33,
+  "mock_to_mock_answer_pairs": 10,
+  "mock_to_old_answer_pairs": 122,
   "same_round_literal_hint_candidates": 2,
-  "all_mock_literal_hint_candidates": 64,
+  "all_mock_literal_hint_candidates": 190,
   "difficulty": {
-    "基本": 116,
-    "標準": 275,
-    "やや難": 91,
-    "難": 18
+    "基本": 196,
+    "標準": 376,
+    "やや難": 108,
+    "難": 20
   },
   "rounds": [
     {
@@ -31,8 +31,8 @@
       },
       "difficulty": {
         "基本": 22,
-        "標準": 61,
-        "やや難": 13,
+        "標準": 62,
+        "やや難": 12,
         "難": 4
       },
       "specialThemes": [
@@ -119,14 +119,59 @@
         "京都の仏教宗派",
         "岡崎の文化的景観"
       ]
+    },
+    {
+      "round": 6,
+      "count": 100,
+      "answer_positions": {
+        "1": 25,
+        "2": 25,
+        "4": 25,
+        "3": 25
+      },
+      "difficulty": {
+        "やや難": 4,
+        "基本": 49,
+        "標準": 46,
+        "難": 1
+      },
+      "specialThemes": [
+        "豊臣家と京都",
+        "京都の神仏習合と本地垂迹",
+        "京都の街道・宿場と物流"
+      ]
+    },
+    {
+      "round": 7,
+      "count": 100,
+      "answer_positions": {
+        "2": 25,
+        "3": 25,
+        "1": 25,
+        "4": 25
+      },
+      "difficulty": {
+        "標準": 54,
+        "基本": 31,
+        "やや難": 14,
+        "難": 1
+      },
+      "specialThemes": [
+        "豊臣家と京都",
+        "京都の女性と文化史",
+        "京都の城郭・戦国の山城"
+      ]
     }
   ],
   "data_sha256": {
-    "mock-2026-01.json": "9de34d14a73c3b8e6f398d99ce5ebd34fa7e7b2cb4858452ff8ccf93481731ef",
-    "mock-2026-02.json": "a29edf32cb0499d76d8e0d09eb4159188917f0e0d2cf1d40d83fa430c46750ad",
+    "mock-2026-01.json": "c83c9e98d58df922f21ae120f32170e8ad7a41a92b24d479f200cf18b1179943",
+    "mock-2026-02.json": "890a12975f663b25fa15bc42e2aed65c8d53b78db3f9e2b3fc31307852373b90",
     "mock-2026-03.json": "badc2f91cb5de56aefa9d99eaf123370f8618d39b8c0f51c0ced9225dcd4d68e",
     "mock-2026-04.json": "6cf43912953c37f4df1fecfca1fe99e7a4d6049b01991ffef275474f40d415ec",
     "mock-2026-05.json": "92222ac405088cd4f5c41011030a4606b892b26bbac0a73f91afcff24192d81a",
+    "mock-2026-06.json": "c4bbecd66f1e3ad59bd0fc75221ab57290812f9724433a756b9c798510de0cba",
+    "mock-2026-07.json": "3dea170ea6f61f131b0a90fe709166b73be74841b1853c4694df687b0566f86a",
+    "past-genres.json": "facd765e1aef0748153f46b3e1ebe9a34f3159e7b7672a2de02a94c1c337baa3",
     "questions.json": "6bc77c22453633277742459416df8c683fc90534bc5d11e22d99330c529808a1",
     "theme-2026-toyotomi.json": "a6bd8068b4136036e5f89b5dbbd941c6e54c9bbbab15fd39464c8ee690450110",
     "themes.json": "326cbec8ae5c056ad9337770ad754335a1641fffdedc06ebf1bae92961cd26d5"

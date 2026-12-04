@@ -1,7 +1,7 @@
 // 2026年度模試。既存モードとは別の保存領域を使い、採点・結果画面は共有する。
 const MOCK_MODE = "mock-2026";
 const MOCK_KEY = "kk2-mock-2026-progress-v1";
-const MOCK_ROUNDS = [1, 2, 3, 4, 5];
+const MOCK_ROUNDS = [1, 2, 3, 4, 5, 6, 7];
 const mockState = { ready: false, sets: [], questions: [], progress: {}, ids: new Set() };
 
 async function initMocks() {
@@ -73,7 +73,7 @@ function renderMockPanel() {
   panel.innerHTML = `
     <section class="panel mock-panel">
       <h2 class="panel-title">2026年度模試</h2>
-      <p class="panel-desc">全5回・各100問。過去問ではない非公式の独自問題です。正答・解説・進捗は既存モードと独立しています。</p>
+      <p class="panel-desc">全7回・各100問。過去問ではない非公式の独自問題です。正答・解説・進捗は既存モードと独立しています。</p>
       <div class="panel-head"><h3 class="panel-title">進捗</h3><p id="mock-headline" class="mastery-headline"></p><button type="button" class="btn-ghost btn-small" id="mock-reset-all">模試の進捗を消す</button></div>
       <div class="mastery-bar" id="mock-bar" role="progressbar" aria-label="模試のトリプル到達率" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">${STAGES.map(s => `<span class="mastery-seg seg-${s.key}" data-mock-seg="${s.key}"></span>`).join("")}</div>
       <ul class="mastery-legend">${STAGES.map(s => `<li><span class="dot dot-${s.key}"></span>${s.label}<b data-mock-count="${s.key}">0</b></li>`).join("")}</ul>
@@ -89,7 +89,7 @@ function renderMockPanel() {
       <div class="chip-group" role="group" aria-label="模試出題範囲">${rangeLabels.map((s,i) => mockChip("range", `${i*10+1}-${i*10+10}`, `${i*10+1}〜${i*10+10}<span class="mock-chip-sub">${s}</span>`)).join("")}</div></section>
     <section class="panel"><div class="panel-head"><h2 class="panel-title">出題状態</h2><p class="panel-note">複数選択可</p></div><div class="chip-group" role="group" aria-label="模試出題状態">${[...STAGES].reverse().map(s => mockChip("stage", s.key, `${s.label}<span class="chip-count" data-mock-stage="${s.key}">0</span>`)).join("")}</div></section>
     <section class="panel"><div class="panel-head"><h2 class="panel-title">出題順</h2><p class="panel-note">1つ選択</p></div><div class="chip-group" role="radiogroup" aria-label="模試出題順">${mockChip("order","number","回次・問題番号順",true,"radio")}${mockChip("order","random","ランダム",false,"radio")}</div><p class="panel-desc">番号順では選択対象の先頭から出題します。選択肢の順序は毎回シャッフルします。</p></section>
-    <section class="panel"><div class="panel-head"><h2 class="panel-title">出題問数</h2><p id="mock-availability" class="panel-note" aria-live="polite"></p></div><div class="chip-group" role="radiogroup" aria-label="模試出題問数">${["all","100","50","25","20","10","5","3","1"].map(v => mockChip("count", v, v === "all" ? '対象すべて<span class="chip-count" id="mock-count-all">500</span>' : `${v}問`,v === "100","radio")).join("")}</div></section>
+    <section class="panel"><div class="panel-head"><h2 class="panel-title">出題問数</h2><p id="mock-availability" class="panel-note" aria-live="polite"></p></div><div class="chip-group" role="radiogroup" aria-label="模試出題問数">${["all","100","50","25","20","10","5","3","1"].map(v => mockChip("count", v, v === "all" ? '対象すべて<span class="chip-count" id="mock-count-all">700</span>' : `${v}問`,v === "100","radio")).join("")}</div></section>
     <p id="mock-error" class="alert" role="alert" hidden></p>
     <button type="button" id="mock-start" class="btn-primary btn-block mock-start">選んだ条件で開始する</button>`;
   panel.addEventListener("change", updateMockPanel);
@@ -117,11 +117,11 @@ function updateMockPanel() {
   if (!mockState.ready) return;
   const counts = mockCounts(mockState.questions);
   for (const s of STAGES) {
-    document.querySelector(`[data-mock-seg="${s.key}"]`).style.width = `${counts[s.key]/5}%`;
+    document.querySelector(`[data-mock-seg="${s.key}"]`).style.width = `${counts[s.key]/mockState.questions.length*100}%`;
     document.querySelector(`[data-mock-count="${s.key}"]`).textContent = counts[s.key];
   }
-  const pct = Math.round(counts.triple/5);
-  document.getElementById("mock-headline").textContent = `トリプル ${counts.triple} / 500（${pct}%）`;
+  const pct = Math.round(counts.triple/mockState.questions.length*100);
+  document.getElementById("mock-headline").textContent = `トリプル ${counts.triple} / ${mockState.questions.length}（${pct}%）`;
   document.getElementById("mock-bar").setAttribute("aria-valuenow", pct);
   MOCK_ROUNDS.forEach(n => { document.getElementById(`mock-round-progress-${n}`).textContent = `${mockCounts(mockState.questions.filter(q => q.mock === n)).triple}/100`; });
   for (const name of ["round","range"]) document.getElementById(`mock-${name}-toggle`).textContent = mockInputs(name).every(i => i.checked) ? "すべて解除" : "すべて選択";
