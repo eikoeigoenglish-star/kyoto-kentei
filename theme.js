@@ -286,7 +286,7 @@ function buildModeSwitch() {
     tab.type = "button"; tab.className = "mode-tab mode-tab-mock"; tab.id = "mode-tab-mock-2026";
     tab.dataset.mode = MOCK_MODE; tab.dataset.themeTab = ""; tab.setAttribute("role", "tab");
     tab.setAttribute("aria-controls", "mode-mock-2026");
-    tab.innerHTML = '<span class="mode-tab-main">2026年度模試</span><span class="mode-tab-sub">第1〜5回・500問</span>';
+    tab.innerHTML = '<span class="mode-tab-main">2026年度模試</span><span class="mode-tab-sub">第1〜7回・700問</span>';
     nav.appendChild(tab);
   }
 
@@ -381,7 +381,7 @@ function applyModeVisibility() {
   const lead = document.getElementById("app-lead");
   if (lead) {
     const theme = findTheme(mode);
-    lead.textContent = isMock ? "2026年度模試500問すべてをトリプルにするのが目標です。" : theme
+    lead.textContent = isMock ? "2026年度模試700問すべてをトリプルにするのが目標です。" : theme
       ? `公開テーマ「${theme.manifest.title}」${theme.questions.length}問すべてをトリプルにするのが目標です。`
       : PAST_LEAD_TEXT;
   }
