@@ -1333,3 +1333,9 @@ body {
 @media (max-width: 350px) {
   #genre-options:not([hidden]) { grid-template-columns: 1fr; }
 }
+
+/* 公開テーマ：ジャンル・範囲・状態の見出しと一括選択 */
+.theme-filter-head { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:10px; }
+.theme-filter-head .theme-subtitle { margin-bottom:0; }
+.theme-filter-head .panel-note { margin-right:auto; }
+.theme-block > .panel-note { margin:0 0 10px; }

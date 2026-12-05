@@ -389,9 +389,56 @@ function applyModeVisibility() {
   document.body.dataset.mode = isPast ? PAST_MODE : isMock ? "mock" : "theme";
 }
 
+// 公開テーマ専用の絞り込み。既存進捗の形式・保存キーには触れない。
+const THEME_STAGE_OPTIONS = [
+  ["new", "未出題"], ["miss", "ミス"], ["hit", "ヒット"],
+  ["double", "ダブル"], ["triple", "トリプル"]
+];
+const THEME_RANGES = Array.from({ length: 10 }, (_, index) => ({
+  start: index * 10 + 1,
+  end: (index + 1) * 10
+}));
+
+function themeCategories(theme) {
+  return [...new Set(theme.questions.map(question => question.category || "その他"))];
+}
+
+function filterThemeQuestions(theme, genres, ranges, stages) {
+  const selectedGenres = new Set(genres);
+  const selectedStages = new Set(stages);
+  return theme.questions.filter(question => {
+    const number = Number(question.questionNumber);
+    return selectedGenres.has(question.category || "その他") &&
+      ranges.some(range => number >= range.start && number <= range.end) &&
+      selectedStages.has(themeStageOf(theme, question.id));
+  });
+}
+
+function readThemeFilters(panel, id) {
+  const values = kind => [...panel.querySelectorAll(`input[name="${id}-${kind}"]:checked`)]
+    .map(input => input.value);
+  return {
+    genres: values("genre"),
+    ranges: values("range").map(value => {
+      const [start, end] = value.split("-").map(Number);
+      return { start, end };
+    }),
+    stages: values("stage")
+  };
+}
+
+function themeFilteredPool(theme, panel) {
+  const filters = readThemeFilters(panel, theme.manifest.id);
+  return filterThemeQuestions(theme, filters.genres, filters.ranges, filters.stages);
+}
+
 function createThemePanel(theme) {
   const id = theme.manifest.id;
   const total = theme.questions.length;
+  const categories = themeCategories(theme);
+  const totalPerCategory = Object.fromEntries(categories.map(category => [
+    category, theme.questions.filter(question => (question.category || "その他") === category).length
+  ]));
 
   const section = document.createElement("section");
   section.className = "panel theme-panel";
@@ -434,21 +481,52 @@ function createThemePanel(theme) {
     </div>
 
     <div class="theme-block">
-      <h3 class="theme-subtitle">出題対象</h3>
-      <div class="chip-group" role="radiogroup" aria-label="公開テーマの出題対象">
-        <input type="radio" id="${id}-scope-all" name="${id}-scope" value="all" checked>
-        <label class="chip chip-wide" for="${id}-scope-all">全${total}問から</label>
+      <div class="theme-filter-head">
+        <h3 id="${id}-genre-heading" class="theme-subtitle">出題ジャンル</h3>
+        <span class="panel-note">複数選択可</span>
+        <button type="button" data-theme-toggle="genre" class="btn-ghost btn-small">すべて解除</button>
+      </div>
+      <div class="chip-group" role="group" aria-labelledby="${id}-genre-heading">
+        ${categories.map((category, index) => `
+          <input type="checkbox" id="${id}-genre-${index}" name="${id}-genre" value="${escapeThemeHtml(category)}" checked>
+          <label class="chip" for="${id}-genre-${index}">${escapeThemeHtml(category)}<span class="chip-count">${totalPerCategory[category]}</span></label>
+        `).join("")}
+      </div>
+    </div>
 
-        <input type="radio" id="${id}-scope-untripled" name="${id}-scope" value="untripled">
-        <label class="chip chip-wide" for="${id}-scope-untripled">トリプル以外<span class="chip-count" data-scope-count="untripled">0</span></label>
+    <div class="theme-block">
+      <div class="theme-filter-head">
+        <h3 id="${id}-range-heading" class="theme-subtitle">出題範囲</h3>
+        <span class="panel-note">複数選択可</span>
+        <button type="button" data-theme-toggle="range" class="btn-ghost btn-small">すべて解除</button>
+      </div>
+      <p class="panel-desc">問題番号を10問ずつ選べます。ジャンルとは独立して絞り込めます。</p>
+      <div class="chip-group" role="group" aria-labelledby="${id}-range-heading">
+        ${THEME_RANGES.map(range => `
+          <input type="checkbox" id="${id}-range-${range.start}-${range.end}" name="${id}-range" value="${range.start}-${range.end}" checked>
+          <label class="chip" for="${id}-range-${range.start}-${range.end}">${range.start}〜${range.end}</label>
+        `).join("")}
+      </div>
+    </div>
 
-        <input type="radio" id="${id}-scope-weak" name="${id}-scope" value="weak">
-        <label class="chip chip-wide" for="${id}-scope-weak">ミス・未出題<span class="chip-count" data-scope-count="weak">0</span></label>
+    <div class="theme-block">
+      <div class="theme-filter-head">
+        <h3 id="${id}-stage-heading" class="theme-subtitle">出題状態</h3>
+        <span class="panel-note">複数選択可</span>
+        <button type="button" data-theme-toggle="stage" class="btn-ghost btn-small">すべて解除</button>
+      </div>
+      <p class="panel-desc">未出題・ミスなど、学習履歴の状態を組み合わせて指定できます。</p>
+      <div class="chip-group" role="group" aria-labelledby="${id}-stage-heading">
+        ${THEME_STAGE_OPTIONS.map(([value, label]) => `
+          <input type="checkbox" id="${id}-stage-${value}" name="${id}-stage" value="${value}" checked>
+          <label class="chip" for="${id}-stage-${value}">${label}<span class="chip-count" data-stage-filter-count="${value}">0</span></label>
+        `).join("")}
       </div>
     </div>
 
     <div class="theme-block">
       <h3 class="theme-subtitle">出題問数</h3>
+      <p class="panel-note" id="${id}-available" aria-live="polite"></p>
       <div class="chip-group" role="radiogroup" aria-label="公開テーマの出題問数">
         ${THEME_COUNT_OPTIONS.map(value => `
           <input type="radio" id="${id}-count-${value}" name="${id}-count" value="${value}" ${value === THEME_DEFAULT_COUNT ? "checked" : ""}>
@@ -460,28 +538,30 @@ function createThemePanel(theme) {
     <div id="${id}-error" class="alert" role="alert" hidden></div>
 
     <div class="theme-actions">
-      <button type="button" id="${id}-mock" class="btn-primary btn-block theme-btn">公開テーマ模擬 10問（ランダム）</button>
+      <button type="button" id="${id}-mock" class="btn-primary btn-block theme-btn">選択条件から模擬10問（ランダム）</button>
       <button type="button" id="${id}-start" class="btn-secondary btn-block">選んだ条件で開始する</button>
     </div>
   `;
 
   section.querySelector(`#${id}-reset`).addEventListener("click", () => resetThemeProgress(id));
-  section.querySelector(`#${id}-mock`).addEventListener("click", () => startTheme(id, { count: "10", scope: "all" }));
+  section.querySelector(`#${id}-mock`).addEventListener("click", () => startTheme(id, { count: "10" }));
   section.querySelector(`#${id}-start`).addEventListener("click", () => startTheme(id));
   section.addEventListener("change", event => {
-    if (event.target.name === `${id}-scope`) updateThemePanel(theme);
+    if ([`${id}-genre`, `${id}-range`, `${id}-stage`].includes(event.target.name)) {
+      updateThemePanel(theme);
+    }
+  });
+  section.querySelectorAll("[data-theme-toggle]").forEach(button => {
+    button.addEventListener("click", () => {
+      const group = button.dataset.themeToggle;
+      const inputs = [...section.querySelectorAll(`input[name="${id}-${group}"]`)];
+      const allChecked = inputs.every(input => input.checked);
+      inputs.forEach(input => { input.checked = !allChecked; });
+      updateThemePanel(theme);
+    });
   });
 
   return section;
-}
-
-function themeScopePool(theme, scope) {
-  return theme.questions.filter(question => {
-    const stage = themeStageOf(theme, question.id);
-    if (scope === "untripled") return stage !== "triple";
-    if (scope === "weak") return stage === "miss" || stage === "new";
-    return true;
-  });
 }
 
 function updateThemePanel(theme) {
@@ -509,28 +589,38 @@ function updateThemePanel(theme) {
     `ヒット${counts.hit}問、ミス${counts.miss}問、未出題${counts.new}問`
   );
 
-  panel.querySelector('[data-scope-count="untripled"]').textContent = String(total - counts.triple);
-  panel.querySelector('[data-scope-count="weak"]').textContent = String(counts.miss + counts.new);
+  const filters = readThemeFilters(panel, id);
+  const available = filterThemeQuestions(theme, filters.genres, filters.ranges, filters.stages).length;
+  const stageSource = filterThemeQuestions(
+    theme, filters.genres, filters.ranges, THEME_STAGE_OPTIONS.map(([value]) => value)
+  );
+  THEME_STAGE_OPTIONS.forEach(([key]) => {
+    panel.querySelector(`[data-stage-filter-count="${key}"]`).textContent =
+      String(stageSource.filter(question => themeStageOf(theme, question.id) === key).length);
+  });
+  panel.querySelector(`#${id}-available`).textContent = `選択条件に該当：${available}問`;
 
-  // 出題対象に応じて選べる問数を制御（過去問側と同じ考え方）
-  const scope = panel.querySelector(`input[name="${id}-scope"]:checked`)?.value ?? "all";
-  const available = themeScopePool(theme, scope).length;
+  ["genre", "range", "stage"].forEach(group => {
+    const options = [...panel.querySelectorAll(`input[name="${id}-${group}"]`)];
+    const toggle = panel.querySelector(`[data-theme-toggle="${group}"]`);
+    toggle.textContent = options.every(input => input.checked) ? "すべて解除" : "すべて選択";
+  });
+
   const countInputs = [...panel.querySelectorAll(`input[name="${id}-count"]`)];
-
   countInputs.forEach(input => {
     input.disabled = input.value === "all" ? available === 0 : Number(input.value) > available;
   });
   panel.querySelector("[data-count-all]").textContent = String(available);
-
   const selected = panel.querySelector(`input[name="${id}-count"]:checked`);
   if (!selected || selected.disabled) {
-    const fallback = countInputs.find(input => input.value !== "all" && !input.disabled) ??
+    // 対象数が減ったときは「対象すべて」を選ぶ。条件を広げた後も再選択できる。
+    const fallback = countInputs.find(input => input.value === "all" && !input.disabled) ??
       countInputs.find(input => !input.disabled);
     if (fallback) fallback.checked = true;
   }
 
   document.getElementById(`${id}-start`).disabled = available === 0;
-  document.getElementById(`${id}-mock`).disabled = total < 10;
+  document.getElementById(`${id}-mock`).disabled = available < 10;
   hideThemeError(id);
 }
 
@@ -561,20 +651,16 @@ function startTheme(themeId, override = {}) {
   if (!theme) return;
 
   const panel = document.getElementById(`${themeId}-panel`);
-  const scope = override.scope ??
-    panel.querySelector(`input[name="${themeId}-scope"]:checked`)?.value ?? "all";
   const countValue = override.count ??
     panel.querySelector(`input[name="${themeId}-count"]:checked`)?.value ?? THEME_DEFAULT_COUNT;
-
-  const pool = themeScopePool(theme, scope);
+  const pool = themeFilteredPool(theme, panel);
 
   if (pool.length === 0) {
-    showThemeError(themeId, "選択した条件に該当する問題がありません。");
+    showThemeError(themeId, "選択したジャンル・範囲・状態に該当する問題がありません。");
     return;
   }
 
   const questionCount = countValue === "all" ? pool.length : Number(countValue);
-
   if (pool.length < questionCount) {
     showThemeError(themeId, `選択した条件には${pool.length}問しかありません。出題問数を${pool.length}問以下にしてください。`);
     return;
