@@ -256,6 +256,21 @@
       </div>
     </section>
 
+    <!-- 過去問の出題順（模試モードと同じ選択肢） -->
+    <section class="panel" aria-labelledby="past-order-heading">
+      <div class="panel-head">
+        <h2 id="past-order-heading" class="panel-title">出題順</h2>
+        <p class="panel-note">1つ選択</p>
+      </div>
+      <div class="chip-group" role="radiogroup" aria-labelledby="past-order-heading">
+        <input type="radio" id="past-order-number" name="past-order" value="number">
+        <label class="chip" for="past-order-number">回次・問題番号順</label>
+        <input type="radio" id="past-order-random" name="past-order" value="random" checked>
+        <label class="chip" for="past-order-random">ランダム</label>
+      </div>
+      <p class="panel-desc">番号順では選択対象を回次の小さい順、同じ回は問題番号順に出題します。選択肢の順序はどちらも毎回シャッフルします。</p>
+    </section>
+
     <!-- 出題問数 -->
     <section class="panel" aria-labelledby="count-heading">
       <div class="panel-head">
@@ -364,7 +379,7 @@
   </footer>
 </div>
 
-<script src="app.js?v=5.1.0"></script>
+<script src="app.js?v=5.3.0"></script>
 <script src="mock.js?v=5.2.0"></script>
 <script src="theme.js?v=5.2.1"></script>
 </body>

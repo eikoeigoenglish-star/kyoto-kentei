@@ -449,7 +449,8 @@ function startExam() {
   }
 
   state.session = { kind: "past" };
-  state.questions = shuffle(pool)
+  const order = document.querySelector('input[name="past-order"]:checked')?.value ?? "random";
+  state.questions = orderPastQuestions(pool, order)
     .slice(0, questionCount)
     .map(question => ({
       ...question,
@@ -462,6 +463,17 @@ function startExam() {
   showScreen("screen-quiz");
   renderQuestion();
   scrollPageTopImmediately();
+}
+
+// 出題対象の抽出後に並べ替える。入力配列は変更しない。
+// 初期値は従来どおりランダム。番号順は回次→問題番号→IDで安定化する。
+function orderPastQuestions(questions, order) {
+  if (order !== "number") return shuffle(questions);
+  return [...questions].sort((a, b) =>
+    Number(a.exam) - Number(b.exam) ||
+    Number(a.questionNumber) - Number(b.questionNumber) ||
+    String(a.id).localeCompare(String(b.id))
+  );
 }
 
 // =======================
