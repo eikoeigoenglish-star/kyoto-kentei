@@ -1201,34 +1201,34 @@ body {
   color: var(--theme-accent-bright);
 }
 
-.theme-block {
-  margin-top: 18px;
+/* 公開テーマの各条件も、過去問・模試と同じ独立カードにする。 */
+.theme-panel-root { margin: 0; }
+.theme-panel-root .panel { margin-bottom: clamp(18px, 3vw, 26px); }
+.theme-filter-card .panel-title::before {
+  background: linear-gradient(180deg, var(--theme-accent-bright), var(--theme-accent));
 }
-
-.theme-block .theme-subtitle {
-  margin-bottom: 10px;
-}
-
-.theme-panel .chip-group input:checked + .chip {
+.theme-panel-root .chip-group input:checked + .chip {
   background-color: var(--theme-accent-dim);
   border-color: var(--theme-accent-line);
   color: var(--theme-accent-bright);
   box-shadow: inset 0 0 0 1px var(--theme-accent-line);
 }
 
-.theme-actions {
-  display: grid;
-  gap: 10px;
-  margin-top: 20px;
-}
-
-.theme-btn {
+/* 全モード「開始する」を1つの主要ボタンとし、テーマ色のみ差別化。 */
+.theme-start {
   background: linear-gradient(180deg, var(--theme-accent-bright), var(--theme-accent));
   border-color: var(--theme-accent);
+  color: var(--bg);
+  box-shadow: 0 2px 12px rgba(224, 133, 92, 0.24);
 }
-
-.theme-btn:hover {
+.theme-start:hover:not(:disabled) {
   background: linear-gradient(180deg, #f6bb9d, var(--theme-accent-bright));
+}
+.theme-start:disabled {
+  background: var(--surface-3);
+  border-color: var(--line-strong);
+  color: var(--text-faint);
+  box-shadow: none;
 }
 
 .theme-nav a {
@@ -1335,7 +1335,7 @@ body {
 }
 
 /* 公開テーマ：ジャンル・範囲・状態の見出しと一括選択 */
-.theme-filter-head { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:10px; }
-.theme-filter-head .theme-subtitle { margin-bottom:0; }
-.theme-filter-head .panel-note { margin-right:auto; }
-.theme-block > .panel-note { margin:0 0 10px; }
+/* 共通.panel-headを使用し、見出し／注記／全解除ボタンの整列を3モードで統一。 */
+.theme-filter-card .panel-head { align-items: baseline; }
+.theme-filter-card > .panel-desc { margin-top: -6px; }
+.theme-filter-card .panel-head .btn-ghost { margin-left: auto; }

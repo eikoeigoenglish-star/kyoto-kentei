@@ -441,12 +441,13 @@ function createThemePanel(theme) {
   ]));
 
   const section = document.createElement("section");
-  section.className = "panel theme-panel";
+  section.className = "theme-panel-root";
   section.id = `${id}-panel`;
   section.setAttribute("aria-labelledby", `${id}-heading`);
   section.hidden = true;
 
   section.innerHTML = `
+    <section class="panel theme-panel theme-intro">
     <p class="theme-eyebrow">
       <span class="theme-badge">期間限定</span>
       <span>${escapeThemeHtml(theme.manifest.label)}</span>
@@ -479,10 +480,11 @@ function createThemePanel(theme) {
         <li><span class="dot dot-new"></span>未出題<b data-count="new">0</b></li>
       </ul>
     </div>
+    </section>
 
-    <div class="theme-block">
-      <div class="theme-filter-head">
-        <h3 id="${id}-genre-heading" class="theme-subtitle">出題ジャンル</h3>
+    <section class="panel theme-filter-card">
+      <div class="panel-head theme-filter-head">
+        <h3 id="${id}-genre-heading" class="panel-title">出題ジャンル</h3>
         <span class="panel-note">複数選択可</span>
         <button type="button" data-theme-toggle="genre" class="btn-ghost btn-small">すべて解除</button>
       </div>
@@ -492,11 +494,11 @@ function createThemePanel(theme) {
           <label class="chip" for="${id}-genre-${index}">${escapeThemeHtml(category)}<span class="chip-count">${totalPerCategory[category]}</span></label>
         `).join("")}
       </div>
-    </div>
+    </section>
 
-    <div class="theme-block">
-      <div class="theme-filter-head">
-        <h3 id="${id}-range-heading" class="theme-subtitle">出題範囲</h3>
+    <section class="panel theme-filter-card">
+      <div class="panel-head theme-filter-head">
+        <h3 id="${id}-range-heading" class="panel-title">出題範囲</h3>
         <span class="panel-note">複数選択可</span>
         <button type="button" data-theme-toggle="range" class="btn-ghost btn-small">すべて解除</button>
       </div>
@@ -507,11 +509,11 @@ function createThemePanel(theme) {
           <label class="chip" for="${id}-range-${range.start}-${range.end}">${range.start}〜${range.end}</label>
         `).join("")}
       </div>
-    </div>
+    </section>
 
-    <div class="theme-block">
-      <div class="theme-filter-head">
-        <h3 id="${id}-stage-heading" class="theme-subtitle">出題状態</h3>
+    <section class="panel theme-filter-card">
+      <div class="panel-head theme-filter-head">
+        <h3 id="${id}-stage-heading" class="panel-title">出題状態</h3>
         <span class="panel-note">複数選択可</span>
         <button type="button" data-theme-toggle="stage" class="btn-ghost btn-small">すべて解除</button>
       </div>
@@ -522,29 +524,27 @@ function createThemePanel(theme) {
           <label class="chip" for="${id}-stage-${value}">${label}<span class="chip-count" data-stage-filter-count="${value}">0</span></label>
         `).join("")}
       </div>
-    </div>
+    </section>
 
-    <div class="theme-block">
-      <h3 class="theme-subtitle">出題問数</h3>
-      <p class="panel-note" id="${id}-available" aria-live="polite"></p>
+    <section class="panel theme-filter-card">
+      <div class="panel-head">
+        <h3 class="panel-title">出題問数</h3>
+        <p class="panel-note" id="${id}-available" aria-live="polite"></p>
+      </div>
       <div class="chip-group" role="radiogroup" aria-label="公開テーマの出題問数">
         ${THEME_COUNT_OPTIONS.map(value => `
           <input type="radio" id="${id}-count-${value}" name="${id}-count" value="${value}" ${value === THEME_DEFAULT_COUNT ? "checked" : ""}>
           <label class="chip${value === "all" ? " chip-wide" : ""}" for="${id}-count-${value}">${value === "all" ? `対象すべて<span class="chip-count" data-count-all>0</span>` : `${value}問`}</label>
         `).join("")}
       </div>
-    </div>
+    </section>
 
     <div id="${id}-error" class="alert" role="alert" hidden></div>
 
-    <div class="theme-actions">
-      <button type="button" id="${id}-mock" class="btn-primary btn-block theme-btn">選択条件から模擬10問（ランダム）</button>
-      <button type="button" id="${id}-start" class="btn-secondary btn-block">選んだ条件で開始する</button>
-    </div>
+    <button type="button" id="${id}-start" class="btn-primary btn-block theme-start">開始する</button>
   `;
 
   section.querySelector(`#${id}-reset`).addEventListener("click", () => resetThemeProgress(id));
-  section.querySelector(`#${id}-mock`).addEventListener("click", () => startTheme(id, { count: "10" }));
   section.querySelector(`#${id}-start`).addEventListener("click", () => startTheme(id));
   section.addEventListener("change", event => {
     if ([`${id}-genre`, `${id}-range`, `${id}-stage`].includes(event.target.name)) {
@@ -620,7 +620,6 @@ function updateThemePanel(theme) {
   }
 
   document.getElementById(`${id}-start`).disabled = available === 0;
-  document.getElementById(`${id}-mock`).disabled = available < 10;
   hideThemeError(id);
 }
 

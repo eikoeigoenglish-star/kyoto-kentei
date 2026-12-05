@@ -91,7 +91,7 @@ function renderMockPanel() {
     <section class="panel"><div class="panel-head"><h2 class="panel-title">出題順</h2><p class="panel-note">1つ選択</p></div><div class="chip-group" role="radiogroup" aria-label="模試出題順">${mockChip("order","number","回次・問題番号順",true,"radio")}${mockChip("order","random","ランダム",false,"radio")}</div><p class="panel-desc">番号順では選択対象の先頭から出題します。選択肢の順序は毎回シャッフルします。</p></section>
     <section class="panel"><div class="panel-head"><h2 class="panel-title">出題問数</h2><p id="mock-availability" class="panel-note" aria-live="polite"></p></div><div class="chip-group" role="radiogroup" aria-label="模試出題問数">${["all","100","50","25","20","10","5","3","1"].map(v => mockChip("count", v, v === "all" ? '対象すべて<span class="chip-count" id="mock-count-all">700</span>' : `${v}問`,v === "100","radio")).join("")}</div></section>
     <p id="mock-error" class="alert" role="alert" hidden></p>
-    <button type="button" id="mock-start" class="btn-primary btn-block mock-start">選んだ条件で開始する</button>`;
+    <button type="button" id="mock-start" class="btn-primary btn-block mock-start">開始する</button>`;
   panel.addEventListener("change", updateMockPanel);
   panel.querySelector("#mock-round-toggle").addEventListener("click", () => toggleMockGroup("round"));
   panel.querySelector("#mock-range-toggle").addEventListener("click", () => toggleMockGroup("range"));

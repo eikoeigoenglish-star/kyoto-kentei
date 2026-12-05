@@ -92,26 +92,32 @@ check('HTML and selection controls present and accessible',()=>{
  assert.equal((html.match(/name="theme-2026-toyotomi-range"/g)||[]).length,10);
  assert.equal((html.match(/name="theme-2026-toyotomi-stage"/g)||[]).length,5);
  assert.equal((html.match(/name="theme-2026-toyotomi-genre"/g)||[]).length,6);
- assert.match(html,/選択条件から模擬10問/);
+ assert.doesNotMatch(html,/選択条件から模擬10問/);
+ assert.doesNotMatch(html,/選んだ条件で開始する/);
+ assert.match(html,/id="theme-2026-toyotomi-start" class="btn-primary btn-block theme-start">開始する/);
+ assert.equal((html.match(/class="panel theme-filter-card"/g)||[]).length,4);
+ assert.equal((html.match(/class="panel-head theme-filter-head"/g)||[]).length,3);
+ assert.equal((html.match(/class="panel-title">出題/g)||[]).length,4);
+ assert.doesNotMatch(html,/id="theme-2026-toyotomi-mock"/);
 });
 check('live available count reflects combined filters',()=>{
  setOnly('genre',['人物・家族・側近']);setOnly('range',['1-10']);setOnly('stage',['hit']);
  exec('updateThemePanel(themeState.themes[0])');
  assert.equal(panel.querySelector(`#${id}-available`).textContent,'選択条件に該当：1問');
  assert.equal(panel.querySelector(`#${id}-start`).disabled,false);
- assert.equal(panel.querySelector(`#${id}-mock`).disabled,true);
+
 });
-check('all-unchecked case disables both launch buttons',()=>{
+check('all-unchecked case disables the only start button',()=>{
  setOnly('genre',[]);exec('updateThemePanel(themeState.themes[0])');
  assert.equal(panel.querySelector(`#${id}-start`).disabled,true);
- assert.equal(panel.querySelector(`#${id}-mock`).disabled,true);
+
 });
-check('all-selected default preserves ten-question quick launch',()=>{
+check('all-selected default preserves ten-question start option',()=>{
  setOnly('genre',[...new Set(obj.questions.map(q=>q.category))]);
  setOnly('range',Array.from({length:10},(_,i)=>`${i*10+1}-${i*10+10}`));
  setOnly('stage',stages);exec('updateThemePanel(themeState.themes[0])');
  assert.equal(panel.querySelector(`#${id}-available`).textContent,'選択条件に該当：100問');
- assert.equal(panel.querySelector(`#${id}-mock`).disabled,false);
+
 });
-check('theme script cache version updated',()=>assert.match(fs.readFileSync(path.join(base,'index.html'),'utf8'),/theme\.js\?v=5\.4\.0/));
+check('theme script cache version updated',()=>assert.match(fs.readFileSync(path.join(base,'index.html'),'utf8'),/theme\.js\?v=5\.5\.0/));
 console.log('TOTAL',checks);
