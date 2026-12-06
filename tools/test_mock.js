@@ -52,6 +52,17 @@ function group(n, values, checked=values){groups[n]=values.map(value=>({value:St
  pass('headline uses 700 total',(()=>{run('updateMockPanel()');return el('mock-headline').textContent.includes(' / 700（')})());
  run('startMock()');pass('all 200 round 6-7 questions launch',run('state.questions.length===200 && state.questions[0].mock===6 && state.questions[100].mock===7'));
  group('round',[1,2,3,4,5,6,7],[7]);group('count',['all','100','50','25','20','10','5','3','1'],['100']);run('startMock()');pass('full round 7 launches',run('state.questions.length===100 && state.questions.every((q,i)=>q.mock===7 && q.questionNumber===i+1)'));
+ // Partial selection: random sample BEFORE number sorting, for both modes.
+ group('round',[1,2,3,4,5,6,7],[6,7]);
+ group('range',Array.from({length:10},(_,i)=>`${i*10+1}-${i*10+10}`));
+ group('stage',['new','miss','hit','double','triple']);
+ group('count',['all','100','50','25','20','10','5','3','1'],['10']);
+ group('order',['number','random'],['number']);
+ run('shuffle = arr => [...arr].reverse()');
+ run('startMock()');
+ pass('mock numbered: selects sample before sorting',run('state.questions.length===10 && state.questions.every((q,i)=>q.mock===7 && q.questionNumber===i+91)'));
+ group('order',['number','random'],['random']);run('startMock()');
+ pass('mock random: keeps sampled shuffled order',run('state.questions.length===10 && state.questions.every((q,i)=>q.mock===7 && q.questionNumber===100-i)'));
  // Old mock progress remains untouched by new-round reset.
  run('mockState.progress={"mock-2026-01-001":2,"mock-2026-06-001":1,"mock-2026-07-001":3}; saveMockProgress()');confirmed=true;run('resetMockProgress(7)');
  pass('reset round 7 preserves rounds 1 and 6',run('mockState.progress["mock-2026-01-001"]===2 && mockState.progress["mock-2026-06-001"]===1 && !("mock-2026-07-001" in mockState.progress)'));

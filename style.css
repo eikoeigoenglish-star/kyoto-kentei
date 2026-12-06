@@ -1339,3 +1339,19 @@ body {
 .theme-filter-card .panel-head { align-items: baseline; }
 .theme-filter-card > .panel-desc { margin-top: -6px; }
 .theme-filter-card .panel-head .btn-ghost { margin-left: auto; }
+
+/* 出題順のラジオをスマートフォンでも明確に表示する。 */
+@media (max-width: 640px) {
+  #mode-past [aria-labelledby="past-order-heading"] .chip-group,
+  .theme-panel-root .theme-order-card .chip-group,
+  #mode-mock-2026 [role="radiogroup"][aria-label="模試出題順"] {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  #mode-past [aria-labelledby="past-order-heading"] .chip,
+  .theme-panel-root .theme-order-card .chip {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}

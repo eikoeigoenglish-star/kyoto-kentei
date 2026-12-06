@@ -18,7 +18,7 @@ check('theme redundant mock ten-button has been removed', () => {
   assert.doesNotMatch(theme, /\$\{id\}-mock/);
 });
 check('theme has four independent .panel cards for conditions', () => assert.equal((theme.match(/<section class="panel theme-filter-card">/g)||[]).length, 4));
-check('theme filter headings use shared .panel-title', () => assert.equal((theme.match(/class="panel-title">出題/g)||[]).length,4));
+check('theme filter headings use shared .panel-title', () => assert.equal((theme.match(/class="panel-title">出題/g)||[]).length,5));
 check('theme palette retains orange and mock palette retains teal', () => {
   assert.match(css, /--theme-accent:\s*#e0855c/);
   assert.match(css, /--mock-accent:\s*#96c8b9/);
@@ -33,8 +33,8 @@ check('theme filter logic remains unchanged and uses progress key',()=>{
   assert.match(read('data/themes.json'),/kk2-theme-2026-toyotomi-progress-v1/);
 });
 check('CSS and JS cache-busting is updated',()=>{
-  assert.match(past,/style\.css\?v=5\.5\.0/);
-  assert.match(past,/theme\.js\?v=5\.5\.0/);
-  assert.match(past,/mock\.js\?v=5\.5\.0/);
+  assert.match(past,/style\.css\?v=5\.6\.0/);
+  assert.match(past,/theme\.js\?v=5\.6\.0/);
+  assert.match(past,/mock\.js\?v=5\.6\.0/);
 });
 console.log('TOTAL',count);

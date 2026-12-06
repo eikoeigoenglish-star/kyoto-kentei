@@ -39,6 +39,12 @@ const doc = {
 };
 const ctx=vm.createContext({ console,URLSearchParams,document:doc,window:{location:{search:"",hash:""},addEventListener(){}},localStorage:{getItem(){return null},setItem(){}},MAX_STREAK:3,shuffle:a=>[...a].reverse(),showScreen(){},renderQuestion(){},scrollPageTopImmediately(){},state:{}});
 vm.runInContext(themeFile,ctx,{filename:'theme.js'});
+// テスト環境にも本体app.jsの抽出・ソート関数を移植して同じ実装を検証。
+const appSrc=fs.readFileSync(path.join(base,'app.js'),'utf8');
+const funcStart=appSrc.indexOf('function selectSessionQuestions(');
+const funcEnd=appSrc.indexOf('// =======================\n// 出題対象の抽出',funcStart);
+vm.runInContext(appSrc.slice(funcStart,funcEnd),ctx);
+
 const exec=s=>vm.runInContext(s,ctx);
 ctx.__input=obj;
 exec(`themeState.themes.push({manifest:{id:'${id}',title:'豊臣家と京都',label:'2026公開テーマ',progressKey:'${progressKey}'},meta:{description:''},questions:__input.questions.map(q=>({...q,__themeId:'${id}'})),progress:{}});`);
@@ -78,6 +84,18 @@ check('random ten uses all selected filter groups',()=>{
  assert.equal(ctx.state.questions.length,10);
  assert.ok(ctx.state.questions.every(q=>q.questionNumber<=20 && q.category==='人物・家族・側近'));
 });
+check('theme ordered mode samples randomly and sorts only the sample',()=>{
+ setOnly('stage',stages);setOnly('range',['1-10','11-20']);setOnly('genre',['人物・家族・側近']);
+ exec('shuffle = arr => [...arr].reverse()');
+ const old=panel.querySelector.bind(panel);
+ panel.querySelector=function(query){if(query.includes('-order"]:checked'))return {value:'number'};return old(query)};
+ exec(`startTheme('${id}', {count:'10'})`);
+ assert.deepEqual(JSON.parse(JSON.stringify(num(ctx.state.questions))),[11,12,13,14,15,16,17,18,19,20]);
+ panel.querySelector=function(query){if(query.includes('-order"]:checked'))return {value:'random'};return old(query)};
+ exec(`startTheme('${id}', {count:'10'})`);
+ assert.deepEqual(JSON.parse(JSON.stringify(num(ctx.state.questions))),[20,19,18,17,16,15,14,13,12,11]);
+ panel.querySelector=old;
+});
 check('start with fewer than requested does not replace prior session',()=>{
  setOnly('range',['1-10']);const before=ctx.state.questions.map(q=>q.id);
  exec(`startTheme('${id}', {count:'20'})`);assert.deepEqual(ctx.state.questions.map(q=>q.id),before);
@@ -96,8 +114,11 @@ check('HTML and selection controls present and accessible',()=>{
  assert.doesNotMatch(html,/選んだ条件で開始する/);
  assert.match(html,/id="theme-2026-toyotomi-start" class="btn-primary btn-block theme-start">開始する/);
  assert.equal((html.match(/class="panel theme-filter-card"/g)||[]).length,4);
+ assert.match(html,/id="theme-2026-toyotomi-order-heading"/);
+ assert.match(html,/name="theme-2026-toyotomi-order" value="number"/);
+ assert.match(html,/name="theme-2026-toyotomi-order" value="random" checked/);
  assert.equal((html.match(/class="panel-head theme-filter-head"/g)||[]).length,3);
- assert.equal((html.match(/class="panel-title">出題/g)||[]).length,4);
+ assert.equal((html.match(/class="panel-title">出題/g)||[]).length,5);
  assert.doesNotMatch(html,/id="theme-2026-toyotomi-mock"/);
 });
 check('live available count reflects combined filters',()=>{
@@ -119,5 +140,5 @@ check('all-selected default preserves ten-question start option',()=>{
  assert.equal(panel.querySelector(`#${id}-available`).textContent,'選択条件に該当：100問');
 
 });
-check('theme script cache version updated',()=>assert.match(fs.readFileSync(path.join(base,'index.html'),'utf8'),/theme\.js\?v=5\.5\.0/));
+check('theme script cache version updated',()=>assert.match(fs.readFileSync(path.join(base,'index.html'),'utf8'),/theme\.js\?v=5\.6\.0/));
 console.log('TOTAL',checks);

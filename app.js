@@ -450,8 +450,7 @@ function startExam() {
 
   state.session = { kind: "past" };
   const order = document.querySelector('input[name="past-order"]:checked')?.value ?? "random";
-  state.questions = orderPastQuestions(pool, order)
-    .slice(0, questionCount)
+  state.questions = selectSessionQuestions(pool, questionCount, order, "past")
     .map(question => ({
       ...question,
       displayChoices: shuffle(question.choices)
@@ -465,15 +464,19 @@ function startExam() {
   scrollPageTopImmediately();
 }
 
-// 出題対象の抽出後に並べ替える。入力配列は変更しない。
-// 初期値は従来どおりランダム。番号順は回次→問題番号→IDで安定化する。
-function orderPastQuestions(questions, order) {
-  if (order !== "number") return shuffle(questions);
-  return [...questions].sort((a, b) =>
-    Number(a.exam) - Number(b.exam) ||
-    Number(a.questionNumber) - Number(b.questionNumber) ||
-    String(a.id).localeCompare(String(b.id))
-  );
+// 絞り込み済みの候補全体から、モードを問わず毎回ランダム抽出する。
+// 「番号順」は *抽出した問題だけ* を回次→問題番号順に出題する。
+// 「ランダム」は抽出順（ランダム）をそのまま利用する。
+// どちらでも選択肢の表示順は別途シャッフルする。
+function selectSessionQuestions(pool, count, order, mode) {
+  const selected = shuffle(pool).slice(0, count);
+  if (order !== "number") return selected;
+  return selected.sort((a, b) => {
+    const aRound = mode === "past" ? Number(a.exam) : mode === "mock" ? Number(a.mock) : 0;
+    const bRound = mode === "past" ? Number(b.exam) : mode === "mock" ? Number(b.mock) : 0;
+    return aRound - bRound || Number(a.questionNumber) - Number(b.questionNumber) ||
+      String(a.id).localeCompare(String(b.id));
+  });
 }
 
 // =======================

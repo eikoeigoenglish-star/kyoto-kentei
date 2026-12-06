@@ -526,6 +526,20 @@ function createThemePanel(theme) {
       </div>
     </section>
 
+    <section class="panel theme-filter-card theme-order-card" aria-labelledby="${id}-order-heading">
+      <div class="panel-head">
+        <h3 id="${id}-order-heading" class="panel-title">出題順</h3>
+        <span class="panel-note">1つ選択</span>
+      </div>
+      <div class="chip-group" role="radiogroup" aria-labelledby="${id}-order-heading">
+        <input type="radio" id="${id}-order-number" name="${id}-order" value="number">
+        <label class="chip" for="${id}-order-number">問題番号順</label>
+        <input type="radio" id="${id}-order-random" name="${id}-order" value="random" checked>
+        <label class="chip" for="${id}-order-random">ランダム</label>
+      </div>
+      <p class="panel-desc">どちらも条件に合う問題からランダムに抽出します。番号順は抽出後に小さい問題番号から、ランダムは抽出順のまま出題します。選択肢は毎回シャッフルします。</p>
+    </section>
+
     <section class="panel theme-filter-card">
       <div class="panel-head">
         <h3 class="panel-title">出題問数</h3>
@@ -666,8 +680,8 @@ function startTheme(themeId, override = {}) {
   }
 
   state.session = { kind: "theme", themeId };
-  state.questions = shuffle(pool)
-    .slice(0, questionCount)
+  const order = panel.querySelector(`input[name="${themeId}-order"]:checked`)?.value ?? "random";
+  state.questions = selectSessionQuestions(pool, questionCount, order, "theme")
     .map(question => ({
       ...question,
       displayChoices: shuffle(question.choices)

@@ -88,7 +88,7 @@ function renderMockPanel() {
     <section class="panel"><div class="panel-head"><h2 class="panel-title">出題範囲</h2><p class="panel-note">複数選択可</p><button type="button" class="btn-ghost btn-small" id="mock-range-toggle">すべて解除</button></div>
       <div class="chip-group" role="group" aria-label="模試出題範囲">${rangeLabels.map((s,i) => mockChip("range", `${i*10+1}-${i*10+10}`, `${i*10+1}〜${i*10+10}<span class="mock-chip-sub">${s}</span>`)).join("")}</div></section>
     <section class="panel"><div class="panel-head"><h2 class="panel-title">出題状態</h2><p class="panel-note">複数選択可</p></div><div class="chip-group" role="group" aria-label="模試出題状態">${[...STAGES].reverse().map(s => mockChip("stage", s.key, `${s.label}<span class="chip-count" data-mock-stage="${s.key}">0</span>`)).join("")}</div></section>
-    <section class="panel"><div class="panel-head"><h2 class="panel-title">出題順</h2><p class="panel-note">1つ選択</p></div><div class="chip-group" role="radiogroup" aria-label="模試出題順">${mockChip("order","number","回次・問題番号順",true,"radio")}${mockChip("order","random","ランダム",false,"radio")}</div><p class="panel-desc">番号順では選択対象の先頭から出題します。選択肢の順序は毎回シャッフルします。</p></section>
+    <section class="panel"><div class="panel-head"><h2 class="panel-title">出題順</h2><p class="panel-note">1つ選択</p></div><div class="chip-group" role="radiogroup" aria-label="模試出題順">${mockChip("order","number","回次・問題番号順",true,"radio")}${mockChip("order","random","ランダム",false,"radio")}</div><p class="panel-desc">どちらも対象からランダムに問題を抽出。番号順は抽出した問題を回次・問題番号順に、ランダムは抽出順のまま出題します。選択肢は毎回シャッフルします。</p></section>
     <section class="panel"><div class="panel-head"><h2 class="panel-title">出題問数</h2><p id="mock-availability" class="panel-note" aria-live="polite"></p></div><div class="chip-group" role="radiogroup" aria-label="模試出題問数">${["all","100","50","25","20","10","5","3","1"].map(v => mockChip("count", v, v === "all" ? '対象すべて<span class="chip-count" id="mock-count-all">700</span>' : `${v}問`,v === "100","radio")).join("")}</div></section>
     <p id="mock-error" class="alert" role="alert" hidden></p>
     <button type="button" id="mock-start" class="btn-primary btn-block mock-start">開始する</button>`;
@@ -147,7 +147,7 @@ function startMock() {
   const n = count === "all" ? pool.length : Number(count);
   if (!mockState.ready || !state.allQuestions.length || !Number.isInteger(n) || n < 1 || n > pool.length) return;
   state.session = { kind: "mock" };
-  state.questions = (mockValues("order")[0] === "random" ? shuffle(pool) : pool).slice(0,n).map(q => ({...q, displayChoices: shuffle(q.choices)}));
+  state.questions = selectSessionQuestions(pool, n, mockValues("order")[0], "mock").map(q => ({...q, displayChoices: shuffle(q.choices)}));
   state.answers = {}; state.currentIndex = 0;
   showScreen("screen-quiz"); renderQuestion(); scrollPageTopImmediately();
 }
