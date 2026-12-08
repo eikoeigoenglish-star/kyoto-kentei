@@ -1,22 +1,22 @@
 {
-  "total_questions": 1900,
+  "total_questions": 2000,
   "past_and_theme": 1200,
-  "mock_questions": 700,
-  "unique_ids": 1900,
+  "mock_questions": 800,
+  "unique_ids": 2000,
   "required_field_checks": "pass",
-  "mock_choices": 2800,
-  "mock_explanations": 700,
-  "mock_url_presence_format": 543,
+  "mock_choices": 3200,
+  "mock_explanations": 800,
+  "mock_url_presence_format": 585,
   "exact_mock_stem_matches": 0,
   "exact_matches_vs_old": 0,
-  "mock_to_mock_answer_pairs": 10,
-  "mock_to_old_answer_pairs": 122,
+  "mock_to_mock_answer_pairs": 16,
+  "mock_to_old_answer_pairs": 156,
   "same_round_literal_hint_candidates": 2,
-  "all_mock_literal_hint_candidates": 190,
+  "all_mock_literal_hint_candidates": 282,
   "difficulty": {
-    "基本": 196,
-    "標準": 376,
-    "やや難": 108,
+    "基本": 217,
+    "標準": 423,
+    "やや難": 140,
     "難": 20
   },
   "rounds": [
@@ -161,6 +161,26 @@
         "京都の女性と文化史",
         "京都の城郭・戦国の山城"
       ]
+    },
+    {
+      "round": 8,
+      "count": 100,
+      "answer_positions": {
+        "4": 25,
+        "2": 25,
+        "3": 25,
+        "1": 25
+      },
+      "difficulty": {
+        "やや難": 32,
+        "標準": 47,
+        "基本": 21
+      },
+      "specialThemes": [
+        "豊臣家と京都",
+        "京都の仏教美術・経典",
+        "京都の近代教育・産業"
+      ]
     }
   ],
   "data_sha256": {
@@ -171,9 +191,10 @@
     "mock-2026-05.json": "92222ac405088cd4f5c41011030a4606b892b26bbac0a73f91afcff24192d81a",
     "mock-2026-06.json": "c4bbecd66f1e3ad59bd0fc75221ab57290812f9724433a756b9c798510de0cba",
     "mock-2026-07.json": "3dea170ea6f61f131b0a90fe709166b73be74841b1853c4694df687b0566f86a",
+    "mock-2026-08.json": "c1dff6c876953ffe73c309a69e8da32dec64313caa68af2679a37948af878db9",
     "past-genres.json": "facd765e1aef0748153f46b3e1ebe9a34f3159e7b7672a2de02a94c1c337baa3",
     "questions.json": "6bc77c22453633277742459416df8c683fc90534bc5d11e22d99330c529808a1",
-    "theme-2026-toyotomi.json": "a6bd8068b4136036e5f89b5dbbd941c6e54c9bbbab15fd39464c8ee690450110",
+    "theme-2026-toyotomi.json": "c7ccc59381ef36b12c9c00cce745309bee934bf89ec4f17bfede518db6731d85",
     "themes.json": "326cbec8ae5c056ad9337770ad754335a1641fffdedc06ebf1bae92961cd26d5"
   },
   "limits": [

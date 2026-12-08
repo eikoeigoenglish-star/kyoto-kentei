@@ -140,5 +140,5 @@ check('all-selected default preserves ten-question start option',()=>{
  assert.equal(panel.querySelector(`#${id}-available`).textContent,'選択条件に該当：100問');
 
 });
-check('theme script cache version updated',()=>assert.match(fs.readFileSync(path.join(base,'index.html'),'utf8'),/theme\.js\?v=5\.6\.0/));
+check('theme script cache version updated',()=>assert.match(fs.readFileSync(path.join(base,'index.html'),'utf8'),/theme\.js\?v=5\.7\.0/));
 console.log('TOTAL',checks);

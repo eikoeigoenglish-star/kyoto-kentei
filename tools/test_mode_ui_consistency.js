@@ -33,8 +33,8 @@ check('theme filter logic remains unchanged and uses progress key',()=>{
   assert.match(read('data/themes.json'),/kk2-theme-2026-toyotomi-progress-v1/);
 });
 check('CSS and JS cache-busting is updated',()=>{
-  assert.match(past,/style\.css\?v=5\.6\.0/);
-  assert.match(past,/theme\.js\?v=5\.6\.0/);
-  assert.match(past,/mock\.js\?v=5\.6\.0/);
+  assert.match(past,/style\.css\?v=5\.7\.0/);
+  assert.match(past,/theme\.js\?v=5\.7\.0/);
+  assert.match(past,/mock\.js\?v=5\.7\.0/);
 });
 console.log('TOTAL',count);

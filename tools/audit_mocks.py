@@ -9,10 +9,10 @@ def norm(s):return re.sub(r'\s+','',unicodedata.normalize('NFKC',s))
 def csvout(name,fields,rows):
  with (out/name).open('w',encoding='utf-8-sig',newline='') as f:
   w=csv.writer(f);w.writerow(fields);w.writerows(rows)
-sets=[load(root/'data'/f'mock-2026-{i:02}.json') for i in range(1,8)]
+sets=[load(root/'data'/f'mock-2026-{i:02}.json') for i in range(1,9)]
 qs=[q for d in sets for q in d['questions']]
 old=load(root/'data/questions.json')+load(root/'data/theme-2026-toyotomi.json')['questions']; allq=old+qs
-assert len(old)==1200 and len(qs)==700 and len({q['id'] for q in allq})==1900
+assert len(old)==1200 and len(qs)==800 and len({q['id'] for q in allq})==2000
 assert all(q['correct'] in q['choices'] for q in allq)
 base_categories=['歴史・史跡','神社・寺院','建築・庭園・美術','伝統文化・芸能','祭礼・行事','生活文化','地理・観光・時事','豊臣家と京都','特集①','特集②']
 fields=['id','grade','year','mock','questionNumber','type','sourceType','category','subcategory','difficulty','question','choices','correct','explanation','sourceUrls','tags','difficultyTarget','reviewStatus']
@@ -30,7 +30,7 @@ for i,d in enumerate(sets,1):
  assert sorted(positions.values())==[25]*4
  assert len(set(norm(q['correct']) for q in d['questions']))==100
  rounds.append({'round':i,'count':100,'answer_positions':dict(positions),'difficulty':dict(difficulty),'specialThemes':d['meta']['specialThemes']})
-assert len(set(norm(q['question']) for q in qs))==700
+assert len(set(norm(q['question']) for q in qs))==800
 old_stems={norm(q['question']) for q in old}; assert not any(norm(q['question']) in old_stems for q in qs)
 # 同じ答えは同一の知識関係とは限らないため候補として抽出。
 byanswer=collections.defaultdict(list)
@@ -48,10 +48,10 @@ for q in qs:
   a=norm(q['correct'])
   if len(a)>=3 and a in norm(o['question']):leaks.append([q['id'],o['id'],q['correct'],q['mock']==o['mock'],o['question']])
 csvout('literal-hints.csv',['answer_id','stem_id','answer','same_round','stem'],leaks)
-# 文字n-gramによる類似度。1900件のうち各模試問題の上位3候補。
+# 文字n-gramによる類似度。2000件のうち各模試問題の上位3候補。
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
-X=TfidfVectorizer(analyzer='char',ngram_range=(2,4),min_df=1).fit_transform([norm(q['question']) for q in allq]);scores=cosine_similarity(X[-700:],X)
+X=TfidfVectorizer(analyzer='char',ngram_range=(2,4),min_df=1).fit_transform([norm(q['question']) for q in allq]);scores=cosine_similarity(X[-800:],X)
 rows=[]
 for i,q in enumerate(qs):
  scores[i,len(old)+i]=-1
