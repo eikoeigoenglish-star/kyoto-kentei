@@ -8,14 +8,14 @@
     "sourceType": "mock",
     "mock": 1,
     "questionCount": 100,
-    "status": "editor-revised-user-feedback",
+    "status": "UNAPPROVED-EDUCATIONAL-VALUE-REVIEW",
     "specialThemes": [
       "寛永文化・寛永行幸",
       "丹後・舞鶴の歴史と文化"
     ],
-    "version": "1.3",
+    "version": "1.3-quality-step6",
     "difficultyNote": "v1.2の92問の難易度評価を維持。修正8問は編集者の暫定評価であり、独立再査読・実測は未実施。",
-    "reviewNote": "v1.2を基に利用者指摘の第18・20・28・49・52・91・93・98問を修正。残り92問は全項目維持。修正8問は独立再査読未実施。問題IDは維持したため既存進捗は残るが、変更前の解答履歴が変更後の知識習得を保証するものではない。"
+    "reviewNote": "全100問の学習価値を再点検。変更 6 問は教育価値観点の編集提案であり、独立再査読は未実施。既存進捗キー・IDは維持。変更前解答履歴は変更後の習得を保証しない。"
   },
   "questions": [
     {
@@ -775,16 +775,17 @@
       "category": "建築・庭園・美術",
       "subcategory": "庭園",
       "difficulty": "標準",
-      "question": "山縣有朋の別邸であった無鄰菴の庭園にある滝は、いくつの段からなるか。",
+      "question": "山縣有朋の別邸・無鄰菴の庭園で、流れや滝の水源として利用されている近代の水利施設はどれか。",
       "choices": [
-        "三段",
-        "一段",
-        "四段",
-        "二段"
+        "琵琶湖疏水",
+        "高瀬川",
+        "鴨川運河",
+        "伏見疏水"
       ],
-      "correct": "三段",
-      "explanation": "無鄰菴の庭園には三段の滝が設けられている。",
+      "correct": "琵琶湖疏水",
+      "explanation": "無鄰菴庭園は七代目小川治兵衛が作庭し、東山を借景として琵琶湖疏水の水を取り入れた。東端の三段の滝は醍醐寺三宝院の滝を模したとされ、近代土木と伝統庭園を結び付けた造園として理解できる。",
       "sourceUrls": [
+        "https://ja.kyoto.travel/flower/momiji/single.php?flower_id=1195",
         "https://www.kyoto-kankou.or.jp/info_search/3721"
       ],
       "tags": [
@@ -792,9 +793,10 @@
       ],
       "difficultyTarget": "標準",
       "difficultyReviewBeforeRevision": "標準",
-      "reviewStatus": "independently-reviewed-v10-unchanged",
+      "reviewStatus": "step6-educational-value-revision-unapproved",
       "difficultyReview": "標準",
-      "difficultyReviewBasis": "Claude初回査読（問題維持）"
+      "difficultyReviewBasis": "学習価値監査による暫定評価。受験者実測なし",
+      "evidenceStatus": "教育価値監査で変更。中心事実は公的・寺社資料で再確認。全誤答の独立査読未完了"
     },
     {
       "id": "mock-2026-01-025",
@@ -1460,15 +1462,15 @@
       "category": "祭礼・行事",
       "subcategory": "祭礼・年中行事",
       "difficulty": "やや難",
-      "question": "祇園祭の橋弁慶山では、橋の欄干の上に片足で立つ人形が飾られる。この人形を支える金具が固定されている履物はどれか。",
+      "question": "祇園祭の橋弁慶山が題材とする、五条大橋での対決を表す人物の組合せはどれか。",
       "choices": [
-        "草鞋",
-        "草履",
-        "足駄",
-        "沓"
+        "源頼朝と源義経",
+        "坂田金時と渡辺綱",
+        "弁慶と牛若丸",
+        "平清盛と源義朝"
       ],
-      "correct": "足駄",
-      "explanation": "橋弁慶山の牛若丸の人形は足駄の金具一本で橋の擬宝珠に支えられている。",
+      "correct": "弁慶と牛若丸",
+      "explanation": "橋弁慶山は謡曲「橋弁慶」に取材し、五条大橋で弁慶と牛若丸が戦う場面を人形で表す。牛若丸は欄干の擬宝珠の上に足駄で立つ姿で、技術的な工夫も見どころとなる。",
       "sourceUrls": [
         "https://www.gionmatsuri.or.jp/yamahoko/hashibenkeiyama.html",
         "https://www.hashibenkei-yama.com/introduction/index.html"
@@ -1480,9 +1482,10 @@
       ],
       "difficultyTarget": "基本",
       "difficultyReviewBeforeRevision": "基本",
-      "reviewStatus": "independently-reviewed-v11",
+      "reviewStatus": "step6-educational-value-revision-unapproved",
       "difficultyReview": "やや難",
-      "difficultyReviewBasis": "Claude差分査読 v1.1"
+      "difficultyReviewBasis": "学習価値監査による暫定評価。受験者実測なし",
+      "evidenceStatus": "教育価値監査で変更。中心事実は公的・寺社資料で再確認。全誤答の独立査読未完了"
     },
     {
       "id": "mock-2026-01-046",
@@ -2227,7 +2230,7 @@
       "category": "地理・観光・時事",
       "subcategory": "交通・観光・時事",
       "difficulty": "標準",
-      "question": "2026年に開館20周年となる京都国際マンガミュージアムは、京都市とどの大学による共同事業か。",
+      "question": "京都国際マンガミュージアムは、京都市とどの大学の共同事業として設立されたか。",
       "choices": [
         "京都精華大学",
         "京都橘大学",
@@ -2235,7 +2238,7 @@
         "京都芸術大学"
       ],
       "correct": "京都精華大学",
-      "explanation": "京都国際マンガミュージアムは京都市と京都精華大学の共同事業である。",
+      "explanation": "京都国際マンガミュージアムは京都市と京都精華大学の共同事業として開設された。資料の保存・研究・展示を通じて漫画文化の発信に取り組む。",
       "sourceUrls": [
         "https://www.city.kyoto.lg.jp/sankan/page/0000352168.html"
       ],
@@ -2244,9 +2247,10 @@
       ],
       "difficultyTarget": "やや難",
       "difficultyReviewBeforeRevision": "標準",
-      "reviewStatus": "independently-reviewed-v10-unchanged",
+      "reviewStatus": "step6-educational-value-revision-unapproved",
       "difficultyReview": "標準",
-      "difficultyReviewBasis": "Claude初回査読（問題維持）"
+      "difficultyReviewBasis": "学習価値監査による暫定評価。受験者実測なし",
+      "evidenceStatus": "教育価値監査で変更。中心事実は公的・寺社資料で再確認。全誤答の独立査読未完了"
     },
     {
       "id": "mock-2026-01-069",
@@ -2259,7 +2263,7 @@
       "category": "地理・観光・時事",
       "subcategory": "交通・観光・時事",
       "difficulty": "標準",
-      "question": "2026年9月にグランドオープンした京都建築センターの拠点で、三条木屋町付近にある建物「TIME’S」を設計した建築家は誰か。",
+      "question": "三条木屋町付近にある複合商業建築「TIME’S」を設計した建築家は誰か。",
       "choices": [
         "磯崎新",
         "安藤忠雄",
@@ -2267,7 +2271,7 @@
         "槇文彦"
       ],
       "correct": "安藤忠雄",
-      "explanation": "TIME’Sは安藤忠雄の設計による建築で、京都建築センターの拠点となった。",
+      "explanation": "TIME’S（タイムズ）は安藤忠雄の設計による建築で、高瀬川に面した立地を生かす空間構成で知られる。京都の町並みと現代建築の関係を考える手掛かりとなる。",
       "sourceUrls": [
         "https://archicenter.jp/visit/",
         "https://archicenter.jp/"
@@ -2277,9 +2281,10 @@
       ],
       "difficultyTarget": "基本",
       "difficultyReviewBeforeRevision": "標準",
-      "reviewStatus": "independently-reviewed-v11",
+      "reviewStatus": "step6-educational-value-revision-unapproved",
       "difficultyReview": "標準",
-      "difficultyReviewBasis": "Claude差分査読 v1.1"
+      "difficultyReviewBasis": "学習価値監査による暫定評価。受験者実測なし",
+      "evidenceStatus": "教育価値監査で変更。中心事実は公的・寺社資料で再確認。全誤答の独立査読未完了"
     },
     {
       "id": "mock-2026-01-070",
@@ -2460,17 +2465,18 @@
       "category": "豊臣家と京都",
       "subcategory": "特集",
       "difficulty": "標準",
-      "question": "豊国祭礼図屏風に描かれた京都の豊国社臨時祭礼は、何年に行われたか。",
+      "question": "「豊国祭礼図屏風」に描かれる慶長9年（1604）の臨時祭礼は、豊臣秀吉の何回忌に行われたか。",
       "choices": [
-        "慶長5年（1600）",
-        "慶長19年（1614）",
-        "慶長8年（1603）",
-        "慶長9年（1604）"
+        "三回忌",
+        "十三回忌",
+        "十七回忌",
+        "七回忌"
       ],
-      "correct": "慶長9年（1604）",
-      "explanation": "屏風の題材は慶長9年（1604）の秀吉の七回忌に伴う臨時祭礼である。",
+      "correct": "七回忌",
+      "explanation": "慶長9年（1604）8月、豊臣秀吉の七回忌にあたって盛大な豊国社の臨時祭礼が行われた。屏風には町衆による華やかな風流踊りや神社の行列が描かれ、豊臣政権の記憶と都市の祭礼文化を伝える。",
       "sourceUrls": [
-        "https://www.tokugawa-art-museum.jp/collections/%E8%B1%8A%E5%9B%BD%E7%A5%AD%E7%A4%BC%E5%9B%B3%E5%B1%8F%E9%A2%A8-%E3%80%80/"
+        "https://www.tnm.jp/modules/r_free_page/index.php?id=1573&lang=ja",
+        "https://online.bunka.go.jp/heritages/detail/18957"
       ],
       "tags": [
         "豊国神社",
@@ -2479,9 +2485,10 @@
       "theme": "豊臣家と京都",
       "difficultyTarget": "やや難",
       "difficultyReviewBeforeRevision": "標準",
-      "reviewStatus": "independently-reviewed-v11",
+      "reviewStatus": "step6-educational-value-revision-unapproved",
       "difficultyReview": "標準",
-      "difficultyReviewBasis": "Claude差分査読 v1.1"
+      "difficultyReviewBasis": "学習価値監査による暫定評価。受験者実測なし",
+      "evidenceStatus": "教育価値監査で変更。中心事実は公的・寺社資料で再確認。全誤答の独立査読未完了"
     },
     {
       "id": "mock-2026-01-076",
@@ -2494,7 +2501,7 @@
       "category": "豊臣家と京都",
       "subcategory": "特集",
       "difficulty": "難",
-      "question": "平成26年（2014）に方広寺関係の国史跡の範囲が拡大され、従来の石塁・石塔に加えて指定名称に入った遺構はどれか。",
+      "question": "豊臣秀吉が東山に造営した方広寺で、巨大な盧舎那仏を安置するために建てられた建造物の遺構はどれか。",
       "choices": [
         "大仏殿跡",
         "鐘楼跡",
@@ -2502,7 +2509,7 @@
         "仁王門跡"
       ],
       "correct": "大仏殿跡",
-      "explanation": "2014年の追加指定により、国史跡の名称は「方広寺大仏殿跡及び石塁・石塔」となった。",
+      "explanation": "秀吉が京都東山に造営した方広寺は巨大な大仏と大仏殿で知られた。大仏殿跡を含む遺構は豊臣政権の大規模な宗教造営事業を伝える。",
       "sourceUrls": [
         "https://online.bunka.go.jp/db/heritages/detail/216869/1"
       ],
@@ -2513,9 +2520,10 @@
       "theme": "豊臣家と京都",
       "difficultyTarget": "標準",
       "difficultyReviewBeforeRevision": "難",
-      "reviewStatus": "independently-reviewed-v10-unchanged",
+      "reviewStatus": "step6-educational-value-revision-unapproved",
       "difficultyReview": "難",
-      "difficultyReviewBasis": "Claude初回査読（問題維持）"
+      "difficultyReviewBasis": "学習価値監査による暫定評価。受験者実測なし",
+      "evidenceStatus": "教育価値監査で変更。中心事実は公的・寺社資料で再確認。全誤答の独立査読未完了"
     },
     {
       "id": "mock-2026-01-077",

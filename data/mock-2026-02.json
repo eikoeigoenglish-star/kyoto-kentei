@@ -8,14 +8,14 @@
     "sourceType": "mock",
     "mock": 2,
     "questionCount": 100,
-    "status": "user-approved-revision",
+    "status": "UNAPPROVED-EDUCATIONAL-VALUE-REVIEW",
     "specialThemes": [
       "琵琶湖疏水と京都の近代化",
       "京都の伝統産業"
     ],
-    "version": "1.4",
+    "version": "1.4-quality-step6",
     "difficultyNote": "第19・23・47・55問はv1.2の難易度を暫定維持、第26問はv1.3提案の評価を継承。残り95問はv1.2のまま。実測・独立再査読なし。",
-    "reviewNote": "v1.2を基準とし、ユーザー承認済みの第19・23・26・47・55問のみ変更。未承認のv1.3変更は不採用。第55問の誤答文言は護符の銘文としての実在未確認。変更5問の独立再査読・公式テキスト再照合は未実施。"
+    "reviewNote": "全100問の学習価値を再点検。変更 6 問は教育価値観点の編集提案であり、独立再査読は未実施。既存進捗キー・IDは維持。変更前解答履歴は変更後の習得を保証しない。"
   },
   "questions": [
     {
@@ -640,25 +640,26 @@
       "category": "建築・庭園・美術",
       "subcategory": "建築",
       "difficulty": "やや難",
-      "question": "西本願寺の北能舞台では、天正9年（1581）と記された張り紙が見つかったとされる。それはどの部材の裏にあったか。",
+      "question": "西本願寺の国宝・北能舞台が、日本の芸能建築史で特に重要とされる理由はどれか。",
       "choices": [
-        "鬼瓦",
-        "斗栱",
-        "蟇股",
-        "懸魚"
+        "室町時代の歌舞伎専用舞台として現存するため",
+        "能舞台として最も大きな屋根を持つため",
+        "江戸幕府が最初に建てた能舞台であるため",
+        "現存する日本最古の能舞台とされるため"
       ],
-      "correct": "懸魚",
-      "explanation": "懸魚は破風付近の装飾部材。本願寺の案内では、その裏の張り紙に1581年の記載があったとされる。銘をもって制作年が確定したとは断定しない。",
+      "correct": "現存する日本最古の能舞台とされるため",
+      "explanation": "北能舞台は天正9年（1581）の銘を伝え、現存する日本最古の能舞台とされる。屋根の懸魚の裏で年代を記した紙片が見つかったことも、建築史上の価値を裏付ける。",
       "sourceUrls": [
-        "https://www.hongwanji.kyoto/see/shoin.html",
-        "https://www.hongwanji.or.jp/850800houyou/news/002060.html"
+        "https://www.hongwanji.or.jp/850800houyou/news/002060.html",
+        "https://ja.kyoto.travel/tourism/single01.php?category_id=7&tourism_id=215"
       ],
       "tags": [
         "西本願寺"
       ],
       "difficultyTarget": "難",
-      "reviewStatus": "editor-updated-after-delta",
-      "evidenceStatus": "今回取得した資料が正答を支持"
+      "reviewStatus": "step6-educational-value-revision-unapproved",
+      "evidenceStatus": "教育価値監査で変更。中心事実は公的・寺社資料で再確認。全誤答の独立査読未完了",
+      "difficultyReviewBasis": "学習価値監査による暫定評価。受験者実測なし"
     },
     {
       "id": "mock-2026-02-022",
@@ -1527,24 +1528,26 @@
       "category": "祭礼・行事",
       "subcategory": "祭礼・年中行事",
       "difficulty": "標準",
-      "question": "知恩院の除夜の鐘では、一人が親綱を持ち、残りの僧侶が子綱を引く。撞き手は合計何人か。",
+      "question": "知恩院の除夜の鐘について、撞き方の特徴として正しいものはどれか。",
       "choices": [
-        "17人",
-        "13人",
-        "25人",
-        "21人"
+        "一人が親綱、十六人が子綱を引き、息を合わせて撞く",
+        "参拝者が順番に一人ずつ鐘を撞く",
+        "僧侶が鐘の内側から木槌で撞く",
+        "撞木を使わず手で鐘を揺らして鳴らす"
       ],
-      "correct": "17人",
-      "explanation": "知恩院の除夜の鐘は17人の僧侶が親綱・子綱を使って撞く。",
+      "correct": "一人が親綱、十六人が子綱を引き、息を合わせて撞く",
+      "explanation": "知恩院では親綱を持つ僧侶1人と子綱を引く僧侶16人が、掛け声に合わせて大鐘を撞く。人数だけでなく、巨大な鐘を多人数で協力して鳴らす独特の方法が京都の年末行事の特徴である。",
       "sourceUrls": [
-        "https://www.chion-in.or.jp/special/joya"
+        "https://www.chion-in.or.jp/faq/",
+        "https://www.chion-in.or.jp/special/joya/"
       ],
       "tags": [
         "知恩院"
       ],
       "difficultyTarget": "標準",
-      "reviewStatus": "independent-reviewed-original",
-      "evidenceStatus": "Claude資料確認（旧版）"
+      "reviewStatus": "step6-educational-value-revision-unapproved",
+      "evidenceStatus": "教育価値監査で変更。中心事実は公的・寺社資料で再確認。全誤答の独立査読未完了",
+      "difficultyReviewBasis": "学習価値監査による暫定評価。受験者実測なし"
     },
     {
       "id": "mock-2026-02-051",
@@ -2049,24 +2052,25 @@
       "category": "地理・観光・時事",
       "subcategory": "交通・観光・時事",
       "difficulty": "標準",
-      "question": "石清水八幡宮への参拝に利用されるケーブルカーの山上側の駅名はどれか。",
+      "question": "石清水八幡宮が鎮座し、古くから都の南西の守護と結び付けられてきた山はどれか。",
       "choices": [
-        "ケーブル八幡宮山上駅",
-        "ケーブル男山駅",
-        "ケーブル石清水駅",
-        "ケーブル八幡宮口駅"
+        "男山",
+        "比叡山",
+        "愛宕山",
+        "鞍馬山"
       ],
-      "correct": "ケーブル八幡宮山上駅",
-      "explanation": "京阪の石清水八幡宮参道ケーブルは八幡宮口と八幡宮山上を結ぶ。",
+      "correct": "男山",
+      "explanation": "石清水八幡宮は京都府八幡市の男山に鎮座する。平安時代から都の南西の守護として崇敬を受けた。現在は山上へ向かうケーブルカーも利用できる。",
       "sourceUrls": [
-        "https://www.keihan.co.jp/traffic/time-fare/iwashimizu.html"
+        "https://iwashimizu.or.jp/about/index.html"
       ],
       "tags": [
         "京都府の交通・八幡市"
       ],
       "difficultyTarget": "やや難",
-      "reviewStatus": "independent-reviewed-original",
-      "evidenceStatus": "Claude資料確認（旧版）"
+      "reviewStatus": "step6-educational-value-revision-unapproved",
+      "evidenceStatus": "教育価値監査で変更。中心事実は公的・寺社資料で再確認。全誤答の独立査読未完了",
+      "difficultyReviewBasis": "学習価値監査による暫定評価。受験者実測なし"
     },
     {
       "id": "mock-2026-02-068",
@@ -2079,7 +2083,7 @@
       "category": "地理・観光・時事",
       "subcategory": "交通・観光・時事",
       "difficulty": "標準",
-      "question": "2026年に創立70周年を迎えた京都市交響楽団と、リニューアル開館10周年を迎え共同記念事業を実施した文化施設はどれか。",
+      "question": "京都市交響楽団の演奏会などが行われ、岡崎地区の舞台芸術拠点となっている施設はどれか。",
       "choices": [
         "京都コンサートホール",
         "京都府立府民ホールアルティ",
@@ -2087,7 +2091,7 @@
         "ロームシアター京都"
       ],
       "correct": "ロームシアター京都",
-      "explanation": "ロームシアター京都と京都市交響楽団は、それぞれ10周年と70周年を記念して共同事業を行った。",
+      "explanation": "ロームシアター京都は岡崎地区にある劇場施設で、京都市交響楽団の公演などにも利用される。京都コンサートホールは北山地区にある別の音楽施設である。",
       "sourceUrls": [
         "https://ja.kyoto.travel/times/night/article/single.php?id=591",
         "https://www.kyoto-symphony.jp/news/index.php?id=3056&start=30",
@@ -2097,8 +2101,9 @@
         "京都市交響楽団・ロームシアター京都"
       ],
       "difficultyTarget": "やや難",
-      "reviewStatus": "independent-reviewed-original",
-      "evidenceStatus": "Claude資料確認（旧版）"
+      "reviewStatus": "step6-educational-value-revision-unapproved",
+      "evidenceStatus": "教育価値監査で変更。中心事実は公的・寺社資料で再確認。全誤答の独立査読未完了",
+      "difficultyReviewBasis": "学習価値監査による暫定評価。受験者実測なし"
     },
     {
       "id": "mock-2026-02-069",
@@ -2111,7 +2116,7 @@
       "category": "地理・観光・時事",
       "subcategory": "交通・観光・時事",
       "difficulty": "標準",
-      "question": "2026年に開館10周年を迎えた京都鉄道博物館には、大正3年（1914）竣工の重要文化財・梅小路機関車庫がある。その主要な構造はどれか。",
+      "question": "京都鉄道博物館に残る旧梅小路機関車庫（1914年竣工）の主要な構造はどれか。",
       "choices": [
         "鉄筋コンクリート造",
         "木造",
@@ -2119,7 +2124,7 @@
         "石造"
       ],
       "correct": "鉄筋コンクリート造",
-      "explanation": "梅小路機関車庫は大正期の鉄筋コンクリート造扇形車庫である。",
+      "explanation": "旧梅小路機関車庫は鉄筋コンクリート造で、扇形に機関車を収容する車庫である。蒸気機関車の維持管理を支えた近代鉄道施設の遺構として重要である。",
       "sourceUrls": [
         "https://kunishitei.bunka.go.jp/heritage/detail/102/00003895",
         "https://www.kyotorailwaymuseum.jp/news/",
@@ -2130,8 +2135,9 @@
         "京都鉄道博物館"
       ],
       "difficultyTarget": "やや難",
-      "reviewStatus": "independent-reviewed-original",
-      "evidenceStatus": "Claude資料確認（旧版）"
+      "reviewStatus": "step6-educational-value-revision-unapproved",
+      "evidenceStatus": "教育価値監査で変更。中心事実は公的・寺社資料で再確認。全誤答の独立査読未完了",
+      "difficultyReviewBasis": "学習価値監査による暫定評価。受験者実測なし"
     },
     {
       "id": "mock-2026-02-070",
@@ -2526,26 +2532,26 @@
       "category": "特集①",
       "subcategory": "特集",
       "difficulty": "標準",
-      "question": "琵琶湖疏水建設を推進した京都府知事は、第何代の京都府知事であったか。",
+      "question": "北垣国道が琵琶湖疏水の建設を進めた主な目的として適切なものはどれか。",
       "choices": [
-        "第5代",
-        "第4代",
-        "第2代",
-        "第3代"
+        "御所の建物を再建すること",
+        "琵琶湖の漁業権を京都に移すこと",
+        "都を再び京都へ移すこと",
+        "水力の利用や舟運の整備によって京都の産業を振興すること"
       ],
-      "correct": "第3代",
-      "explanation": "疏水計画を推進した北垣国道は第3代京都府知事だった。",
+      "correct": "水力の利用や舟運の整備によって京都の産業を振興すること",
+      "explanation": "第3代京都府知事の北垣国道は、東京遷都後の京都の産業再生をめざして琵琶湖疏水建設を推進した。舟運や灌漑、水力利用などを通じて近代都市の基盤を整えようとした。",
       "sourceUrls": [
-        "https://www.city.kyoto.lg.jp/suido/page/0000007153.html",
-        "https://www.pref.kyoto.jp/hisho/11100003.html"
+        "https://www.biwakososui.city.kyoto.lg.jp/story/"
       ],
       "tags": [
         "琵琶湖疏水"
       ],
       "difficultyTarget": "やや難",
-      "reviewStatus": "independent-reviewed-original",
-      "evidenceStatus": "今回の検索資料で正答を支持",
-      "theme": "琵琶湖疏水と京都の近代化"
+      "reviewStatus": "step6-educational-value-revision-unapproved",
+      "evidenceStatus": "教育価値監査で変更。中心事実は公的・寺社資料で再確認。全誤答の独立査読未完了",
+      "theme": "琵琶湖疏水と京都の近代化",
+      "difficultyReviewBasis": "学習価値監査による暫定評価。受験者実測なし"
     },
     {
       "id": "mock-2026-02-083",
