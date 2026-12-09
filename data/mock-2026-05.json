@@ -8,14 +8,14 @@
     "sourceType": "mock",
     "mock": 5,
     "questionCount": 100,
-    "status": "editor-adopted",
+    "status": "EDUCATIONAL-QUALITY-REVIEW-PROPOSAL-NOT-APPROVED",
     "specialThemes": [
       "京都の仏教宗派",
       "岡崎の文化的景観"
     ],
-    "version": "1.2",
+    "version": "1.3-quality-PR",
     "difficultyNote": "初回と差分査読の推定を継承。最終変更後の再評価・実測なし。",
-    "reviewNote": "差分査読の26問は初回キー一致26、照合後25。75は設問不成立で差替え。最終修正8問は再査読なし。65は説明主体限定。全誤答・公式テキスト・資料全文の網羅検証なし。"
+    "reviewNote": "全100問の教育的価値・識別力を監査し、問題の一部を修正。正式採用前。修正設問について全誤答・跨回重複の独立査読は未完了。"
   },
   "questions": [
     {
@@ -157,15 +157,15 @@
       "category": "歴史・史跡",
       "subcategory": "中世",
       "difficulty": "標準",
-      "question": "足利義政が東山山荘の造営に着手した年はどれか。",
+      "question": "足利義政が応仁の乱後に造営した東山殿は、戦乱で荒廃したどの寺院の旧地に築かれたか。",
       "choices": [
-        "文明10年（1478）",
-        "文明14年（1482）",
-        "文明15年（1483）",
-        "長享元年（1487）"
+        "尊勝寺",
+        "浄土寺",
+        "成勝寺",
+        "法勝寺"
       ],
-      "correct": "文明14年（1482）",
-      "explanation": "銀閣寺の公式沿革では文明14年（1482）に造営着手、長享元年（1487）には会所などが完成したとされる。",
+      "correct": "浄土寺",
+      "explanation": "足利義政は応仁の乱後、荒廃した浄土寺の跡地に東山殿を造営した。義政の没後、山荘は臨済宗相国寺派の慈照寺となった。造営着手年を一字一句覚えるより、戦乱・山荘・寺院化のつながりが重要である。",
       "sourceUrls": [
         "https://www.shokoku-ji.jp/ginkakuji/about/"
       ],
@@ -173,9 +173,9 @@
         "東山文化"
       ],
       "difficultyTarget": "基本",
-      "reviewStatus": "編集採用・独立査読結果継承",
-      "evidenceStatus": "差分査読の典拠確認を継承（再確認なし）",
-      "difficultyReviewBasis": "差分独立査読の推定"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     },
     {
       "id": "mock-2026-05-006",
@@ -319,25 +319,25 @@
       "category": "歴史・史跡",
       "subcategory": "近現代",
       "difficulty": "標準",
-      "question": "梅小路公園の市電ひろばでは、かつて京都市内を走った市電車両が保存されている。展示される車両は何両か。",
+      "question": "明治28年（1895）、京都で日本初の一般営業用市街路面電車を運行した事業者はどれか。",
       "choices": [
-        "4両",
-        "8両",
-        "2両",
-        "6両"
+        "京都電気鉄道",
+        "京都市電気局",
+        "京福電気鉄道",
+        "京阪電気鉄道"
       ],
-      "correct": "4両",
-      "explanation": "市電ひろばには大正・昭和期の市電車両4両が保存されている。",
+      "correct": "京都電気鉄道",
+      "explanation": "明治28年（1895）、京都電気鉄道は七条停車場付近から伏見下油掛まで営業を開始した。京都の近代化を象徴する電気鉄道で、後の市営市電に先行した。公園に展示された車両の数量より、産業・交通史の転換を理解する意義が大きい。",
       "sourceUrls": [
-        "https://www.kyoto-ga.jp/umekouji/facilities/map/shiden.html"
+        "https://www2.city.kyoto.lg.jp/html/somu/rekishi/fm/nenpyou/htmlsheet/toshi28.html"
       ],
       "tags": [
         "京都市電"
       ],
       "difficultyTarget": "やや難",
-      "reviewStatus": "編集採用・独立査読結果継承",
-      "evidenceStatus": "独立査読の典拠確認を継承（再確認なし）",
-      "difficultyReviewBasis": "初回独立査読の推定"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     },
     {
       "id": "mock-2026-05-011",
@@ -540,26 +540,25 @@
       "category": "神社・寺院",
       "subcategory": "寺院",
       "difficulty": "やや難",
-      "question": "勝持寺にある西行桜は、寺伝では西行が植えたとされる桜の何代目にあたるか。",
+      "question": "歌人・西行が寺伝によれば出家したとされ、境内の「西行桜」にちなみ「花の寺」とも呼ばれる寺院はどれか。",
       "choices": [
-        "2代目",
-        "3代目",
-        "4代目",
-        "5代目"
+        "善峯寺",
+        "勝持寺",
+        "金蔵寺",
+        "十輪寺"
       ],
-      "correct": "3代目",
-      "explanation": "京都市公式観光案内では現在の西行桜を西行が植えた桜の第3世と紹介している。",
+      "correct": "勝持寺",
+      "explanation": "大原野の勝持寺は、西行が佐藤義清から出家して西行を名乗ったと伝える寺院で、「花の寺」として知られる。現存する桜が何代目かという細部より、西行の宗教生活と寺院の関係を学ぶ。",
       "sourceUrls": [
-        "https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=388",
-        "https://www.mlit.go.jp/tagengo-db/R5-00171.html"
+        "https://www.shoujiji.jp/?page_id=5"
       ],
       "tags": [
         "勝持寺"
       ],
       "difficultyTarget": "標準",
-      "reviewStatus": "編集採用・独立査読結果継承",
-      "evidenceStatus": "独立査読の典拠確認を継承（再確認なし）",
-      "difficultyReviewBasis": "初回独立査読の推定"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     },
     {
       "id": "mock-2026-05-018",
@@ -572,27 +571,25 @@
       "category": "神社・寺院",
       "subcategory": "寺院",
       "difficulty": "難",
-      "question": "常寂光寺の重要文化財の多宝塔は、霊元天皇の勅額を掲げることでも知られる。この塔の別称はどれか。",
+      "question": "豊臣秀吉による方広寺大仏殿の千僧供養への出仕を拒み、本圀寺を離れた日禛が小倉山に開いた寺院はどれか。",
       "choices": [
-        "舎利殿",
-        "並尊閣",
-        "転法輪堂",
-        "金剛殿"
+        "本法寺",
+        "常寂光寺",
+        "本満寺",
+        "妙覚寺"
       ],
-      "correct": "並尊閣",
-      "explanation": "元和6年（1620）建立の多宝塔は並尊閣といい、霊元天皇の勅額を掲げる。",
+      "correct": "常寂光寺",
+      "explanation": "日蓮宗の僧・日禛は、方広寺大仏殿の千僧供養への出仕を拒み、本圀寺を去って嵯峨・小倉山に常寂光寺を開いた。秀吉の宗教政策と不受不施の信仰をめぐる対立を学べる。塔の勅額の別名だけを問う旧問より、歴史的背景を重視した。",
       "sourceUrls": [
-        "https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=344",
-        "https://kunishitei.bunka.go.jp/heritage/detail/102/1889",
-        "https://www.jojakko-ji.or.jp/history.html"
+        "https://jojakko-ji.or.jp/about/"
       ],
       "tags": [
         "常寂光寺"
       ],
       "difficultyTarget": "標準",
-      "reviewStatus": "編集採用・独立査読結果継承",
-      "evidenceStatus": "独立査読の典拠確認を継承（再確認なし）",
-      "difficultyReviewBasis": "初回独立査読の推定"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     },
     {
       "id": "mock-2026-05-019",
@@ -605,26 +602,25 @@
       "category": "神社・寺院",
       "subcategory": "寺院",
       "difficulty": "やや難",
-      "question": "善峯寺の寺宝館の名称はどれか。",
+      "question": "京都・善峯寺の国指定天然記念物「遊龍の松」の樹形として適切なのはどれか。",
       "choices": [
-        "文殊寺宝館",
-        "霊宝館",
-        "霊宝殿",
-        "大宝蔵院"
+        "幹が低い位置から横へ長く伸びる",
+        "主幹が地面に触れず幾重もの螺旋を描く",
+        "枝が垂直方向に密集して塔状に伸びる",
+        "幹が二股に分かれ門状に立ち上がる"
       ],
-      "correct": "文殊寺宝館",
-      "explanation": "善峯寺は平成12年に文殊寺宝館を建立し、寺宝を公開している。",
+      "correct": "幹が低い位置から横へ長く伸びる",
+      "explanation": "善峯寺の「遊龍の松」は、幹が地面近くを長く横走りし、龍が遊ぶような姿に見えることから名付けられた国指定天然記念物。寺宝館の固有名詞ではなく、寺院と自然文化財の結びつきを問う。",
       "sourceUrls": [
-        "https://yoshiminedera.com/guide/properties/index.html",
-        "https://www.kyoto-kankou.or.jp/info_search/6452"
+        "https://ja.kyoto.travel/tourism/single01.php?category_id=7&tourism_id=479"
       ],
       "tags": [
         "善峯寺"
       ],
       "difficultyTarget": "標準",
-      "reviewStatus": "編集採用・独立査読結果継承",
-      "evidenceStatus": "独立査読の典拠確認を継承（再確認なし）",
-      "difficultyReviewBasis": "初回独立査読の推定"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     },
     {
       "id": "mock-2026-05-020",
@@ -733,25 +729,25 @@
       "category": "建築・庭園・美術",
       "subcategory": "建築",
       "difficulty": "やや難",
-      "question": "京都タワーの設計で、建築家山田守とともに特徴的な構造を実現した構造設計者は誰か。",
+      "question": "京都タワーの塔身部は、鉄骨の柱や梁を組まず、鋼板の外殻で荷重を支える。用いられた構造形式はどれか。",
       "choices": [
-        "内藤多仲",
-        "坪井善勝",
-        "棚橋諒",
-        "武藤清"
+        "吊り構造",
+        "ラーメン構造",
+        "モノコック構造",
+        "トラス構造"
       ],
-      "correct": "棚橋諒",
-      "explanation": "京都タワーの構造設計者は棚橋諒である。",
+      "correct": "モノコック構造",
+      "explanation": "京都タワーの塔身部には、鋼板を円筒状につなぐモノコック（応力外皮）構造が用いられる。塔の設計は山田守、構造設計には棚橋諒らが関わった。技術者名を暗記するより構造技術の革新を理解することに学習意義がある。",
       "sourceUrls": [
-        "https://www.japantowers.jp/kyoto_tower/"
+        "https://www.kyoto-tower.jp/about/"
       ],
       "tags": [
         "京都タワー"
       ],
       "difficultyTarget": "難",
-      "reviewStatus": "編集採用・独立査読結果継承",
-      "evidenceStatus": "独立査読の典拠確認を継承（再確認なし）",
-      "difficultyReviewBasis": "初回独立査読の推定"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     },
     {
       "id": "mock-2026-05-024",
@@ -1210,27 +1206,25 @@
       "category": "伝統文化・芸能",
       "subcategory": "歌舞伎",
       "difficulty": "標準",
-      "question": "国の登録有形文化財となっている京都の南座の現在の建物が新築落成した年はどれか。",
+      "question": "現存する南座が建つ四条河原は、江戸時代初頭に京都で始まったどの芸能の発祥地として知られるか。",
       "choices": [
-        "大正2年（1913）",
-        "大正15年（1926）",
-        "昭和12年（1937）",
-        "昭和4年（1929）"
+        "能楽",
+        "文楽",
+        "雅楽",
+        "歌舞伎"
       ],
-      "correct": "昭和4年（1929）",
-      "explanation": "松竹の南座沿革では大正2年に全面改築、昭和4年に昭和の南座が新築落成したとされる。文化庁DBも1929年の建築とする。",
+      "correct": "歌舞伎",
+      "explanation": "慶長8年（1603）に出雲阿国が京都の四条河原で「かぶき踊り」を演じたことが歌舞伎の起源とされる。南座はその歴史を伝える劇場であり、現存建物の落成年だけより京都の演劇史を学べる。",
       "sourceUrls": [
-        "https://www.shochiku.co.jp/play/theater/minamiza/history/",
-        "https://kunishitei.bunka.go.jp/heritage/detail/101/00000060",
-        "https://www.shochiku.co.jp/play/theater/minamiza/history"
+        "https://ja.kyoto.travel/tourism/single01.php?category_id=2&tourism_id=1931"
       ],
       "tags": [
         "南座"
       ],
       "difficultyTarget": "標準",
-      "reviewStatus": "編集採用・独立査読結果継承",
-      "evidenceStatus": "差分査読の典拠確認を継承（再確認なし）",
-      "difficultyReviewBasis": "差分独立査読の推定"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     },
     {
       "id": "mock-2026-05-039",
@@ -1274,27 +1268,25 @@
       "category": "伝統文化・芸能",
       "subcategory": "花街",
       "difficulty": "やや難",
-      "question": "夏に芸舞妓が接客するビアガーデンが開かれる上七軒歌舞練場の所在地は、上京区の何町か。",
+      "question": "京都五花街の一つ、上七軒の芸舞妓が春に催す舞踊公演はどれか。",
       "choices": [
-        "社家長屋町",
-        "馬喰町",
-        "真盛町",
-        "紙屋川町"
+        "都をどり",
+        "京おどり",
+        "北野をどり",
+        "鴨川をどり"
       ],
-      "correct": "真盛町",
-      "explanation": "上七軒歌舞練場の所在地は今出川通七本松西入真盛町。夏にはビアガーデンが開催される。",
+      "correct": "北野をどり",
+      "explanation": "上七軒の春の舞踊公演は「北野をどり」。都をどりは祇園甲部、鴨川をどりは先斗町、京おどりは宮川町の公演である。所在地の町名より花街文化の違いを理解することを重視した。",
       "sourceUrls": [
-        "https://www.maiko3.com/",
-        "https://www.city.kyoto.lg.jp/tokei/page/0000201107.html",
-        "https://www.kyoto-kankou.or.jp/event/450"
+        "https://www.maiko3.com/"
       ],
       "tags": [
         "上七軒"
       ],
       "difficultyTarget": "やや難",
-      "reviewStatus": "編集採用・独立査読結果継承",
-      "evidenceStatus": "差分査読の典拠確認を継承（再確認なし）",
-      "difficultyReviewBasis": "差分独立査読の推定"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     },
     {
       "id": "mock-2026-05-041",
@@ -1468,26 +1460,25 @@
       "category": "祭礼・行事",
       "subcategory": "祭礼・年中行事",
       "difficulty": "標準",
-      "question": "六道まいりで先祖の戒名を書き、水をかけて供養する木の札はどれか。",
+      "question": "六道珍皇寺の「六道まいり」で、先祖の戒名を書いて水を手向ける供養具はどれか。",
       "choices": [
         "水塔婆",
-        "経木札",
-        "奉納札",
+        "絵馬",
+        "白木位牌",
         "護摩木"
       ],
       "correct": "水塔婆",
-      "explanation": "六道まいりでは水塔婆に戒名を書いて供養する。",
+      "explanation": "六道珍皇寺の精霊迎えでは、水塔婆に戒名などを書いて先祖を迎え、水を手向けて供養する。水塔婆は経木に書くこともあるため、旧設問の「経木札」は誤答に適さなかった。",
       "sourceUrls": [
-        "https://www.rokudou.jp/visit/daisan.html",
-        "https://ja.kyoto.travel/event/single.php?event_id=4701"
+        "https://www.rokudou.jp/visit/daisan.html"
       ],
       "tags": [
         "六道珍皇寺"
       ],
       "difficultyTarget": "標準",
-      "reviewStatus": "編集採用・独立査読結果継承",
-      "evidenceStatus": "独立査読の典拠確認を継承（再確認なし）",
-      "difficultyReviewBasis": "初回独立査読の推定"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     },
     {
       "id": "mock-2026-05-047",
@@ -1596,15 +1587,15 @@
       "category": "祭礼・行事",
       "subcategory": "祭礼・年中行事",
       "difficulty": "標準",
-      "question": "北野天満宮で、新年の無病息災を願う大福梅の授与が毎年始まる日はどれか。",
+      "question": "北野天満宮の「大福梅」は、正月にどのような形でいただく習わしと関わるか。",
       "choices": [
-        "12月21日",
-        "12月25日",
-        "12月13日",
-        "12月8日"
+        "梅を煮て雑煮に入れる",
+        "梅を餅の中に包んで食べる",
+        "梅を湯茶に入れていただく",
+        "梅を米とともに炊く"
       ],
-      "correct": "12月13日",
-      "explanation": "大福梅は正月準備を始める12月13日の事始めから授与される。",
+      "correct": "梅を湯茶に入れていただく",
+      "explanation": "北野天満宮の大福梅は正月の「大福茶」に用い、新年の無病息災を願って梅を湯茶に入れていただく。授与開始日の暗記ではなく、習俗の目的と作法を問う。",
       "sourceUrls": [
         "https://kitanotenmangu.or.jp/amulet/ofukuume/"
       ],
@@ -1612,9 +1603,9 @@
         "北野天満宮"
       ],
       "difficultyTarget": "標準",
-      "reviewStatus": "編集採用・独立査読結果継承",
-      "evidenceStatus": "独立査読の典拠確認を継承（再確認なし）",
-      "difficultyReviewBasis": "初回独立査読の推定"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     },
     {
       "id": "mock-2026-05-051",
@@ -2074,27 +2065,25 @@
       "category": "地理・観光・時事",
       "subcategory": "自然・文化財",
       "difficulty": "難",
-      "question": "琴引浜観光宿泊組合の解説によると、鳴砂を保全する国の天然記念物の立体的な指定範囲は、海面下およそ何mの深さまで及ぶか。",
+      "question": "京丹後市の琴引浜で、歩くと砂が音を立てる主な仕組みとして適切なのはどれか。",
       "choices": [
-        "5m",
-        "20m",
-        "30m",
-        "10m"
+        "砂の内部にある金属鉱物が磁力で共鳴する",
+        "砂浜に住む貝類が音を発する",
+        "地下の岩盤が海水と化学反応を起こす",
+        "石英などの砂粒が擦れ合って振動する"
       ],
-      "correct": "10m",
-      "explanation": "琴引浜観光宿泊組合と日本交通公社は海面下約10mまでを含むと説明する。文化庁の解説も10m以浅で砂が波浪に洗浄されることに言及するが、指定境界を定めた告示原文の水深値は未確認であり、ここでは観光宿泊組合の説明を問う。",
+      "correct": "石英などの砂粒が擦れ合って振動する",
+      "explanation": "琴引浜では石英などを含むきれいな砂粒同士が擦れ合い、独特の鳴き砂の音を生む。ゴミや汚れが混じると鳴きにくくなるため、地域は清掃などの環境保全に取り組んでいる。天然記念物の指定範囲の水深より自然現象と保護の仕組みを理解することに意味がある。",
       "sourceUrls": [
-        "https://kotohikihama.info/faq/",
-        "https://tabi.jtb.or.jp/res/260108-",
-        "https://kunishitei.bunka.go.jp/heritage/detail/401/00003549"
+        "https://www.city.kyotango.lg.jp/top/kanko_bunka_sports/kanko/5/3939.html"
       ],
       "tags": [
         "琴引浜"
       ],
       "difficultyTarget": "基本",
-      "reviewStatus": "編集採用・最終変更後の独立査読なし",
-      "evidenceStatus": "現地観光団体の説明を確認・指定告示原文は未確認",
-      "difficultyReviewBasis": "差分独立査読の推定（最終変更前）"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     },
     {
       "id": "mock-2026-05-066",
@@ -2236,26 +2225,25 @@
       "category": "地理・観光・時事",
       "subcategory": "交通・観光・時事",
       "difficulty": "やや難",
-      "question": "丹後天橋立大江山国定公園が指定されたのは、次のうち何年か。",
+      "question": "天橋立の砂州は、海側の宮津湾と内側のどの水域を隔てているか。",
       "choices": [
-        "2012年",
-        "2017年",
-        "1997年",
-        "2007年"
+        "久美浜湾",
+        "伊根湾",
+        "舞鶴湾",
+        "阿蘇海"
       ],
-      "correct": "2007年",
-      "explanation": "丹後天橋立大江山国定公園は2007年8月に指定された。",
+      "correct": "阿蘇海",
+      "explanation": "天橋立は宮津湾と阿蘇海の間に形成された砂州で、周囲の地形と水の動きが景観形成に関わる。国定公園の指定年より自然地理の理解を重視する。",
       "sourceUrls": [
-        "https://www.pref.kyoto.jp/tango/tango-doboku/kokuteikoen_shitei.html",
-        "https://www.env.go.jp/press/8607.html"
+        "https://www.pref.kyoto.jp/kowanji/miyaddukou.html"
       ],
       "tags": [
         "丹後"
       ],
       "difficultyTarget": "やや難",
-      "reviewStatus": "編集採用・独立査読結果継承",
-      "evidenceStatus": "独立査読の典拠確認を継承（再確認なし）",
-      "difficultyReviewBasis": "初回独立査読の推定"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     },
     {
       "id": "mock-2026-05-071",
@@ -2336,26 +2324,25 @@
       "category": "豊臣家と京都",
       "subcategory": "寺社・寄進",
       "difficulty": "難",
-      "question": "文禄3年、豊臣秀吉は伏見築城に際して御香宮を鬼門除けとして大亀谷へ遷した。京都市公式観光Naviの古御香宮の由緒では、寄進した社領は何石か。",
+      "question": "豊臣秀吉が伏見城築城に際し御香宮を一時的に移したのは、城のどの方角を守護するためと伝えられるか。",
       "choices": [
-        "100石",
-        "300石",
-        "500石",
-        "1000石"
+        "乾（北西）",
+        "艮（北東）",
+        "坤（南西）",
+        "巽（南東）"
       ],
-      "correct": "300石",
-      "explanation": "京都市公式観光Naviは古御香宮の由緒として、秀吉が本殿などを造営し社領300石を寄進したと紹介する。",
+      "correct": "艮（北東）",
+      "explanation": "秀吉は伏見城の築城に際して御香宮を大亀谷に移し、城の鬼門にあたる艮（北東）を守護させたと伝えられる。社領の寄進石高を問うより、城下町の築城と信仰を結び付けて学べる。",
       "sourceUrls": [
-        "https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=2243",
-        "https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=436"
+        "https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=255"
       ],
       "tags": [
         "古御香宮"
       ],
       "difficultyTarget": "やや難",
-      "reviewStatus": "編集採用・独立査読結果継承",
-      "evidenceStatus": "差分査読の典拠確認を継承（再確認なし）",
-      "difficultyReviewBasis": "差分独立査読の推定"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     },
     {
       "id": "mock-2026-05-074",
@@ -2400,26 +2387,25 @@
       "category": "豊臣家と京都",
       "subcategory": "史跡",
       "difficulty": "標準",
-      "question": "京都国立博物館構内で発掘された方広寺の南門跡について、京都市埋蔵文化財研究所は礎石の下の根固めの配置から、どの形式の門だったと判断したか。",
+      "question": "徳川方との対立が深まった方広寺鐘銘事件で、梵鐘の銘文を起草した臨済宗の僧は誰か。",
       "choices": [
-        "八足門",
-        "四足門",
-        "薬医門",
-        "棟門"
+        "文英清韓",
+        "天海",
+        "沢庵宗彭",
+        "以心崇伝"
       ],
-      "correct": "八足門",
-      "explanation": "1998年の発掘調査現地説明会資料は、礎石下の根固めの配置から南門を八足門と判断している。従来の絵画資料には四足門が描かれていたが、発掘調査によって異なる形式が判明した。秀頼による再建に伴って築かれたと推定される。",
+      "correct": "文英清韓",
+      "explanation": "方広寺の鐘銘を起草したのは南禅寺の僧・文英清韓。鐘銘の「国家安康」「君臣豊楽」が問題視され、豊臣家と徳川家の対立の一因となった。南門の基壇が何足門かという発掘細目より、政治と仏教文化の関係を問う。",
       "sourceUrls": [
-        "https://www.kyoto-arc.or.jp/news/gensetsu/97kyouhaku2.pdf",
-        "https://online.bunka.go.jp/db/heritages/detail/216869/6"
+        "https://jmapps.ne.jp/kyotocity_bunka/det.html?data_id=308"
       ],
       "tags": [
         "方広寺"
       ],
       "difficultyTarget": "やや難",
-      "reviewStatus": "編集採用・最終変更後の独立査読なし",
-      "evidenceStatus": "今回の取得資料が中心事実を支持（検索抜粋・二次資料を含む）",
-      "difficultyReviewBasis": "差分独立査読の推定（最終変更前）"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     },
     {
       "id": "mock-2026-05-076",
@@ -2530,28 +2516,25 @@
       "category": "豊臣家と京都",
       "subcategory": "特集",
       "difficulty": "標準",
-      "question": "京都仙洞御所の発掘調査で遺構が確認された京都新城について、秀吉がこれを築いたのはどの年か。",
+      "question": "豊臣秀吉が最晩年に造営し、京都仙洞御所の発掘調査で遺構が発見された城郭はどれか。",
       "choices": [
-        "天正14年（1586）",
-        "慶長5年（1600）",
-        "慶長2年（1597）",
-        "文禄元年（1592）"
+        "淀城",
+        "伏見城",
+        "京都新城",
+        "聚楽第"
       ],
-      "correct": "慶長2年（1597）",
-      "explanation": "京都新城は1597年に内裏南東に築かれた。2019年度の調査で遺構が確認された。",
+      "correct": "京都新城",
+      "explanation": "京都新城は豊臣秀吉が1597年に造営した御所近くの城郭。京都仙洞御所の発掘で金箔瓦などの遺構が確認され、豊臣政権と宮中の関係を考える手掛かりとなる。年号の数年差ではなく発掘成果の意味を問う。",
       "sourceUrls": [
-        "https://kyoto-gosho.kunaicho.go.jp/api/reports/aeb5ea6bf6eb47aa80b7c9aa58e2c0be/file",
-        "https://kyoto-gosho.kunaicho.go.jp/report/aeb5ea6bf6eb47aa80b7c9aa58e2c0be",
-        "https://www.kyoto-arc.or.jp/blog/jp-mus-exhibition/3759.html",
-        "https://ritsumeikanunivpress.com/07/27/4666/"
+        "https://www.kyoto-arc.or.jp/News/houdou/20200512.pdf"
       ],
       "tags": [
         "京都新城"
       ],
       "difficultyTarget": "標準",
-      "reviewStatus": "編集採用・独立査読結果継承",
-      "evidenceStatus": "独立査読の典拠確認を継承（再確認なし）",
-      "difficultyReviewBasis": "初回独立査読の推定"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     },
     {
       "id": "mock-2026-05-080",
@@ -2564,26 +2547,25 @@
       "category": "豊臣家と京都",
       "subcategory": "特集",
       "difficulty": "やや難",
-      "question": "伏見区の桃山東小学校の敷地に残されている伏見城の遺構として移されたものはどれか。",
+      "question": "豊臣秀吉が伏見城下の舟運を整える際、宇治川の流れを切り離した巨大な池はどれか。",
       "choices": [
-        "井戸枠",
-        "櫓の礎石",
-        "石垣",
-        "城門"
+        "深泥池",
+        "広沢池",
+        "巨椋池",
+        "大沢池"
       ],
-      "correct": "石垣",
-      "explanation": "桃山東小学校には伏見城の石垣が移されている。",
+      "correct": "巨椋池",
+      "explanation": "豊臣秀吉は伏見城築城に際し、宇治川を巨椋池から切り離して伏見港へ導く河川改修を行った。城下町・港・街道が結び付いた伏見の都市形成を説明する重要な事業である。学校敷地に移された石垣という細目から変更。",
       "sourceUrls": [
-        "https://cms.edu.city.kyoto.jp/115209/weblog/132641947?tm=20120529110509",
-        "https://www2.city.kyoto.lg.jp/somu/rekishi/fm/nenpyou/htmlsheet/toshi20.html"
+        "https://www.city.kyoto.lg.jp/fushimi/page/0000013318.html"
       ],
       "tags": [
         "伏見城"
       ],
       "difficultyTarget": "標準",
-      "reviewStatus": "編集採用・独立査読結果継承",
-      "evidenceStatus": "独立査読の典拠確認を継承（再確認なし）",
-      "difficultyReviewBasis": "初回独立査読の推定"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     },
     {
       "id": "mock-2026-05-081",
@@ -3008,26 +2990,25 @@
       "category": "特集②",
       "subcategory": "特集",
       "difficulty": "標準",
-      "question": "平安神宮の大極殿と応天門は、平安宮の朝堂院の建物をおよそどの縮尺で再現したものか。",
+      "question": "平安神宮の大極殿・応天門は、平安時代のどの宮城施設を手本として復元されたものか。",
       "choices": [
-        "2分の1",
-        "8分の5",
-        "4分の1",
-        "原寸"
+        "大内裏の豊楽院",
+        "平安宮朝堂院",
+        "京都御所の紫宸殿",
+        "長岡宮内裏"
       ],
-      "correct": "8分の5",
-      "explanation": "平安神宮は平安宮朝堂院を約8分の5の規模で再現した。",
+      "correct": "平安宮朝堂院",
+      "explanation": "明治28年（1895）の平安遷都1100年紀念事業として建てられた平安神宮の大極殿・応天門は、平安宮朝堂院の建物を縮小復元したものである。縮尺「8分の5」の数字そのものより、近代都市京都が古代の都の記憶を再構成した点が重要。",
       "sourceUrls": [
-        "https://www.heianjingu.or.jp/map/guide/",
-        "https://www.heianjingu.com/party/program/index.html"
+        "https://www.heianjingu.or.jp/about/"
       ],
       "tags": [
         "平安神宮"
       ],
       "difficultyTarget": "やや難",
-      "reviewStatus": "編集採用・独立査読結果継承",
-      "evidenceStatus": "独立査読の典拠確認を継承（再確認なし）",
-      "difficultyReviewBasis": "初回独立査読の推定"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     },
     {
       "id": "mock-2026-05-095",
@@ -3199,27 +3180,25 @@
       "category": "特集②",
       "subcategory": "特集",
       "difficulty": "やや難",
-      "question": "岡崎地域の土地利用の変遷や水辺の景観が評価され、国の重要文化的景観「京都岡崎の文化的景観」に選定されたのは何年か。",
+      "question": "国の重要文化的景観「京都岡崎の文化的景観」が評価された理由として最も適切なのはどれか。",
       "choices": [
-        "2010年",
-        "2005年",
-        "2020年",
-        "2015年"
+        "大規模な製鉄所群と炭鉱鉄道が形成した工業景観",
+        "古代の官寺の伽藍がほぼ完全に地上に残る景観",
+        "江戸期の大名武家屋敷群が一体で残る城下町景観",
+        "琵琶湖疏水の水利用と近代の文教施設が重なった都市景観"
       ],
-      "correct": "2015年",
-      "explanation": "京都岡崎の文化的景観は2015年に国の重要文化的景観に選定された。",
+      "correct": "琵琶湖疏水の水利用と近代の文教施設が重なった都市景観",
+      "explanation": "岡崎では白川の扇状地に六勝寺などが営まれ、近代には琵琶湖疏水を利用する庭園や博覧会・美術館などの文教施設が集積した。この歴史的重層性が重要文化的景観として評価されている。2015年という選定年の暗記より都市の形成過程が重要。",
       "sourceUrls": [
-        "https://www.city.kyoto.lg.jp/bunshi/page/0000284961.html",
-        "https://www.bunka.go.jp/seisaku/bunkazai/shokai/keikan/ichiran.html",
-        "https://kunishitei.bunka.go.jp/bsys/maindetails/412/00003923"
+        "https://www.city.kyoto.lg.jp/bunshi/page/0000284961.html"
       ],
       "tags": [
         "岡崎の文化的景観"
       ],
       "difficultyTarget": "やや難",
-      "reviewStatus": "編集採用・独立査読結果継承",
-      "evidenceStatus": "独立査読の典拠確認を継承（再確認なし）",
-      "difficultyReviewBasis": "初回独立査読の推定"
+      "reviewStatus": "教育的品質監査・修正提案・未承認",
+      "evidenceStatus": "中心事実の出典確認・全肢の個別検証は未完了",
+      "difficultyReviewBasis": "教育的品質監査。実測ではない"
     }
   ]
 }
