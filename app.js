@@ -851,7 +851,90 @@ function showResult() {
 
   document.getElementById("score-changes").textContent = changes.join("　／　");
 
+  setupSessionAiConsult(transitions);
+
   window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+// 採点済みの今回の結果だけをAI相談へ渡す。ネット送信・API呼び出し・追加保存はしない。
+function setupSessionAiConsult(entries) {
+  const panel = document.querySelector(".session-ai-panel");
+  const button = document.getElementById("session-ai-copy-btn");
+  const status = document.getElementById("session-ai-copy-status");
+  if (!panel || !button || !status) return;
+  // 分野別分析に必要な問題数とAIへ渡すプロンプトのサイズを考慮し、10〜100問だけ表示。
+  const eligible = entries.length >= 10 && entries.length <= 100;
+  panel.hidden = !eligible;
+  button.disabled = !eligible;
+  status.textContent = "";
+  button.textContent = "AI学習相談プロンプトをコピー";
+  // 前セッションのハンドラを無効化。表示対象外ならコピー操作を作らない。
+  button.onclick = null;
+  if (!eligible) return;
+  // onclick の上書きで再採点後も古いセッションの結果を参照しない。
+  button.onclick = async () => {
+    try {
+      await copyTextToClipboard(buildSessionAiConsultPrompt(entries, state.session));
+      button.textContent = "コピーしました";
+      status.textContent = "ChatGPTやClaudeに貼り付けて相談できます。";
+    } catch (error) {
+      console.warn("学習相談プロンプトをコピーできませんでした", error);
+      status.textContent = "コピーできませんでした。ブラウザのコピー権限を確認してください。";
+    }
+  };
+}
+
+function buildSessionAiConsultPrompt(entries, session) {
+  const total = entries.length;
+  const right = entries.filter(entry => entry.isCorrect).length;
+  const percent = total ? Math.round(right / total * 100) : 0;
+  const mode = session?.kind === "mock" ? "2026年度模試" :
+    session?.kind === "theme" ? "2026公開テーマ対策" : "過去問トレーニング";
+  const categories = new Map();
+  entries.forEach(entry => {
+    const name = String(entry.question.category || entry.question.subcategory || "分類なし");
+    if (!categories.has(name)) categories.set(name, { total: 0, correct: 0 });
+    const stat = categories.get(name);
+    stat.total += 1;
+    if (entry.isCorrect) stat.correct += 1;
+  });
+  const lines = [
+    "あなたは京都・観光文化検定試験（京都検定）2級の学習コーチです。",
+    "以下は非公式学習アプリの今回1セッションの採点結果です。個人の全実力を断定せず、根拠に基づいて強点・弱点と試験直前の復習方針を提案してください。",
+    "出題条件によって分野別の問題数に偏りがあり、1〜2問だけの分野は評価を保留してください。",
+    "解答済みの問題を材料として分析し、データにない学習歴・知識・正答率を推測で補わないでください。",
+    "問題・正答・解説は非公式教材のため史実や解説の誤りがあり得ます。疑問点は確認が必要と明記してください。",
+    "",
+    `【今回のモード】${mode}`,
+    `【今回の得点】${right}/${total}問（${percent}%）`,
+    "【分野別集計】"
+  ];
+  for (const [name, stat] of categories) {
+    lines.push(`- ${name}：${stat.correct}/${stat.total}問（${Math.round(stat.correct / stat.total * 100)}%）`);
+  }
+  lines.push("", "【各問の結果】", "※誤答・未回答は問題文と正解を掲載。正解した問題もテーマを把握できるよう設問を掲載。", "");
+  entries.forEach((entry, index) => {
+    const q = entry.question;
+    const num = questionMetaLabel(q);
+    const answer = entry.answer === undefined || entry.answer === null || entry.answer === "" ? "未回答" : String(entry.answer);
+    lines.push(`${index + 1}. ${entry.isCorrect ? "○" : "×"} ${num} / ${q.category || "分類なし"}${q.subcategory ? `・${q.subcategory}` : ""}`);
+    lines.push(`   問題：${String(q.question || "").replace(/\s+/g, " ").trim()}`);
+    if (!entry.isCorrect) {
+      lines.push(`   自分の回答：${answer}`);
+      lines.push(`   正答：${String(q.correct || "")}`);
+      if (q.explanation) lines.push(`   教材解説：${String(q.explanation).replace(/\s+/g, " ").trim().slice(0, 350)}`);
+    }
+  });
+  lines.push("", "【お願いしたい分析】",
+    "1. 強点：正答した問題・分野に基づいて、得意と考えられる知識を具体的に説明する。",
+    "2. 弱点：誤答・未回答を、歴史の因果関係／人物・寺社の取り違え／文化・建築・地理／年代の理解など、適切な原因別に整理する。ただし推測は推測と明記する。",
+    "3. 優先順位：試験直前に復習すべきテーマを最大5個挙げ、関連する誤答の問題番号を添える。",
+    "4. 学習計画：20〜30分の短時間で取り組める復習メニューを提示する。",
+    "5. 間違えた問題について、年号・固有名詞の丸暗記ではなく、背景や他の知識とのつながりを踏まえた覚え方を提案する。",
+    "6. 問題数が少ない分野や誤答のない分野は、強み・弱みを断定しない。",
+    "日本語で、具体的・簡潔に回答してください。"
+  );
+  return lines.join("\n");
 }
 
 function createResultItem(entry, index) {

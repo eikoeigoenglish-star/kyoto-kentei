@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=5.7.0">
+  <link rel="stylesheet" href="style.css?v=5.8.0">
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-TKL5WQJBSB"></script>
   <script>
@@ -367,6 +367,14 @@
       </div>
     </section>
 
+    <section class="panel session-ai-panel" aria-label="採点結果をAIで分析" hidden>
+      <h3 class="panel-title">AIに強点・弱点を相談</h3>
+      <p class="session-ai-description">今回の正誤と出題分野をまとめた相談文をコピーします。ChatGPTやClaudeに貼り付けると、復習の優先順位や学習アドバイスを依頼できます。</p>
+      <button id="session-ai-copy-btn" type="button" class="btn-primary btn-block">AI学習相談プロンプトをコピー</button>
+      <p id="session-ai-copy-status" class="session-ai-status" role="status" aria-live="polite"></p>
+      <p class="session-ai-note">外部サービスへ自動送信しません。コピーされた文章には今回の問題文と正誤が含まれます。</p>
+    </section>
+
     <section aria-label="各問題の結果">
       <ol id="result-list" class="result-list"></ol>
     </section>
@@ -379,7 +387,7 @@
   </footer>
 </div>
 
-<script src="app.js?v=5.6.0"></script>
+<script src="app.js?v=5.8.1"></script>
 <script src="mock.js?v=5.7.0"></script>
 <script src="theme.js?v=5.7.0"></script>
 </body>
